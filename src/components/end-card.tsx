@@ -38,39 +38,49 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
   // Picked once per showing, so it doesn't change while the counts update.
   const [line] = useState(pickCalmLine);
 
+  // Nothing unread here and no other feed to go to. (Not known yet while the count loads.)
+  const caughtUp = leftHere === 0 && !next;
+
   return (
     <ScrollArea className="min-h-0 flex-1">
       <div className="mx-auto flex max-w-md flex-col items-center gap-6 px-6 py-16 text-center">
         <CheckCircle2Icon className="text-muted-foreground size-8" aria-hidden />
         <div className="flex w-full flex-col gap-1">
           <h2 className="font-heading text-xl font-semibold tracking-tight">That was the last post</h2>
-          {name && (
-            <p className="text-muted-foreground line-clamp-2 text-sm break-words" title={name}>
-              in {name}
-            </p>
+          {leftHere !== undefined && !caughtUp && (
+            <>
+              {name && (
+                <p className="text-muted-foreground line-clamp-2 text-sm break-words" title={name}>
+                  in {name}
+                </p>
+              )}
+              <p className="text-muted-foreground text-sm">
+                {leftHere
+                  ? `${leftHere} unread ${leftHere === 1 ? "post is" : "posts are"} still further up the list.`
+                  : "You're all caught up here."}
+              </p>
+            </>
           )}
-          <p className="text-muted-foreground text-sm">
-            {leftHere
-              ? `${leftHere} unread ${leftHere === 1 ? "post is" : "posts are"} still further up the list.`
-              : "You're all caught up here."}
-          </p>
         </div>
-        <div className="flex w-full flex-col items-center gap-2">
-          {next && (
-            <Button onClick={onOpenNext} className="max-w-full" title={`Next: ${next.feed.title} (→)`}>
-              <FeedIcon feed={next.feed} />
-              <span className="min-w-0 truncate">Next: {next.feed.title}</span>
-              <span className="shrink-0 opacity-70">{next.unread}</span>
-              <ArrowRightIcon />
-            </Button>
-          )}
-          <Button variant={next ? "ghost" : "outline"} onClick={onBackToList}>
-            Back to the list
-          </Button>
-        </div>
-        {/* With nothing left anywhere: a calm line, or every 5th time the Ko-fi note instead. */}
-        {!leftHere && !next && (
+        {caughtUp ? (
+          // Just a calm line, or every 5th time the Ko-fi note instead.
           <KofiNote otherwise={<p className="text-foreground/80 animate-in fade-in italic duration-700">{line}</p>} />
+        ) : (
+          leftHere !== undefined && (
+            <div className="flex w-full flex-col items-center gap-2">
+              {next && (
+                <Button onClick={onOpenNext} className="max-w-full" title={`Next: ${next.feed.title} (→)`}>
+                  <FeedIcon feed={next.feed} />
+                  <span className="min-w-0 truncate">Next: {next.feed.title}</span>
+                  <span className="shrink-0 opacity-70">{next.unread}</span>
+                  <ArrowRightIcon />
+                </Button>
+              )}
+              <Button variant={next ? "ghost" : "outline"} onClick={onBackToList}>
+                Back to the list
+              </Button>
+            </div>
+          )
         )}
       </div>
     </ScrollArea>

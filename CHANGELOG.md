@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.16 (30 November 2026)
+
+### Changed
+- When you've read everything, "That was the last post" just shows a calm line, without the list name or the Back to the list button.
+
 ## 1.6.15 (30 November 2026)
 
 ### Changed
