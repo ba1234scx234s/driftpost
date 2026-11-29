@@ -21,12 +21,15 @@ import {
   summarise,
   type BackupSummary,
 } from "@/lib/backup";
+import { useSettings } from "@/lib/settings";
+import { daysAgo } from "@/lib/time";
 
 type Pending = { backup: ReturnType<typeof readBackup>; summary: BackupSummary };
 
 /** Configure → Backup & restore: download everything as one file, or restore from one. */
 export function BackupSection() {
   const [saving, setSaving] = useState(false);
+  const { lastBackupAt } = useSettings();
 
   async function download() {
     setSaving(true);
@@ -49,6 +52,16 @@ export function BackupSection() {
         </Button>
         <RestoreBackupButton />
       </div>
+      <p className="text-muted-foreground text-sm">
+        Last backup:{" "}
+        {lastBackupAt ? (
+          <time dateTime={new Date(lastBackupAt).toISOString()} title={new Date(lastBackupAt).toLocaleString()}>
+            {daysAgo(lastBackupAt)}
+          </time>
+        ) : (
+          "never"
+        )}
+      </p>
     </>
   );
 }

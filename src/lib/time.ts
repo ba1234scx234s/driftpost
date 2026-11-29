@@ -17,3 +17,10 @@ export function relativeTime(ms: number, now = Date.now(), short = false): strin
     year: new Date(ms).getFullYear() === new Date(now).getFullYear() ? undefined : "numeric",
   });
 }
+
+/** "today", "1 day ago", "29 days ago": counted in whole days, for the last backup. */
+export function daysAgo(ms: number, now = Date.now()): string {
+  const days = Math.floor((now - ms) / 86400_000);
+  if (days < 1) return "today";
+  return days === 1 ? "1 day ago" : `${days} days ago`;
+}

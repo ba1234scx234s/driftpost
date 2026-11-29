@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.13 (30 November 2026)
+
+### New
+- Configure → Backup & restore shows when you last downloaded a backup, like "Last backup: 3 days ago".
+
 ## 1.6.12 (30 November 2026)
 
 ### Changed
