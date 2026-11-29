@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.7.0 (30 November 2026)
+
+### New
+- A Yesterday list, between All posts and Today, with just yesterday's posts. It counts from midnight to midnight in your own time zone.
+
 ## 1.6.16 (30 November 2026)
 
 ### Changed

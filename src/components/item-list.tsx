@@ -58,7 +58,9 @@ export function ItemList({ view, items, selectedId, onSelect, compact, onScrolle
           ? <CaughtUp key={String(view)} />
           : view === "today"
             ? "Nothing new today yet. Posts from today drift in as your feeds update."
-            : "Nothing here yet. New posts drift in as your feeds update."}
+            : view === "yesterday"
+              ? "Nothing from yesterday."
+              : "Nothing here yet. New posts drift in as your feeds update."}
       </div>
     );
   }

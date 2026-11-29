@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
-import { CircleAlertIcon, InboxIcon, SunIcon } from "lucide-react";
+import { CircleAlertIcon, InboxIcon, RotateCcwClockIcon, SunIcon } from "lucide-react";
 import { FeedIcon } from "@/components/feed-icon";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { db, type Feed } from "@/lib/db";
 import { cn } from "@/lib/utils";
 import { type FilterablePost } from "@/lib/settings";
-import { startOfToday, type Screen } from "@/lib/views";
+import { startOfToday, startOfYesterday, type Screen } from "@/lib/views";
 
 interface Props {
   selected: Screen;
@@ -20,16 +20,19 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   const feeds = useLiveQuery(() => db.feeds.orderBy("addedAt").toArray(), []) ?? [];
   // Unread counts stay small and quiet on purpose.
   const today = startOfToday();
+  const yesterday = startOfYesterday();
   const unread = useLiveQuery(async () => {
     const counts = new Map<number, number>();
     let todayCount = 0;
+    let yesterdayCount = 0;
     await db.items.where("read").equals(0).each((it) => {
       if (hidden(it)) return;
       counts.set(it.feedId, (counts.get(it.feedId) ?? 0) + 1);
       if (it.published >= today) todayCount++;
+      else if (it.published >= yesterday) yesterdayCount++;
     });
-    return { counts, today: todayCount };
-  }, [today, hidden]);
+    return { counts, today: todayCount, yesterday: yesterdayCount };
+  }, [today, yesterday, hidden]);
 
   // Feeds with nothing unread go behind a "N feeds read" link, except the one you're in.
   const [showReadFeeds, setShowReadFeeds] = useState(false);
@@ -46,6 +49,13 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
           icon={<InboxIcon className="size-4" />}
           label="All posts"
           count={unread ? [...unread.counts.values()].reduce((a, b) => a + b, 0) : undefined}
+        />
+        <SidebarRow
+          active={selected === "yesterday"}
+          onClick={() => onSelect("yesterday")}
+          icon={<RotateCcwClockIcon className="size-4" />}
+          label="Yesterday"
+          count={unread?.yesterday}
         />
         <SidebarRow
           active={selected === "today"}

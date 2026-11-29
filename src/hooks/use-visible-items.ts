@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db, type Item } from "@/lib/db";
 import { makePostFilter, useSettings } from "@/lib/settings";
-import { startOfToday, type View } from "@/lib/views";
+import { dayRange, startOfToday, type View } from "@/lib/views";
 
 const PAGE = 200;
 
@@ -12,6 +12,7 @@ const PAGE = 200;
  * Returns undefined while loading.
  */
 export function useVisibleItems(view: View, keepIds: ReadonlySet<number>): Item[] | undefined {
+  // Changes at midnight, so the day lists move on.
   const today = startOfToday();
   const { keywords, hiddenTopics, hiddenTags, hideRead } = useSettings();
   const hidden = useMemo(
@@ -20,11 +21,12 @@ export function useVisibleItems(view: View, keepIds: ReadonlySet<number>): Item[
   );
 
   return useLiveQuery(() => {
+    const range = dayRange(view);
     const base =
       view === "all"
         ? db.items.orderBy("published").reverse()
-        : view === "today"
-          ? db.items.where("published").aboveOrEqual(today).reverse()
+        : range
+          ? db.items.where("published").between(range[0], range[1], true, false).reverse()
           : db.items
               .where("[feedId+published]")
               .between([view, -Infinity], [view, Infinity])

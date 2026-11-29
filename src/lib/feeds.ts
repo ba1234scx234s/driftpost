@@ -6,7 +6,7 @@ import { feedKey } from "./url";
 import { buildOpml, OpmlError, parseOpml } from "./opml";
 import { parseFeed, type ParsedFeed } from "./parse";
 import type { FilterablePost } from "./settings";
-import { startOfToday, type View } from "./views";
+import { dayRange, type View } from "./views";
 import { FetchError, fetchViaProxy } from "./proxy";
 
 /** The shortest wait between refreshes of a feed. */
@@ -143,18 +143,17 @@ export async function refreshFeed(feed: Feed): Promise<number> {
 }
 
 /**
- * Unread items in a view: everything, today's posts, or one feed.
+ * Unread items in a view: everything, today's or yesterday's posts, or one feed.
  * `hidden` is the keyword filter; posts it hides don't count.
  */
 export function unreadInView(view: View, hidden: (post: FilterablePost) => boolean = () => false) {
-  const since = view === "today" ? startOfToday() : 0;
+  const range = dayRange(view);
+  const inView = (it: Item) =>
+    view === "all" || (range ? it.published >= range[0] && it.published < range[1] : it.feedId === view);
   return db.items
     .where("read")
     .equals(0)
-    .filter(
-      (it) =>
-        (view === "all" || (view === "today" ? it.published >= since : it.feedId === view)) && !hidden(it),
-    );
+    .filter((it) => inView(it) && !hidden(it));
 }
 
 /** Marks every visible unread item in the view as read. Returns their ids so it can be undone. */

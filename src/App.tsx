@@ -25,7 +25,7 @@ import { fontStack, googleFamily, loadGoogleFont } from "@/lib/fonts";
 import { lineHeightOf, makePostFilter, sizeOf, useSettings } from "@/lib/settings";
 import { relativeTime } from "@/lib/time";
 import { cn } from "@/lib/utils";
-import type { Screen, View } from "@/lib/views";
+import { VIEW_NAMES, type Screen, type View } from "@/lib/views";
 import { EndCard, nextFeed } from "@/components/end-card";
 
 export default function App() {
@@ -211,7 +211,7 @@ export default function App() {
       ? "Configure"
       : screen === "discover"
         ? "Discover"
-        : (selectedFeed?.title ?? (screen === "today" ? "Today" : "All posts"));
+        : (selectedFeed?.title ?? (typeof screen === "string" ? VIEW_NAMES[screen] : "All posts"));
 
   // The sidebar: a column on wider screens, a slide-in menu on phones.
   const sidebar = (

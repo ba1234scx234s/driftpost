@@ -9,7 +9,7 @@ import { db, type Feed, type Item } from "@/lib/db";
 import { pickCalmLine } from "@/lib/calm";
 import { unreadInView } from "@/lib/feeds";
 import type { FilterablePost } from "@/lib/settings";
-import type { View } from "@/lib/views";
+import { VIEW_NAMES, type View } from "@/lib/views";
 
 /** The next feed with unread posts, and its newest unread one. */
 export interface NextFeed {
@@ -31,7 +31,7 @@ interface Props {
 /** Shown in the reader after the last article of a list (→ or a swipe past the end). */
 export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props) {
   const name = useLiveQuery(
-    async () => (view === "all" ? "All posts" : view === "today" ? "Today" : (await db.feeds.get(view))?.title),
+    async () => (typeof view === "string" ? VIEW_NAMES[view] : (await db.feeds.get(view))?.title),
     [view],
   );
   const leftHere = useLiveQuery(() => unreadInView(view, hidden).count(), [view, hidden]);
