@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.12 (30 November 2026)
+
+### Changed
+- The Ko-fi button no longer has an edge in dark mode.
+
 ## 1.6.11 (30 November 2026)
 
 ### Changed
