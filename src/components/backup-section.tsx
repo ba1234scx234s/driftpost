@@ -17,6 +17,7 @@ import {
   describeBackup as describe,
   downloadBackup,
   readBackup,
+  readBackupFile,
   restoreBackup,
   summarise,
   type BackupSummary,
@@ -77,7 +78,7 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
     e.target.value = ""; // so picking the same file again works
     if (!file) return;
     try {
-      const backup = readBackup(await file.text());
+      const backup = readBackup(await readBackupFile(file));
       setPending({ backup, summary: summarise(backup) });
     } catch (err) {
       toast.error(err instanceof BackupError ? err.message : "Couldn't read that file");
@@ -105,7 +106,7 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
         <HardDriveUploadIcon />
         {label}
       </Button>
-      <input ref={fileInput} type="file" accept=".json,application/json" className="hidden" onChange={pick} />
+      <input ref={fileInput} type="file" accept=".json,.gz,application/json,application/gzip" className="hidden" onChange={pick} />
 
       <AlertDialog open={!!pending} onOpenChange={(open) => !open && !restoring && setPending(null)}>
         <AlertDialogContent>

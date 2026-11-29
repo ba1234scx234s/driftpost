@@ -1,6 +1,9 @@
-// A full backup of Driftpost in one JSON file: every feed, every post (with read and
-// starred state, tags and saved full text), all settings and filters, and the theme.
-// Restoring replaces what's in this browser with the backup, exactly as it was.
+// A backup of Driftpost in one gzipped JSON file: every feed, every post (with read and
+// starred state and tags), all settings and filters, and the theme. To keep the file
+// small it leaves out what can be downloaded again: full text pulled from web pages,
+// and the article text of posts you've read and not starred (their title, summary,
+// link and image stay). Restoring replaces what's in this browser with the backup.
+// Older plain .json backups still restore.
 
 import { db, type Feed, type Item, type SettingRow } from "./db";
 import { updateSettings } from "./settings";
@@ -35,7 +38,7 @@ export async function createBackup(): Promise<{ text: string; summary: BackupSum
   );
   // Leave out posts whose feed is gone (left over from an interrupted unfollow).
   const feedIds = new Set(feeds.map((f) => f.id));
-  const kept = items.filter((it) => feedIds.has(it.feedId));
+  const kept = items.filter((it) => feedIds.has(it.feedId)).map(slim);
   const backup: Backup = {
     format: FORMAT,
     version: VERSION,
@@ -49,6 +52,29 @@ export async function createBackup(): Promise<{ text: string; summary: BackupSum
     text: JSON.stringify(backup),
     summary: { feeds: feeds.length, posts: kept.length, exportedAt: backup.exportedAt },
   };
+}
+
+/**
+ * Drops what can be fetched again: saved page text always, and the feed's article
+ * text for posts that are read and not starred. Opening one of those later loads the
+ * article from the web again, like a post whose feed only gives a summary.
+ */
+function slim(item: Item): Item {
+  const { fullContent: _fullContent, ...rest } = item;
+  if (item.read && !item.starred) delete rest.content;
+  return rest;
+}
+
+/** Turns a picked backup file into text, unzipping it when it's gzipped. */
+export async function readBackupFile(file: Blob): Promise<string> {
+  const head = new Uint8Array(await file.slice(0, 2).arrayBuffer());
+  const gzipped = head[0] === 0x1f && head[1] === 0x8b;
+  if (!gzipped) return file.text();
+  try {
+    return await new Response(file.stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  } catch {
+    throw new BackupError("That file isn't a Driftpost backup");
+  }
 }
 
 /** Reads and checks a backup file without changing anything. */
@@ -104,7 +130,9 @@ export async function restoreBackup(b: Backup): Promise<void> {
 /** Makes the backup, hands it to the browser as a download, and remembers when. */
 export async function downloadBackup(): Promise<BackupSummary> {
   const { text, summary } = await createBackup();
-  const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+  const gzipped = new Blob([text]).stream().pipeThrough(new CompressionStream("gzip"));
+  const blob = await new Response(gzipped).blob();
+  const url = URL.createObjectURL(new Blob([blob], { type: "application/gzip" }));
   const a = document.createElement("a");
   a.href = url;
   a.download = backupFileName();
@@ -123,7 +151,7 @@ export function describeBackup(s: BackupSummary): string {
 }
 
 export function backupFileName(date = new Date()): string {
-  return `driftpost-backup-${date.toISOString().slice(0, 10)}.json`;
+  return `driftpost-backup-${date.toISOString().slice(0, 10)}.json.gz`;
 }
 
 function readTheme(): string | undefined {

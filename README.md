@@ -51,7 +51,7 @@ Hide posts by topic (Sport, Politics, Business…), by words in the title, or by
 
 ### Yours to keep
 
-Because everything is in your browser, Configure → Backup & restore downloads it all in one file: feeds, every post with its read status, settings and filters. Restore it in any browser. Every 30 days Driftpost reminds you to make a fresh one (you can turn that off). Subscriptions also import and export as OPML, in Configure → Import & export feeds.
+Because everything is in your browser, Configure → Backup & restore downloads it all in one small gzipped file: feeds, every post with its read status, settings and filters. To keep it small it leaves out article text that can be downloaded again (saved page text, and posts you've read and not starred). Restore it in any browser. Every 30 days Driftpost reminds you to make a fresh one (you can turn that off). Subscriptions also import and export as OPML, in Configure → Import & export feeds.
 
 ## How it works
 
