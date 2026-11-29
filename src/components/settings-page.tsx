@@ -493,7 +493,10 @@ function About() {
   return (
     <div className="text-muted-foreground flex flex-col gap-3 text-sm">
       <p>
-        Driftpost {__APP_VERSION__}. Free and open source under the MIT licence.
+        Driftpost {__APP_VERSION__}. Free and open source under the MIT licence.{" "}
+        <a href={REPO_URL} target="_blank" rel="noreferrer" className={inline}>
+          GitHub
+        </a>
       </p>
       <p>
         For questions or feedback, please reach out to{" "}
@@ -503,8 +506,8 @@ function About() {
         or{" "}
         <a href={`${REPO_URL}/issues`} target="_blank" rel="noreferrer" className={inline}>
           submit an issue
-        </a>{" "}
-        on GitHub.
+        </a>
+        .
       </p>
       <div>
         <KofiButton />

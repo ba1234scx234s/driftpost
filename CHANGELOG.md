@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.14 (30 November 2026)
+
+### Changed
+- Configure → About links to Driftpost on GitHub.
+
 ## 1.6.13 (30 November 2026)
 
 ### New
