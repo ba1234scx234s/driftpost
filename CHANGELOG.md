@@ -2,6 +2,14 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.10 (30 November 2026)
+
+### New
+- "That was the last post" also ends with a calm line when you're all caught up, or now and then the Ko-fi note instead.
+
+### Changed
+- Posts show their feed's name next to the dot in every list, including a single feed's.
+
 ## 1.6.9 (27 November 2026)
 
 ### Fixed

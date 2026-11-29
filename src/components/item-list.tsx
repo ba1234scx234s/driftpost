@@ -33,7 +33,6 @@ export function ItemList({ view, items, selectedId, onSelect, compact, onScrolle
   const feedsById = feeds && new Map(feeds.map((f) => [f.id, f]));
   // Feed colours tint the unread dots and the placeholder tiles for posts without a picture.
   const feedColors = useDotColors(feeds, colorDots || thumbnails !== "none");
-  const showFeed = typeof view !== "number";
   // Posts without a picture get a tile in their feed's colour, so rows line up, but only in
   // lists that have pictures: text-only blogs keep their full width.
   const reserveThumbnail = thumbnails === "icon" || !!items?.some((it) => it.image);
@@ -75,7 +74,7 @@ export function ItemList({ view, items, selectedId, onSelect, compact, onScrolle
             feed={feedsById?.get(item.feedId)}
             dotColor={colorDots ? feedColors.get(item.feedId) : undefined}
             tileColor={feedColors.get(item.feedId)}
-            showFeed={showFeed}
+            showFeed
             showTime={showsPostTime(size)}
             showThumbnail={thumbnails !== "none"}
             showImage={thumbnails === "image"}

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { ArrowRightIcon, CheckCircle2Icon } from "lucide-react";
 import { FeedIcon } from "@/components/feed-icon";
@@ -5,6 +6,7 @@ import { KofiNote } from "@/components/kofi-note";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { db, type Feed, type Item } from "@/lib/db";
+import { pickCalmLine } from "@/lib/calm";
 import { unreadInView } from "@/lib/feeds";
 import type { FilterablePost } from "@/lib/settings";
 import type { View } from "@/lib/views";
@@ -33,6 +35,8 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
     [view],
   );
   const leftHere = useLiveQuery(() => unreadInView(view, hidden).count(), [view, hidden]);
+  // Picked once per showing, so it doesn't change while the counts update.
+  const [line] = useState(pickCalmLine);
 
   return (
     <ScrollArea className="min-h-0 flex-1">
@@ -64,7 +68,10 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
             Back to the list
           </Button>
         </div>
-        {!leftHere && !next && <KofiNote />}
+        {/* With nothing left anywhere: a calm line, or every 5th time the Ko-fi note instead. */}
+        {!leftHere && !next && (
+          <KofiNote otherwise={<p className="text-foreground/80 animate-in fade-in italic duration-700">{line}</p>} />
+        )}
       </div>
     </ScrollArea>
   );
