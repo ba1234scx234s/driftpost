@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.15 (30 November 2026)
+
+### Changed
+- Configure → Privacy explains that Driftpost runs on Cloudflare, which sees IP addresses like any web host and keeps overall visitor numbers. There's still no analytics script and no cookies.
+
 ## 1.6.14 (30 November 2026)
 
 ### Changed

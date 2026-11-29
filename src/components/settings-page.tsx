@@ -633,6 +633,11 @@ function PrivacyNote() {
         address is counted briefly to stop misuse.
       </p>
       <p>
+        Driftpost and its server run on Cloudflare. Like any web host, Cloudflare sees your IP address when you
+        open Driftpost or it fetches something for you, and keeps overall visitor numbers. Those totals are the
+        only statistics there are: Driftpost has no analytics script and no cookies.
+      </p>
+      <p>
         If you pick a Google font under Appearance, it's loaded from Google, which then sees your IP address. The
         built-in fonts don't contact anyone, and nothing is loaded from Google unless you choose one of its fonts.
       </p>
