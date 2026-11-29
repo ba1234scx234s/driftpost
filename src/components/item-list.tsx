@@ -7,7 +7,7 @@ import { useMarkReadOnScroll } from "@/hooks/use-mark-read-on-scroll";
 import { Skeleton } from "@/components/ui/skeleton";
 import { db, type Feed, type Item } from "@/lib/db";
 import { cachedIconColor, dotColor, iconHost, loadIconColor } from "@/lib/icon-color";
-import { showsPostTime, useSettings } from "@/lib/settings";
+import { shortPostTime, useSettings } from "@/lib/settings";
 import { KofiNote } from "@/components/kofi-note";
 import { pickCalmLine } from "@/lib/calm";
 import { relativeTime } from "@/lib/time";
@@ -75,7 +75,7 @@ export function ItemList({ view, items, selectedId, onSelect, compact, onScrolle
             dotColor={colorDots ? feedColors.get(item.feedId) : undefined}
             tileColor={feedColors.get(item.feedId)}
             showFeed
-            showTime={showsPostTime(size)}
+            shortTime={shortPostTime(size)}
             showThumbnail={thumbnails !== "none"}
             showImage={thumbnails === "image"}
             reserveThumbnail={reserveThumbnail}
@@ -141,7 +141,7 @@ export function ListItemPreview() {
           tileColor={color}
           tileIcon={<DriftpostLogo className="size-7 sm:size-8" />}
           showFeed
-          showTime={showsPostTime(size)}
+          shortTime={shortPostTime(size)}
           showThumbnail={thumbnails !== "none"}
           showImage={thumbnails === "image"}
           reserveThumbnail
@@ -160,7 +160,8 @@ function ItemRow(props: {
   feed?: Feed;
   showFeed: boolean;
   /** The post's time ("2 hours ago"); left out at the largest text sizes. */
-  showTime: boolean;
+  /** "2d" instead of "2 days ago". */
+  shortTime: boolean;
   showThumbnail: boolean;
   /** Use the post's picture when it has one (otherwise always the feed's tile). */
   showImage: boolean;
@@ -211,14 +212,14 @@ function ItemRow(props: {
               />
             )}
             {showFeed && feedTitle && <span className="truncate">{feedTitle}</span>}
-            {props.showTime && (
-              <>
-                {showFeed && feedTitle && <span aria-hidden>·</span>}
-                <time dateTime={new Date(item.published).toISOString()} className="shrink-0">
-                  {relativeTime(item.published)}
-                </time>
-              </>
-            )}
+            {showFeed && feedTitle && <span aria-hidden>·</span>}
+            <time
+              dateTime={new Date(item.published).toISOString()}
+              title={props.shortTime ? relativeTime(item.published) : undefined}
+              className="shrink-0"
+            >
+              {relativeTime(item.published, undefined, props.shortTime)}
+            </time>
           </div>
           <h2
             className={cn(

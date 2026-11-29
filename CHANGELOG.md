@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.6.11 (30 November 2026)
+
+### Changed
+- Post times show at every text size again. At XXL and XXXL they're shortened, like "2d" for 2 days ago.
+
 ## 1.6.10 (30 November 2026)
 
 ### New

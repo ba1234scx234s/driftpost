@@ -17,9 +17,9 @@ export const SIZES = {
 } as const;
 export type SizeId = keyof typeof SIZES;
 
-/** At the largest text sizes the lists leave out each post's time, to give the feed name room. */
-export function showsPostTime(size: SizeId): boolean {
-  return size !== "xxl" && size !== "xxxl";
+/** At the largest text sizes the lists shorten each post's time ("2d"), to give the feed name room. */
+export function shortPostTime(size: SizeId): boolean {
+  return size === "xxl" || size === "xxxl";
 }
 
 /** The text size to use, in pixels. */
