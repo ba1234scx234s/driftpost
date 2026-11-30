@@ -1,0 +1,26 @@
+# Driftpost
+
+> Driftpost is a calm, free and open-source RSS and Atom feed reader for blogs and news sites, used in the browser at https://driftpost.app. There's no account or login, and no ads, tracking or algorithm. Feeds, read status and settings are stored only in the user's own browser, not on a server.
+
+Key facts:
+
+- Follow any site by pasting its address (Driftpost finds its feed), picking from Discover, or importing an OPML file.
+- Posts from all followed sites appear in one list, newest first. Nothing is ranked, boosted or promoted.
+- Articles open in a clean reader with the full text, a choice of font, text size and line height, and light or dark mode.
+- Filters hide posts by topic, tag or words in the title.
+- A backup file moves everything to another browser. Each browser keeps its own data; there is no sync.
+- Driftpost's server only fetches feeds, article pages and site icons on the user's behalf, because most sites don't let browsers read their feeds directly. It stores nothing about who asked.
+- It's free, with optional tips through Ko-fi. The code is MIT licensed.
+
+## Links
+
+- [Driftpost](https://driftpost.app): the app itself
+- [Source code](https://github.com/ba1234scx234s/driftpost): README with features and screenshots
+- [What's new](https://github.com/ba1234scx234s/driftpost/blob/main/CHANGELOG.md): changes in each version
+- [Releases](https://github.com/ba1234scx234s/driftpost/releases)
+- [Licence](https://github.com/ba1234scx234s/driftpost/blob/main/LICENSE): MIT
+
+## Contact
+
+- [Email](mailto:driftpost_app@pm.me)
+- [Report an issue](https://github.com/ba1234scx234s/driftpost/issues)
