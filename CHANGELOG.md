@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.9.1 (30 November 2026)
+
+### Fixed
+- YouTube thumbnails in the article list no longer show black bars above and below the picture.
+
 ## 1.9.0 (30 November 2026)
 
 ### New

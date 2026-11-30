@@ -24,3 +24,11 @@ export function youTubeId(link: string | undefined): string | undefined {
 export function youTubeThumbnail(id: string): string {
   return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 }
+
+/**
+ * YouTube's 4:3 stills (default, hqdefault, sddefault) have black bars baked in above and below
+ * the video. Its mqdefault still is a true 16:9 crop, so list thumbnails use that instead.
+ */
+export function withoutLetterbox(image: string): string {
+  return image.replace(/^(https:\/\/i\d?\.ytimg\.com\/vi(?:_webp)?\/[\w-]{11}\/)(?:hq|sd)?default(\.\w+)$/, "$1mqdefault$2");
+}

@@ -13,6 +13,7 @@ import { pickCalmLine } from "@/lib/calm";
 import { relativeTime } from "@/lib/time";
 import { cn } from "@/lib/utils";
 import type { View } from "@/lib/views";
+import { withoutLetterbox } from "@/lib/youtube";
 
 interface Props {
   view: View;
@@ -183,7 +184,7 @@ function ItemRow(props: {
   const { item, feed, showFeed, selected, compact } = props;
   const feedTitle = feed?.title;
   const [broken, setBroken] = useState(false);
-  const picture = props.showImage && item.image && !broken ? item.image : undefined;
+  const picture = props.showImage && item.image && !broken ? withoutLetterbox(item.image) : undefined;
   const ref = useRef<HTMLButtonElement>(null);
 
   // Keep the selected post in view when stepping through with the arrow keys.
