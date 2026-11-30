@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.10.0 (30 November 2026)
+
+### New
+- Delete all data, at the end of Configure → Privacy: removes your feeds, posts, read status, settings and filters from this browser after you confirm, and starts Driftpost afresh.
+
 ## 1.9.2 (30 November 2026)
 
 ### Added

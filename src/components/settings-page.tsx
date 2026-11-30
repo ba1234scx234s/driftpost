@@ -13,6 +13,7 @@ import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { TOPIC_IDS, TOPICS, type TopicId } from "@/lib/topics";
 import { BackupSection } from "@/components/backup-section";
 import { OpmlSection } from "@/components/opml-section";
+import { DeleteDataSection } from "@/components/delete-data-section";
 import { Acknowledgement } from "@/components/acknowledgement";
 import { KofiButton } from "@/components/kofi-note";
 import { KOFI_URL, rememberKofiFollowed } from "@/lib/kofi";
@@ -242,6 +243,7 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
     "privacy": (
       <Section title="Privacy">
         <PrivacyNote />
+        <DeleteDataSection />
       </Section>
     ),
     "faq": (
