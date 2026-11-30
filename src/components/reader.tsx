@@ -118,15 +118,14 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
       <SelectionFilter containerRef={articleRef} />
       <article ref={articleRef} className="mx-auto max-w-[68ch] px-5 py-8 sm:px-8">
         <p className="text-muted-foreground mb-2 text-sm">
-          {feed?.title}
-          {live.author && feed?.title !== live.author && <> · {live.author}</>}
+          {feed?.title && <>{feed.title} · </>}
+          <time dateTime={date.toISOString()}>
+            {date.toLocaleString(undefined, { dateStyle: "long", timeStyle: "short" })}
+          </time>
         </p>
         <h1 className="font-heading text-2xl leading-tight font-semibold tracking-tight text-balance sm:text-3xl">
           {live.title}
         </h1>
-        <time dateTime={date.toISOString()} className="text-muted-foreground mt-2 block text-sm">
-          {date.toLocaleString(undefined, { dateStyle: "long", timeStyle: "short" })}
-        </time>
         <PostTags item={live} />
 
         {full === "loading" && (

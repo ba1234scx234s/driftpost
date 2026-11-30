@@ -8,6 +8,11 @@ What's new in each version of Driftpost. Each version is also a [release on GitH
 - Backups are much smaller: about 15 times smaller for a typical reader. The file is now gzipped (`.json.gz`), and it leaves out what can be downloaded again: full text pulled from web pages, and the article text of posts you've read and not starred. Their title, summary, link, image and read status are still kept, and opening one after a restore loads the article again.
 - Restore accepts both the new `.json.gz` backups and older `.json` ones.
 
+## 1.7.1 (30 November 2026)
+
+### Changed
+- In the reader, the date sits next to the feed name above the title, instead of the author. Some feeds put long credits in the author field.
+
 ## 1.7.0 (30 November 2026)
 
 ### New
