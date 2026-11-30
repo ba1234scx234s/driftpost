@@ -16,6 +16,8 @@ Key facts:
 
 - [Driftpost](https://driftpost.app): the app itself
 - [Source code](https://github.com/ba1234scx234s/driftpost): README with features and screenshots
+- [FAQ](https://github.com/ba1234scx234s/driftpost/blob/main/docs/FAQ.md): common questions
+- [Privacy](https://github.com/ba1234scx234s/driftpost/blob/main/docs/PRIVACY.md): what is and isn't stored, and who sees what
 - [What's new](https://github.com/ba1234scx234s/driftpost/blob/main/CHANGELOG.md): changes in each version
 - [Releases](https://github.com/ba1234scx234s/driftpost/releases)
 - [Licence](https://github.com/ba1234scx234s/driftpost/blob/main/LICENSE): MIT

@@ -1,5 +1,7 @@
 // Parses RSS 2.0, RSS 1.0 (RDF), Atom and JSON Feed into one shape.
 
+import i18n from "../i18n";
+
 export interface ParsedItem {
   guid: string;
   title: string;
@@ -23,7 +25,7 @@ export interface ParsedFeed {
 
 export class NotAFeedError extends Error {
   constructor() {
-    super("This doesn't look like a feed");
+    super(i18n.t("errors.notAFeed"));
   }
 }
 

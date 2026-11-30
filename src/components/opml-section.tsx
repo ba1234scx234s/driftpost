@@ -1,6 +1,8 @@
 import { useRef, useState, type ChangeEvent } from "react";
 import { DownloadIcon, Loader2Icon, UploadIcon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
+import i18n from "@/i18n";
 import { Button } from "@/components/ui/button";
 import { exportOpml, importOpml } from "@/lib/feeds";
 
@@ -8,10 +10,11 @@ const MAX_FILE_BYTES = 2 * 1024 * 1024;
 
 /** Configure → Import & export feeds: move subscriptions to and from other feed readers. */
 export function OpmlSection() {
+  const { t } = useTranslation();
   async function handleExport() {
     const { text, count } = await exportOpml();
     if (!count) {
-      toast("You don't follow any feeds yet");
+      toast(t("opml.toast.noFeeds"));
       return;
     }
     const url = URL.createObjectURL(new Blob([text], { type: "text/x-opml;charset=utf-8" }));
@@ -20,7 +23,7 @@ export function OpmlSection() {
     a.download = `driftpost-subscriptions-${new Date().toISOString().slice(0, 10)}.opml`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    toast.success(`Exported ${count} ${count === 1 ? "feed" : "feeds"}`);
+    toast.success(t("opml.toast.exported", { count }));
   }
 
   return (
@@ -28,14 +31,15 @@ export function OpmlSection() {
       <ImportOpmlButton />
       <Button variant="outline" onClick={handleExport}>
         <DownloadIcon />
-        Export OPML
+        {t("opml.export")}
       </Button>
     </div>
   );
 }
 
 /** Picks an OPML file from another feed reader and follows every feed in it. */
-export function ImportOpmlButton({ label = "Import OPML" }: { label?: string }) {
+export function ImportOpmlButton({ label }: { label?: string }) {
+  const { t } = useTranslation();
   const fileInput = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
 
@@ -44,15 +48,15 @@ export function ImportOpmlButton({ label = "Import OPML" }: { label?: string }) 
     e.target.value = ""; // allow picking the same file again
     if (!file) return;
     if (file.size > MAX_FILE_BYTES) {
-      toast.error("That file is too large to be an OPML file");
+      toast.error(t("opml.toast.tooLarge"));
       return;
     }
 
     setBusy(true);
-    const id = toast.loading("Reading subscriptions…");
+    const id = toast.loading(t("opml.toast.reading"));
     try {
       const result = await importOpml(await file.text(), (done, total) => {
-        if (total) toast.loading(`Fetching feeds… ${done} of ${total}`, { id });
+        if (total) toast.loading(t("opml.toast.fetching", { done, total }), { id });
       });
       toast.success(importSummary(result), {
         id,
@@ -60,7 +64,7 @@ export function ImportOpmlButton({ label = "Import OPML" }: { label?: string }) 
         duration: result.duplicates.length ? 8000 : undefined,
       });
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Import failed", { id });
+      toast.error(err instanceof Error ? err.message : t("opml.toast.failed"), { id });
     } finally {
       setBusy(false);
     }
@@ -70,7 +74,7 @@ export function ImportOpmlButton({ label = "Import OPML" }: { label?: string }) 
     <>
       <Button variant="outline" onClick={() => fileInput.current?.click()} disabled={busy}>
         {busy ? <Loader2Icon className="animate-spin" /> : <UploadIcon />}
-        {label}
+        {label ?? t("opml.import")}
       </Button>
       <input
         ref={fileInput}
@@ -84,10 +88,11 @@ export function ImportOpmlButton({ label = "Import OPML" }: { label?: string }) 
 }
 
 function importSummary({ added, duplicates, failed }: { added: number; duplicates: string[]; failed: number }): string {
-  if (!added) return duplicates.length ? "You already follow every feed in that file" : "Nothing to import";
-  const parts = [`Imported ${added} ${added === 1 ? "feed" : "feeds"}`];
-  if (duplicates.length) parts.push(`${duplicates.length} already followed`);
-  if (failed) parts.push(`${failed} couldn't load right now`);
+  const t = i18n.t.bind(i18n);
+  if (!added) return duplicates.length ? t("opml.summary.allFollowed") : t("opml.summary.nothing");
+  const parts = [t("opml.summary.imported", { count: added })];
+  if (duplicates.length) parts.push(t("opml.summary.alreadyFollowed", { count: duplicates.length }));
+  if (failed) parts.push(t("opml.summary.failed", { count: failed }));
   return parts.join(" · ");
 }
 
@@ -96,6 +101,6 @@ function duplicateNote(duplicates: string[]): string | undefined {
   if (!duplicates.length) return undefined;
   const names = [...new Set(duplicates)];
   const shown = names.slice(0, 3).join(", ");
-  const more = names.length > 3 ? ` and ${names.length - 3} more` : "";
-  return `Skipped, already following: ${shown}${more}`;
+  if (names.length > 3) return i18n.t("opml.duplicateNoteMore", { shown, count: names.length - 3 });
+  return i18n.t("opml.duplicateNote", { shown });
 }

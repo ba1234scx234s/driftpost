@@ -1,5 +1,7 @@
 // Client side of the Worker's /api/fetch proxy.
 
+import i18n from "../i18n";
+
 export interface ProxyResult {
   status: number;
   notModified: boolean;
@@ -10,7 +12,10 @@ export interface ProxyResult {
   lastModified?: string;
 }
 
-export class FetchError extends Error {}
+export class FetchError extends Error {
+  /** True when the browser couldn't reach our own server, so the feed isn't to blame. */
+  offline = false;
+}
 
 export async function fetchViaProxy(
   url: string,
@@ -24,16 +29,20 @@ export async function fetchViaProxy(
   try {
     res = await fetch(`/api/fetch?url=${encodeURIComponent(url)}`, { headers });
   } catch {
-    throw new FetchError("You seem to be offline");
+    const error = new FetchError(i18n.t("errors.offline"));
+    error.offline = true;
+    throw error;
   }
-  if (!res.ok) throw new FetchError((await res.text()) || `Request failed (${res.status})`);
+  if (!res.ok) throw new FetchError((await res.text()) || i18n.t("errors.requestFailed", { status: res.status }));
 
   const status = Number(res.headers.get("X-Upstream-Status") ?? 0);
   if (status === 304) {
     return { status, notModified: true, text: "", contentType: "", finalUrl: url };
   }
   if (status >= 400 || status === 0) {
-    throw new FetchError(status === 404 ? "Nothing found at that address (404)" : `The site answered with an error (${status})`);
+    throw new FetchError(
+      status === 404 ? i18n.t("errors.notFound404") : i18n.t("errors.siteError", { status }),
+    );
   }
 
   return {

@@ -1,6 +1,7 @@
 import { useRef, useState, type ChangeEvent } from "react";
 import { HardDriveDownloadIcon, HardDriveUploadIcon, Loader2Icon } from "lucide-react";
 import { toast } from "sonner";
+import { Trans, useTranslation } from "react-i18next";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -29,6 +30,7 @@ type Pending = { backup: ReturnType<typeof readBackup>; summary: BackupSummary }
 
 /** Configure → Backup & restore: download everything as one file, or restore from one. */
 export function BackupSection() {
+  const { t } = useTranslation();
   const [saving, setSaving] = useState(false);
   const { lastBackupAt } = useSettings();
 
@@ -36,9 +38,9 @@ export function BackupSection() {
     setSaving(true);
     try {
       const summary = await downloadBackup();
-      toast.success("Backup downloaded", { description: describe(summary) });
+      toast.success(t("backup.toast.downloaded"), { description: describe(summary) });
     } catch {
-      toast.error("Couldn't make the backup");
+      toast.error(t("backup.toast.downloadFailed"));
     } finally {
       setSaving(false);
     }
@@ -49,18 +51,23 @@ export function BackupSection() {
       <div className="flex flex-wrap gap-2">
         <Button variant="outline" onClick={download} disabled={saving}>
           {saving ? <Loader2Icon className="animate-spin" /> : <HardDriveDownloadIcon />}
-          Download backup
+          {t("backup.download")}
         </Button>
         <RestoreBackupButton />
       </div>
       <p className="text-muted-foreground text-sm">
-        Last backup:{" "}
         {lastBackupAt ? (
-          <time dateTime={new Date(lastBackupAt).toISOString()} title={new Date(lastBackupAt).toLocaleString()}>
-            {daysAgo(lastBackupAt)}
-          </time>
+          <Trans
+            i18nKey="backup.lastBackup"
+            values={{ when: daysAgo(lastBackupAt) }}
+            components={{
+              time: (
+                <time dateTime={new Date(lastBackupAt).toISOString()} title={new Date(lastBackupAt).toLocaleString()} />
+              ),
+            }}
+          />
         ) : (
-          "never"
+          t("backup.lastBackupNever")
         )}
       </p>
     </>
@@ -68,7 +75,8 @@ export function BackupSection() {
 }
 
 /** Picks a Driftpost backup file and, once confirmed, replaces everything in this browser with it. */
-export function RestoreBackupButton({ label = "Restore from backup" }: { label?: string }) {
+export function RestoreBackupButton({ label }: { label?: string }) {
+  const { t } = useTranslation();
   const fileInput = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<Pending | null>(null);
   const [restoring, setRestoring] = useState(false);
@@ -81,7 +89,7 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
       const backup = readBackup(await readBackupFile(file));
       setPending({ backup, summary: summarise(backup) });
     } catch (err) {
-      toast.error(err instanceof BackupError ? err.message : "Couldn't read that file");
+      toast.error(err instanceof BackupError ? err.message : t("backup.toast.readFailed"));
     }
   }
 
@@ -90,13 +98,13 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
     setRestoring(true);
     try {
       await restoreBackup(pending.backup);
-      toast.success("Backup restored");
+      toast.success(t("backup.toast.restored"));
       // Start fresh so every screen, the theme and the font pick up the restored state.
       setTimeout(() => window.location.reload(), 600);
     } catch {
       setRestoring(false);
       setPending(null);
-      toast.error("Couldn't restore the backup. Nothing was changed.");
+      toast.error(t("backup.toast.restoreFailed"));
     }
   }
 
@@ -104,21 +112,20 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
     <>
       <Button variant="outline" onClick={() => fileInput.current?.click()}>
         <HardDriveUploadIcon />
-        {label}
+        {label ?? t("backup.restore")}
       </Button>
       <input ref={fileInput} type="file" accept=".json,.gz,application/json,application/gzip" className="hidden" onChange={pick} />
 
       <AlertDialog open={!!pending} onOpenChange={(open) => !open && !restoring && setPending(null)}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Replace everything with this backup?</AlertDialogTitle>
+            <AlertDialogTitle>{t("backup.confirm.title")}</AlertDialogTitle>
             <AlertDialogDescription>
-              {pending && describe(pending.summary)}. Your current feeds, posts, read status and settings in this
-              browser are replaced by the backup's. Download a backup first if you want to keep them.
+              {t("backup.confirm.description", { summary: pending ? describe(pending.summary) : "" })}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel disabled={restoring}>Cancel</AlertDialogCancel>
+            <AlertDialogCancel disabled={restoring}>{t("backup.confirm.cancel")}</AlertDialogCancel>
             <AlertDialogAction
               variant="destructive"
               disabled={restoring}
@@ -128,7 +135,7 @@ export function RestoreBackupButton({ label = "Restore from backup" }: { label?:
               }}
             >
               {restoring && <Loader2Icon className="animate-spin" />}
-              Replace and restore
+              {t("backup.confirm.action")}
             </AlertDialogAction>
           </AlertDialogFooter>
         </AlertDialogContent>

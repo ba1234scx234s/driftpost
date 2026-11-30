@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
+import { useTranslation } from "react-i18next";
 import { CircleAlertIcon, InboxIcon, RotateCcwClockIcon, SunIcon } from "lucide-react";
 import { FeedIcon } from "@/components/feed-icon";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -17,6 +18,7 @@ interface Props {
 }
 
 export function FeedSidebar({ selected, onSelect, hidden }: Props) {
+  const { t } = useTranslation();
   const feeds = useLiveQuery(() => db.feeds.orderBy("addedAt").toArray(), []) ?? [];
   // Unread counts stay small and quiet on purpose.
   const today = startOfToday();
@@ -42,29 +44,29 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
 
   return (
     <ScrollArea className="min-h-0 flex-1">
-      <nav className="flex flex-col gap-0.5 p-2" aria-label="Feeds">
+      <nav className="flex flex-col gap-0.5 p-2" aria-label={t("sidebar.feeds")}>
         <SidebarRow
           active={selected === "all"}
           onClick={() => onSelect("all")}
           icon={<InboxIcon className="size-4" />}
-          label="All posts"
+          label={t("sidebar.allPosts")}
           count={unread ? [...unread.counts.values()].reduce((a, b) => a + b, 0) : undefined}
         />
         <SidebarRow
           active={selected === "yesterday"}
           onClick={() => onSelect("yesterday")}
           icon={<RotateCcwClockIcon className="size-4" />}
-          label="Yesterday"
+          label={t("sidebar.yesterday")}
           count={unread?.yesterday}
         />
         <SidebarRow
           active={selected === "today"}
           onClick={() => onSelect("today")}
           icon={<SunIcon className="size-4" />}
-          label="Today"
+          label={t("sidebar.today")}
           count={unread?.today}
         />
-        {feeds.length > 0 && <p className="text-muted-foreground px-2 pt-4 pb-1 text-xs font-medium">Feeds</p>}
+        {feeds.length > 0 && <p className="text-muted-foreground px-2 pt-4 pb-1 text-xs font-medium">{t("sidebar.feeds")}</p>}
         {shownFeeds.map((feed) => (
           <SidebarRow
             key={feed.id}
@@ -84,12 +86,12 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
             className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 mt-1 self-start rounded-sm px-2 py-1 text-xs underline-offset-2 outline-none hover:underline focus-visible:ring-[3px]"
           >
             {showReadFeeds
-              ? "Hide read feeds"
-              : `${readFeedCount} ${readFeedCount === 1 ? "feed" : "feeds"} read`}
+              ? t("sidebar.hideReadFeeds")
+              : t("sidebar.readFeeds", { count: readFeedCount })}
           </button>
         )}
         {feeds.length === 0 && (
-          <p className="text-muted-foreground px-2 pt-4 text-sm">Add a site above to start reading.</p>
+          <p className="text-muted-foreground px-2 pt-4 text-sm">{t("sidebar.empty")}</p>
         )}
       </nav>
     </ScrollArea>
@@ -104,6 +106,7 @@ export function SidebarRow(props: {
   count?: number;
   error?: string;
 }) {
+  const { t } = useTranslation();
   return (
     <div
       className={cn(
@@ -122,7 +125,7 @@ export function SidebarRow(props: {
         {props.error && (
           <Tooltip>
             <TooltipTrigger asChild>
-              <CircleAlertIcon className="text-destructive size-3.5 shrink-0" aria-label="Last refresh failed" />
+              <CircleAlertIcon className="text-destructive size-3.5 shrink-0" aria-label={t("sidebar.refreshFailed")} />
             </TooltipTrigger>
             <TooltipContent>{props.error}</TooltipContent>
           </Tooltip>

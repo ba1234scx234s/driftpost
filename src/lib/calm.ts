@@ -1,23 +1,11 @@
 // A short calm line under "You're all caught up", picked at random each time the end of a
 // list shows. Written for Driftpost; nothing is fetched.
 
-const LINES = [
-  "Breathe in. Breathe out.",
-  "The tide can wait.",
-  "Time to look out the window.",
-  "Go stretch your legs.",
-  "The internet will still be here later.",
-  "Maybe make a cup of tea.",
-  "Nothing to chase.",
-  "Rest your eyes.",
-  "Have a glass of water.",
-  "Enough for now.",
-  "Step outside.",
-  "Calm is fine.",
-  "Put your feet up.",
-  "Quiet is good too.",
-  "Let your thoughts drift.",
-];
+import i18n from "../i18n";
+import type en from "../locales/en.json";
+
+/** How many sayings there are: keys calm.0 to calm.14 in the language files. */
+const LINE_COUNT = 15;
 
 const LAST_KEY = "driftpost:calm-line";
 
@@ -29,12 +17,12 @@ export function pickCalmLine(): string {
   } catch {
     // Private windows can refuse storage; a repeat now and then is fine.
   }
-  let i = Math.floor(Math.random() * LINES.length);
-  if (i === last) i = (i + 1) % LINES.length;
+  let i = Math.floor(Math.random() * LINE_COUNT);
+  if (i === last) i = (i + 1) % LINE_COUNT;
   try {
     localStorage.setItem(LAST_KEY, String(i));
   } catch {
     // As above.
   }
-  return LINES[i];
+  return i18n.t(`calm.${i}` as `calm.${keyof typeof en.calm}`);
 }

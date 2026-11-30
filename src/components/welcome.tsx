@@ -1,4 +1,5 @@
 import type { ComponentType, SVGProps } from "react";
+import { Trans, useTranslation } from "react-i18next";
 import {
   BookOpenIcon,
   BotOffIcon,
@@ -15,42 +16,15 @@ import { ImportOpmlButton } from "@/components/opml-section";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
-const POINTS: {
-  icon: ComponentType<SVGProps<SVGSVGElement>>;
-  title: string;
-  text: string;
-}[] = [
-  {
-    icon: UserRoundXIcon,
-    title: "No account, no login",
-    text: "There's nothing to sign up for. Open Driftpost and start reading.",
-  },
-  {
-    icon: HardDriveIcon,
-    title: "Nothing saved on a server",
-    text: "Your feeds, read status and settings stay in this browser only. Nobody else can see them.",
-  },
-  {
-    icon: EyeOffIcon,
-    title: "No ads, no tracking",
-    text: "Nobody watches what you read, and nothing on the page is trying to sell you something.",
-  },
-  {
-    icon: WandSparklesIcon,
-    title: "No algorithm",
-    text: "Just the posts from the sites you choose, newest first. Nothing is ranked, boosted, or promoted.",
-  },
-  {
-    icon: BotOffIcon,
-    title: "No AI that learns from you",
-    text: "No AI agents, and nothing that learns from what you read or builds a profile of you.",
-  },
-  {
-    icon: BookOpenIcon,
-    title: "Calm reading",
-    text: "Full articles in a clean reader, and filters for topics and words you'd rather skip.",
-  },
-];
+/** Each point's title and text are under welcome.points.<id> in the language files. */
+const POINTS = [
+  { icon: UserRoundXIcon, id: "noAccount" },
+  { icon: HardDriveIcon, id: "noServer" },
+  { icon: EyeOffIcon, id: "noAds" },
+  { icon: WandSparklesIcon, id: "noAlgorithm" },
+  { icon: BotOffIcon, id: "noAi" },
+  { icon: BookOpenIcon, id: "calm" },
+] as const satisfies { icon: ComponentType<SVGProps<SVGSVGElement>>; id: string }[];
 
 /** What someone sees before they follow anything. */
 export function Welcome({
@@ -61,6 +35,7 @@ export function Welcome({
   /** On phones the address box is inside the menu: this opens it. */
   onOpenMenu?: () => void;
 }) {
+  const { t } = useTranslation();
   return (
     <ScrollArea className="min-h-0 flex-1">
       {/* Sized by the space the page has (not the window), so it widens to three columns on big screens. */}
@@ -68,17 +43,17 @@ export function Welcome({
         <div className="mx-auto flex max-w-xl flex-col gap-8 px-6 py-12 sm:py-16 @4xl:max-w-5xl @4xl:gap-10 @4xl:py-20">
           <div className="flex flex-col gap-3">
             <Logo className="size-10" aria-hidden title="" />
-            <h2 className="font-heading text-2xl font-semibold tracking-tight @4xl:text-3xl">Welcome to Driftpost</h2>
-            <p className="text-muted-foreground">A calm reader for blogs and news sites.</p>
+            <h2 className="font-heading text-2xl font-semibold tracking-tight @4xl:text-3xl">{t("welcome.heading")}</h2>
+            <p className="text-muted-foreground">{t("welcome.tagline")}</p>
           </div>
 
           <ul className="grid gap-5 @lg:grid-cols-2 @4xl:grid-cols-3 @4xl:gap-x-10 @4xl:gap-y-8">
-            {POINTS.map(({ icon: Icon, title, text }) => (
-              <li key={title} className="flex gap-3">
+            {POINTS.map(({ icon: Icon, id }) => (
+              <li key={id} className="flex gap-3">
                 <Icon className="text-muted-foreground mt-0.5 size-5 shrink-0" aria-hidden />
                 <div className="flex flex-col gap-0.5">
-                  <p className="text-sm font-medium">{title}</p>
-                  <p className="text-muted-foreground text-sm">{text}</p>
+                  <p className="text-sm font-medium">{t(`welcome.points.${id}.title`)}</p>
+                  <p className="text-muted-foreground text-sm">{t(`welcome.points.${id}.text`)}</p>
                 </div>
               </li>
             ))}
@@ -88,19 +63,26 @@ export function Welcome({
             <div className="flex flex-wrap gap-2">
               <Button onClick={onDiscover}>
                 <CompassIcon />
-                Discover feeds to follow
+                {t("welcome.discover")}
               </Button>
-              <ImportOpmlButton label="Import OPML" />
-              <RestoreBackupButton label="Restore Driftpost backup" />
+              <ImportOpmlButton label={t("welcome.importOpml")} />
+              <RestoreBackupButton label={t("welcome.restoreBackup")} />
             </div>
             {/* On phones the address box is tucked into the menu. */}
             {onOpenMenu && (
               <p className="text-muted-foreground text-sm">
-                Or{" "}
-                <button type="button" onClick={onOpenMenu} className="text-foreground underline underline-offset-4">
-                  open the menu
-                </button>{" "}
-                and paste any website's address.
+                <Trans
+                  i18nKey="welcome.openMenu"
+                  components={{
+                    menu: (
+                      <button
+                        type="button"
+                        onClick={onOpenMenu}
+                        className="text-foreground underline underline-offset-4"
+                      />
+                    ),
+                  }}
+                />
               </p>
             )}
           </div>

@@ -1,5 +1,6 @@
 // OPML: the standard file format for moving subscriptions between feed readers.
 
+import i18n from "../i18n";
 import type { Feed } from "./db";
 
 export interface OpmlFeed {
@@ -15,10 +16,10 @@ export class OpmlError extends Error {}
 export function parseOpml(text: string): OpmlFeed[] {
   const doc = new DOMParser().parseFromString(text, "application/xml");
   if (doc.getElementsByTagName("parsererror").length || doc.documentElement.localName !== "opml") {
-    throw new OpmlError("That file isn't a valid OPML file");
+    throw new OpmlError(i18n.t("errors.notOpml"));
   }
   const body = Array.from(doc.documentElement.children).find((c) => c.localName === "body");
-  if (!body) throw new OpmlError("That OPML file has no subscriptions");
+  if (!body) throw new OpmlError(i18n.t("errors.opmlEmpty"));
 
   const found = new Map<string, OpmlFeed>();
   const walk = (el: Element, folder?: string) => {

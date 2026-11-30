@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Loader2Icon } from "lucide-react";
 import { toast } from "sonner";
+import { Trans, useTranslation } from "react-i18next";
 import { Row } from "@/components/settings-page";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -30,6 +31,7 @@ const CUSTOM = "__custom";
 
 /** Font setting: the built-in fonts, or any family from Google Fonts. */
 export function FontPicker({ font }: { font: string }) {
+  const { t } = useTranslation();
   const current = googleFamily(font);
   const [choosing, setChoosing] = useState(false);
 
@@ -48,12 +50,12 @@ export function FontPicker({ font }: { font: string }) {
   return (
     <>
       <Row
-        label="Font"
+        label={t("fontPicker.label")}
         htmlFor="font"
         stacked
         hint={
           current || choosing
-            ? "Google Fonts are loaded from Google, which then sees your IP address. Built-in fonts don't contact anyone."
+            ? t("fontPicker.hint")
             : undefined
         }
       >
@@ -63,7 +65,7 @@ export function FontPicker({ font }: { font: string }) {
           </SelectTrigger>
           <SelectContent>
             <SelectGroup>
-              <SelectLabel>Built in</SelectLabel>
+              <SelectLabel>{t("fontPicker.builtIn")}</SelectLabel>
               {Object.entries(BUILT_IN_FONTS).map(([id, f]) => (
                 <SelectItem key={id} value={id} style={{ fontFamily: f.stack }}>
                   {f.label}
@@ -78,7 +80,7 @@ export function FontPicker({ font }: { font: string }) {
                   {current}
                 </SelectItem>
               )}
-              <SelectItem value={CUSTOM}>Another Google font…</SelectItem>
+              <SelectItem value={CUSTOM}>{t("fontPicker.anotherGoogleFont")}</SelectItem>
             </SelectGroup>
           </SelectContent>
         </Select>
@@ -89,6 +91,7 @@ export function FontPicker({ font }: { font: string }) {
 }
 
 function GoogleFontForm({ onDone }: { onDone: () => void }) {
+  const { t } = useTranslation();
   const [name, setName] = useState("");
   const [busy, setBusy] = useState(false);
   const family = normaliseFamily(name);
@@ -96,8 +99,8 @@ function GoogleFontForm({ onDone }: { onDone: () => void }) {
 
   // The font menu hands focus back to its button as it closes; take it after that.
   useEffect(() => {
-    const t = setTimeout(() => inputRef.current?.focus(), 50);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => inputRef.current?.focus(), 50);
+    return () => clearTimeout(timer);
   }, []);
 
   async function apply(e?: FormEvent, value = family) {
@@ -110,14 +113,14 @@ function GoogleFontForm({ onDone }: { onDone: () => void }) {
     for (const attempt of attempts) {
       if (await loadGoogleFont(attempt)) {
         await updateSettings({ font: googleFontId(attempt) });
-        toast.success(`Font set to ${attempt}`);
+        toast.success(t("fontPicker.toast.set", { font: attempt }));
         setBusy(false);
         onDone();
         return;
       }
     }
     setBusy(false);
-    toast.error(`Couldn't find “${value}” on Google Fonts. Check the spelling on fonts.google.com.`);
+    toast.error(t("fontPicker.toast.notFound", { font: value }));
   }
 
   return (
@@ -126,8 +129,8 @@ function GoogleFontForm({ onDone }: { onDone: () => void }) {
         <Input
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="Font name, e.g. Lora"
-          aria-label="Google Fonts family name"
+          placeholder={t("fontPicker.placeholder")}
+          aria-label={t("fontPicker.familyLabel")}
           ref={inputRef}
           autoComplete="off"
           spellCheck={false}
@@ -135,24 +138,34 @@ function GoogleFontForm({ onDone }: { onDone: () => void }) {
         />
         <Button type="submit" disabled={!family || busy}>
           {busy && <Loader2Icon className="animate-spin" />}
-          Use font
+          {t("fontPicker.useFont")}
         </Button>
         <Button type="button" variant="ghost" onClick={onDone}>
-          Cancel
+          {t("fontPicker.cancel")}
         </Button>
       </form>
       <div className="text-muted-foreground flex flex-wrap items-center gap-1.5 text-xs">
-        <span>Try:</span>
+        <span>{t("fontPicker.try")}</span>
         {GOOGLE_FONT_IDEAS.map((idea) => (
           <Button key={idea} type="button" variant="outline" size="xs" disabled={busy} onClick={() => void apply(undefined, idea)}>
             {idea}
           </Button>
         ))}
         <span>
-          or browse{" "}
-          <a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-            fonts.google.com
-          </a>
+          <Trans
+            i18nKey="fontPicker.browse"
+            components={{
+              link: (
+                // eslint-disable-next-line jsx-a11y/anchor-has-content
+                <a
+                  href="https://fonts.google.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-2"
+                />
+              ),
+            }}
+          />
         </span>
       </div>
     </div>

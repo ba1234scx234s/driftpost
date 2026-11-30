@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { EllipsisIcon, PencilIcon, Trash2Icon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -33,6 +34,7 @@ import { MAX_TITLE_LENGTH, renameFeed, unsubscribe } from "@/lib/feeds";
 
 /** The ⋯ menu next to a feed's title: rename or unfollow it. */
 export function FeedMenu({ feed, onUnfollowed }: { feed: Feed; onUnfollowed: () => void }) {
+  const { t } = useTranslation();
   const [renaming, setRenaming] = useState(false);
   const [confirming, setConfirming] = useState(false);
 
@@ -40,19 +42,19 @@ export function FeedMenu({ feed, onUnfollowed }: { feed: Feed; onUnfollowed: () 
     <>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Button variant="ghost" size="icon-sm" aria-label={`Options for ${feed.title}`}>
+          <Button variant="ghost" size="icon-sm" aria-label={t("feedMenu.options", { title: feed.title })}>
             <EllipsisIcon />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" className="w-44">
           <DropdownMenuItem onSelect={() => setRenaming(true)}>
             <PencilIcon />
-            Rename…
+            {t("feedMenu.rename")}
           </DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuItem variant="destructive" onSelect={() => setConfirming(true)}>
             <Trash2Icon />
-            Unfollow…
+            {t("feedMenu.unfollowMenu")}
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
@@ -62,22 +64,22 @@ export function FeedMenu({ feed, onUnfollowed }: { feed: Feed; onUnfollowed: () 
       <AlertDialog open={confirming} onOpenChange={setConfirming}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Unfollow {feed.title}?</AlertDialogTitle>
+            <AlertDialogTitle>{t("feedMenu.unfollow.title", { title: feed.title })}</AlertDialogTitle>
             <AlertDialogDescription>
-              Its posts are removed from Driftpost. You can follow it again later.
+              {t("feedMenu.unfollow.description")}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel>Cancel</AlertDialogCancel>
+            <AlertDialogCancel>{t("feedMenu.cancel")}</AlertDialogCancel>
             <AlertDialogAction
               variant="destructive"
               onClick={async () => {
                 await unsubscribe(feed.id);
-                toast(`Unfollowed ${feed.title}`);
+                toast(t("feedMenu.unfollow.done", { title: feed.title }));
                 onUnfollowed();
               }}
             >
-              Unfollow
+              {t("feedMenu.unfollow.confirm")}
             </AlertDialogAction>
           </AlertDialogFooter>
         </AlertDialogContent>
@@ -95,6 +97,7 @@ function RenameDialog({
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }) {
+  const { t } = useTranslation();
   const [name, setName] = useState(feed.title);
   const clean = name.trim();
 
@@ -116,23 +119,23 @@ function RenameDialog({
       <DialogContent className="sm:max-w-md" onOpenAutoFocus={() => setName(feed.title)}>
         <form onSubmit={save} className="flex flex-col gap-4">
           <DialogHeader>
-            <DialogTitle>Rename feed</DialogTitle>
-            <DialogDescription>Only changes the name in Driftpost. Refreshes keep your name.</DialogDescription>
+            <DialogTitle>{t("feedMenu.renameDialog.title")}</DialogTitle>
+            <DialogDescription>{t("feedMenu.renameDialog.description")}</DialogDescription>
           </DialogHeader>
           <Input
             value={name}
             onChange={(e) => setName(e.target.value)}
-            aria-label="Feed name"
+            aria-label={t("feedMenu.renameDialog.label")}
             maxLength={MAX_TITLE_LENGTH}
             autoFocus
             onFocus={(e) => e.currentTarget.select()}
           />
           <DialogFooter>
             <Button type="button" variant="outline" onClick={() => onOpenChange(false)}>
-              Cancel
+              {t("feedMenu.cancel")}
             </Button>
             <Button type="submit" disabled={!clean}>
-              Save
+              {t("feedMenu.renameDialog.save")}
             </Button>
           </DialogFooter>
         </form>

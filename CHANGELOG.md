@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.11.0 (1 December 2026)
+
+### Changed
+- Driftpost is ready to be translated: all its text now lives in one language file (`src/locales/en.json`). It shows in the first of your browser's languages it has, and in English otherwise.
+- The FAQ and the privacy details moved to pages on GitHub: [FAQ](docs/FAQ.md) and [Privacy](docs/PRIVACY.md). Configure links to both.
+
 ## 1.10.0 (30 November 2026)
 
 ### New

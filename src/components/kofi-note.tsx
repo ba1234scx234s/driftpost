@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
+import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 import { countCaughtUp, KOFI_URL, rememberKofiFollowed } from "@/lib/kofi";
 
@@ -7,6 +8,7 @@ import { countCaughtUp, KOFI_URL, rememberKofiFollowed } from "@/lib/kofi";
  * shows every 5th time, and not for 180 days after a Ko-fi link is followed (see kofi.ts).
  */
 export function KofiNote({ otherwise, className }: { otherwise?: ReactNode; className?: string }) {
+  const { t } = useTranslation();
   // Not decided yet (null), then whether to ask this time.
   const [ask, setAsk] = useState<boolean | null>(null);
   useEffect(() => {
@@ -28,9 +30,9 @@ export function KofiNote({ otherwise, className }: { otherwise?: ReactNode; clas
       )}
     >
       <p>
-        <span className="text-foreground">Enjoying Driftpost?</span>
+        <span className="text-foreground">{t("kofi.heading")}</span>
         <br />
-        It's free, with no ads or tracking. If you'd like to support it, you can buy me an iced coffee.
+        {t("kofi.body")}
       </p>
       <KofiButton onClick={() => setAsk(false)} />
     </div>
@@ -42,6 +44,7 @@ export function KofiNote({ otherwise, className }: { otherwise?: ReactNode; clas
  * Ko-fi hears nothing until someone follows the link. Following it pauses the caught-up prompt for 180 days.
  */
 export function KofiButton({ onClick }: { onClick?: () => void }) {
+  const { t } = useTranslation();
   return (
     <a
       href={KOFI_URL}
@@ -53,7 +56,7 @@ export function KofiButton({ onClick }: { onClick?: () => void }) {
       }}
       className="focus-visible:ring-ring/50 inline-block rounded-lg outline-none focus-visible:ring-3"
     >
-      <img src="/support-me-on-kofi.png" alt="Support me on Ko-fi" className="h-9 w-auto" />
+      <img src="/support-me-on-kofi.png" alt={t("kofi.buttonAlt")} className="h-9 w-auto" />
     </a>
   );
 }

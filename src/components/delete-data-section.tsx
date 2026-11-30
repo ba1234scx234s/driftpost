@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Loader2Icon, Trash2Icon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -16,6 +17,7 @@ import { deleteAllData } from "@/lib/erase";
 
 /** Configure → Privacy: removes everything Driftpost keeps on this device, then starts afresh. */
 export function DeleteDataSection() {
+  const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [deleting, setDeleting] = useState(false);
 
@@ -27,7 +29,7 @@ export function DeleteDataSection() {
       location.replace("/");
     } catch {
       setDeleting(false);
-      toast.error("Couldn't delete everything", { description: "Close other Driftpost tabs and try again." });
+      toast.error(t("deleteData.toast.failed"), { description: t("deleteData.toast.failedHint") });
     }
   }
 
@@ -35,23 +37,22 @@ export function DeleteDataSection() {
     <div className="flex flex-col items-start gap-2">
       <Button variant="destructive" onClick={() => setOpen(true)}>
         <Trash2Icon />
-        Delete all data
+        {t("deleteData.button")}
       </Button>
       <p className="text-muted-foreground text-sm">
-        Removes your feeds, posts, read status, settings and filters from this browser.
+        {t("deleteData.summary")}
       </p>
 
       <AlertDialog open={open} onOpenChange={(next) => !deleting && setOpen(next)}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Delete all data?</AlertDialogTitle>
+            <AlertDialogTitle>{t("deleteData.confirm.title")}</AlertDialogTitle>
             <AlertDialogDescription>
-              Everything Driftpost keeps in this browser is deleted: your feeds, posts, read status, settings and
-              filters. This can't be undone, so download a backup first if you might want them back.
+              {t("deleteData.confirm.description")}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel disabled={deleting}>Cancel</AlertDialogCancel>
+            <AlertDialogCancel disabled={deleting}>{t("deleteData.confirm.cancel")}</AlertDialogCancel>
             <AlertDialogAction
               variant="destructive"
               disabled={deleting}
@@ -61,7 +62,7 @@ export function DeleteDataSection() {
               }}
             >
               {deleting && <Loader2Icon className="animate-spin" />}
-              Delete everything
+              {t("deleteData.confirm.action")}
             </AlertDialogAction>
           </AlertDialogFooter>
         </AlertDialogContent>

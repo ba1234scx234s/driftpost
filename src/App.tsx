@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { CheckCheckIcon, CompassIcon, MenuIcon, PlusIcon, RefreshCwIcon, SettingsIcon, UploadIcon, XIcon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
 import { AddFeedForm } from "@/components/add-feed-form";
 import { FeedMenu } from "@/components/feed-menu";
 import { FeedSidebar, SidebarRow } from "@/components/feed-sidebar";
@@ -29,6 +30,7 @@ import { VIEW_NAMES, type Screen, type View } from "@/lib/views";
 import { EndCard, nextFeed } from "@/components/end-card";
 
 export default function App() {
+  const { t } = useTranslation();
   const [screen, setScreenState] = useState<Screen>("all");
   // The article open in the reader column, if any.
   const [selected, setSelected] = useState<Item | null>(null);
@@ -195,23 +197,23 @@ export default function App() {
     if (view === null) return;
     const ids = await markAllRead(view, hidden);
     if (!ids.length) return;
-    toast(`Marked ${ids.length} ${ids.length === 1 ? "post" : "posts"} as read`, {
-      action: { label: "Undo", onClick: () => void markUnread(ids) },
+    toast(t("app.markedRead", { count: ids.length }), {
+      action: { label: t("app.undo"), onClick: () => void markUnread(ids) },
       duration: 8000,
     });
   }
 
   async function handleRefresh() {
     const added = await refreshNow();
-    toast(added ? `${added} new ${added === 1 ? "post" : "posts"}` : "You're all caught up");
+    toast(added ? t("app.newPosts", { count: added }) : t("app.allCaughtUp"));
   }
 
   const title =
     screen === "settings"
-      ? "Configure"
+      ? t("app.configure")
       : screen === "discover"
-        ? "Discover"
-        : (selectedFeed?.title ?? (typeof screen === "string" ? VIEW_NAMES[screen] : "All posts"));
+        ? t("app.discover")
+        : (selectedFeed?.title ?? (typeof screen === "string" ? VIEW_NAMES[screen] : t("app.allPosts")));
 
   // The sidebar: a column on wider screens, a slide-in menu on phones.
   const sidebar = (
@@ -225,7 +227,7 @@ export default function App() {
                 e.preventDefault();
                 go("all");
               }}
-              aria-label="Driftpost, go to All posts"
+              aria-label={t("app.goToAllPosts")}
               className="focus-visible:ring-ring/50 flex items-center gap-2 rounded-md px-1 outline-none focus-visible:ring-[3px]"
             >
               <Logo className="size-6" aria-hidden title="" />
@@ -238,14 +240,14 @@ export default function App() {
                 <Button
                   variant="ghost"
                   size="icon-sm"
-                  aria-label={addOpen ? "Close" : "Follow a site"}
+                  aria-label={addOpen ? t("app.close") : t("app.followSite")}
                   aria-expanded={addOpen}
                   onClick={() => setAddOpen((open) => !open)}
                 >
                   {addOpen ? <XIcon /> : <PlusIcon />}
                 </Button>
               </TooltipTrigger>
-              <TooltipContent>{addOpen ? "Close" : "Follow a site"}</TooltipContent>
+              <TooltipContent>{addOpen ? t("app.close") : t("app.followSite")}</TooltipContent>
             </Tooltip>
           )}
       </div>
@@ -270,7 +272,7 @@ export default function App() {
               active={screen === "discover"}
               onClick={() => go("discover")}
               icon={<CompassIcon className="size-4" />}
-              label="Discover"
+              label={t("app.discover")}
             />
             <SidebarRow
               active={false}
@@ -279,7 +281,7 @@ export default function App() {
               showImportExport();
             }}
               icon={<UploadIcon className="size-4" />}
-              label="Import OPML"
+              label={t("app.importOpml")}
             />
           </div>
         </div>
@@ -291,7 +293,7 @@ export default function App() {
           active={screen === "settings"}
           onClick={() => go("settings")}
           icon={<SettingsIcon className="size-4" />}
-          label="Configure"
+          label={t("app.configure")}
         />
       </div>
     </>
@@ -308,8 +310,8 @@ export default function App() {
             // Don't jump focus to the + button (and pop its tooltip) when the menu opens.
             onOpenAutoFocus={(e) => e.preventDefault()}
           >
-            <SheetTitle className="sr-only">Menu</SheetTitle>
-            <SheetDescription className="sr-only">Your feeds, Discover and Configure</SheetDescription>
+            <SheetTitle className="sr-only">{t("app.menu")}</SheetTitle>
+            <SheetDescription className="sr-only">{t("app.menuDescription")}</SheetDescription>
             {sidebar}
           </SheetContent>
         </Sheet>
@@ -328,7 +330,7 @@ export default function App() {
         <header className="flex h-13 shrink-0 items-center gap-3 border-b px-4 sm:px-6">
           <div className="flex min-w-0 items-center gap-1">
             {menuMode && (
-              <Button variant="ghost" size="icon-sm" className="-ml-2" onClick={() => setMenuOpen(true)} aria-label="Open menu">
+              <Button variant="ghost" size="icon-sm" className="-ml-2" onClick={() => setMenuOpen(true)} aria-label={t("app.openMenu")}>
                 <MenuIcon />
               </Button>
             )}
@@ -337,7 +339,7 @@ export default function App() {
           </div>
           {isList && (
             <div className="text-muted-foreground ml-auto flex items-center gap-2 text-xs">
-              {lastFetched && !readerOpen ? <span className="hidden sm:inline">Updated {relativeTime(lastFetched)}</span> : null}
+              {lastFetched && !readerOpen ? <span className="hidden sm:inline">{t("app.updated", { time: relativeTime(lastFetched) })}</span> : null}
               <Tooltip>
                 <TooltipTrigger asChild>
                   <Button
@@ -345,12 +347,12 @@ export default function App() {
                     size="icon-sm"
                     onClick={handleMarkAllRead}
                     disabled={!unreadHere}
-                    aria-label="Mark all as read"
+                    aria-label={t("app.markAllRead")}
                   >
                     <CheckCheckIcon />
                   </Button>
                 </TooltipTrigger>
-                <TooltipContent>Mark all as read</TooltipContent>
+                <TooltipContent>{t("app.markAllRead")}</TooltipContent>
               </Tooltip>
               <Tooltip>
                 <TooltipTrigger asChild>
@@ -359,12 +361,12 @@ export default function App() {
                     size="icon-sm"
                     onClick={handleRefresh}
                     disabled={refreshing || !feeds?.length}
-                    aria-label="Refresh feeds"
+                    aria-label={t("app.refreshFeeds")}
                   >
                     <RefreshCwIcon className={cn(refreshing && "animate-spin")} />
                   </Button>
                 </TooltipTrigger>
-                <TooltipContent>Refresh</TooltipContent>
+                <TooltipContent>{t("app.refresh")}</TooltipContent>
               </Tooltip>
             </div>
           )}

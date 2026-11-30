@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { CheckIcon, Loader2Icon, PlusIcon, SearchIcon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
 import { FeedIcon } from "@/components/feed-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -15,6 +16,7 @@ import { cn } from "@/lib/utils";
 
 /** Popular feeds by category, each one click away from following. */
 export function DiscoverPage({ onShowFeed }: { onShowFeed: (feedId: number) => void }) {
+  const { t } = useTranslation();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("all");
 
@@ -44,7 +46,7 @@ export function DiscoverPage({ onShowFeed }: { onShowFeed: (feedId: number) => v
     <ScrollArea className="min-h-0 flex-1">
       <div className="mx-auto max-w-4xl px-4 py-6 sm:px-6">
         <p className="text-muted-foreground max-w-prose text-sm">
-          Popular feeds to get you started. Follow a few, then come back any time.
+          {t("discover.intro")}
         </p>
 
         <div className="relative mt-4">
@@ -53,14 +55,14 @@ export function DiscoverPage({ onShowFeed }: { onShowFeed: (feedId: number) => v
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search feeds"
-            aria-label="Search feeds"
+            placeholder={t("discover.search")}
+            aria-label={t("discover.search")}
             className="pl-8"
           />
         </div>
 
-        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Categories">
-          {[{ id: "all", label: "All" }, ...CATALOG].map((c) => (
+        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label={t("discover.categories")}>
+          {[{ id: "all", label: t("discover.all") }, ...CATALOG].map((c) => (
             <Button
               key={c.id}
               size="sm"
@@ -76,7 +78,7 @@ export function DiscoverPage({ onShowFeed }: { onShowFeed: (feedId: number) => v
 
         {sections.length === 0 && (
           <p className="text-muted-foreground mt-10 text-center text-sm">
-            No feeds match “{query}”. You can still follow any site: press + next to the Driftpost logo and paste its address.
+            {t("discover.noMatch", { query })}
           </p>
         )}
 
@@ -103,6 +105,7 @@ export function DiscoverPage({ onShowFeed }: { onShowFeed: (feedId: number) => v
 }
 
 function FeedCard(props: { feed: CatalogFeed; followedId?: number; onShowFeed: (id: number) => void }) {
+  const { t } = useTranslation();
   const { feed, followedId } = props;
   const [busy, setBusy] = useState(false);
 
@@ -113,16 +116,16 @@ function FeedCard(props: { feed: CatalogFeed; followedId?: number; onShowFeed: (
       // Use Discover's name: feeds often call themselves something vaguer ("BBC News" for
       // both BBC feeds, "World news | The Guardian").
       if (feed.title !== added.title) await renameFeed(added.id, feed.title);
-      toast.success(`Following ${feed.title}`, {
-        action: { label: "Show", onClick: () => props.onShowFeed(added.id) },
+      toast.success(t("discover.following", { title: feed.title }), {
+        action: { label: t("discover.show"), onClick: () => props.onShowFeed(added.id) },
       });
     } catch (err) {
       if (err instanceof AlreadyFollowingError) {
-        toast(`You already follow ${err.feed.title}`, {
-          action: { label: "Show", onClick: () => props.onShowFeed(err.feed.id) },
+        toast(t("discover.alreadyFollow", { title: err.feed.title }), {
+          action: { label: t("discover.show"), onClick: () => props.onShowFeed(err.feed.id) },
         });
       } else {
-        toast.error(`Couldn't follow ${feed.title}`, {
+        toast.error(t("discover.followError", { title: feed.title }), {
           description: err instanceof Error ? err.message : undefined,
         });
       }
@@ -144,14 +147,14 @@ function FeedCard(props: { feed: CatalogFeed; followedId?: number; onShowFeed: (
         <p className="text-muted-foreground truncate text-xs">{feed.about}</p>
       </div>
       {followedId ? (
-        <Button variant="ghost" size="sm" onClick={() => props.onShowFeed(followedId)} aria-label={`Show ${feed.title}`}>
+        <Button variant="ghost" size="sm" onClick={() => props.onShowFeed(followedId)} aria-label={t("discover.showFeed", { title: feed.title })}>
           <CheckIcon />
-          Following
+          {t("discover.followingBtn")}
         </Button>
       ) : (
-        <Button variant="outline" size="sm" onClick={follow} disabled={busy} aria-label={`Follow ${feed.title}`}>
+        <Button variant="outline" size="sm" onClick={follow} disabled={busy} aria-label={t("discover.followFeed", { title: feed.title })}>
           {busy ? <Loader2Icon className="animate-spin" /> : <PlusIcon />}
-          Follow
+          {t("discover.follow")}
         </Button>
       )}
     </li>

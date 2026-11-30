@@ -1,5 +1,6 @@
 // Subscribing, refreshing and removing feeds.
 
+import i18n from "../i18n";
 import { db, type Feed, type Item } from "./db";
 import { AlreadyFollowingError, discoverFeed, type FindKnown } from "./discover";
 import { feedKey } from "./url";
@@ -60,7 +61,7 @@ export const MAX_TITLE_LENGTH = 120;
 /** Gives a feed your own name. Refreshes won't overwrite it. */
 export async function renameFeed(feedId: number, title: string): Promise<void> {
   const clean = title.trim().replace(/\s+/g, " ").slice(0, MAX_TITLE_LENGTH);
-  if (!clean) throw new Error("Give the feed a name");
+  if (!clean) throw new Error(i18n.t("errors.feedNeedsName"));
   await db.feeds.update(feedId, { title: clean, renamed: true });
 }
 
@@ -124,8 +125,8 @@ export async function refreshFeed(feed: Feed): Promise<number> {
     });
     return added;
   } catch (err) {
-    const message = err instanceof Error ? err.message : "Refresh failed";
-    if (err instanceof FetchError && /offline/i.test(message)) {
+    const message = err instanceof Error ? err.message : i18n.t("errors.refreshFailed");
+    if (err instanceof FetchError && err.offline) {
       // Our connection, not the feed's fault: try again at the usual time.
       await db.feeds.update(feed.id, { nextFetch: now + REFRESH_INTERVAL_MS });
       return 0;
@@ -188,7 +189,7 @@ export async function importOpml(
   onProgress?: (done: number, total: number) => void,
 ): Promise<ImportResult> {
   const entries = parseOpml(text);
-  if (!entries.length) throw new OpmlError("No feeds found in that file");
+  if (!entries.length) throw new OpmlError(i18n.t("errors.noFeedsInFile"));
 
   const existing = await db.feeds.toArray();
   // Every address we know, mapped to the feed's title, to explain skips.
@@ -256,7 +257,7 @@ export async function importOpml(
         await storeItems(id, parsed, Date.now());
       } catch (err) {
         failed++;
-        const lastError = err instanceof Error ? err.message : "Couldn't load this feed";
+        const lastError = err instanceof Error ? err.message : i18n.t("errors.loadFailed");
         if (id !== undefined) {
           // The feed was added but its posts couldn't be saved: keep the one row.
           await db.feeds.update(id, { lastError });

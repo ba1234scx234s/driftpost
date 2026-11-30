@@ -5,6 +5,7 @@
 // link and image stay). Restoring replaces what's in this browser with the backup.
 // Older plain .json backups still restore.
 
+import i18n from "../i18n";
 import { db, type Feed, type Item, type SettingRow } from "./db";
 import { updateSettings } from "./settings";
 
@@ -73,7 +74,7 @@ export async function readBackupFile(file: Blob): Promise<string> {
   try {
     return await new Response(file.stream().pipeThrough(new DecompressionStream("gzip"))).text();
   } catch {
-    throw new BackupError("That file isn't a Driftpost backup");
+    throw new BackupError(i18n.t("errors.notABackup"));
   }
 }
 
@@ -83,24 +84,24 @@ export function readBackup(text: string): Backup {
   try {
     data = JSON.parse(text);
   } catch {
-    throw new BackupError("That file isn't a Driftpost backup");
+    throw new BackupError(i18n.t("errors.notABackup"));
   }
   const b = data as Partial<Backup>;
   if (!b || b.format !== FORMAT || !Array.isArray(b.feeds) || !Array.isArray(b.items) || !Array.isArray(b.settings)) {
-    throw new BackupError("That file isn't a Driftpost backup");
+    throw new BackupError(i18n.t("errors.notABackup"));
   }
   if ((b.version ?? 0) > VERSION) {
-    throw new BackupError("This backup is from a newer version of Driftpost. Reload the page and try again.");
+    throw new BackupError(i18n.t("errors.backupNewer"));
   }
   // Feeds and posts need usable ids; posts whose feed isn't in the backup are left out.
   const feedIds = new Set<number>();
   for (const f of b.feeds) {
-    if (!f || typeof f.id !== "number" || typeof f.url !== "string") throw new BackupError("The backup's feeds are damaged");
+    if (!f || typeof f.id !== "number" || typeof f.url !== "string") throw new BackupError(i18n.t("errors.backupFeedsDamaged"));
     feedIds.add(f.id);
   }
   for (const it of b.items) {
     if (!it || typeof it.id !== "number" || typeof it.guid !== "string") {
-      throw new BackupError("The backup's posts are damaged");
+      throw new BackupError(i18n.t("errors.backupPostsDamaged"));
     }
   }
   return { ...(b as Backup), items: b.items.filter((it) => feedIds.has(it.feedId)) };

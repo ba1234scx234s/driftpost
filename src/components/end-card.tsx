@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
+import { useTranslation } from "react-i18next";
 import { ArrowRightIcon, CheckCircle2Icon } from "lucide-react";
 import { FeedIcon } from "@/components/feed-icon";
 import { KofiNote } from "@/components/kofi-note";
@@ -30,6 +31,7 @@ interface Props {
 
 /** Shown in the reader after the last article of a list (→ or a swipe past the end). */
 export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props) {
+  const { t } = useTranslation();
   const name = useLiveQuery(
     async () => (typeof view === "string" ? VIEW_NAMES[view] : (await db.feeds.get(view))?.title),
     [view],
@@ -46,18 +48,18 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
       <div className="mx-auto flex max-w-md flex-col items-center gap-6 px-6 py-16 text-center">
         <CheckCircle2Icon className="text-muted-foreground size-8" aria-hidden />
         <div className="flex w-full flex-col gap-1">
-          <h2 className="font-heading text-xl font-semibold tracking-tight">That was the last post</h2>
+          <h2 className="font-heading text-xl font-semibold tracking-tight">{t("endCard.heading")}</h2>
           {leftHere !== undefined && !caughtUp && (
             <>
               {name && (
                 <p className="text-muted-foreground line-clamp-2 text-sm break-words" title={name}>
-                  in {name}
+                  {t("endCard.in", { name })}
                 </p>
               )}
               <p className="text-muted-foreground text-sm">
                 {leftHere
-                  ? `${leftHere} unread ${leftHere === 1 ? "post is" : "posts are"} still further up the list.`
-                  : "You're all caught up here."}
+                  ? t("endCard.unreadHere", { count: leftHere })
+                  : t("endCard.caughtUpHere")}
               </p>
             </>
           )}
@@ -69,15 +71,15 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
           leftHere !== undefined && (
             <div className="flex w-full flex-col items-center gap-2">
               {next && (
-                <Button onClick={onOpenNext} className="max-w-full" title={`Next: ${next.feed.title} (→)`}>
+                <Button onClick={onOpenNext} className="max-w-full" title={t("endCard.nextTitle", { title: next.feed.title })}>
                   <FeedIcon feed={next.feed} />
-                  <span className="min-w-0 truncate">Next: {next.feed.title}</span>
+                  <span className="min-w-0 truncate">{t("endCard.next", { title: next.feed.title })}</span>
                   <span className="shrink-0 opacity-70">{next.unread}</span>
                   <ArrowRightIcon />
                 </Button>
               )}
               <Button variant={next ? "ghost" : "outline"} onClick={onBackToList}>
-                Back to the list
+                {t("endCard.back")}
               </Button>
             </div>
           )

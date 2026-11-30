@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { PostTags } from "@/components/post-tags";
 import { SelectionFilter } from "@/components/selection-filter";
 import { useLiveQuery } from "dexie-react-hooks";
+import { useTranslation } from "react-i18next";
 import {
   ArrowLeftIcon,
   ChevronLeftIcon,
@@ -31,6 +32,7 @@ interface Props {
 
 /** The third column: one article, shown in the app. */
 export function Reader({ item, onClose, onPrev, onNext, end }: Props) {
+  const { t } = useTranslation();
   const feed = useLiveQuery(() => db.feeds.get(item.feedId), [item.feedId]);
   // Read the live row so a fetched full text shows as soon as it's saved. While the
   // query for a newly opened article is loading it still returns the previous row,
@@ -42,15 +44,15 @@ export function Reader({ item, onClose, onPrev, onNext, end }: Props) {
   useSwipe(swipeArea, { onLeft: onNext, onRight: onPrev });
 
   return (
-    <section className="bg-background flex min-h-0 min-w-0 flex-1 flex-col" aria-label="Article">
+    <section className="bg-background flex min-h-0 min-w-0 flex-1 flex-col" aria-label={t("reader.article")}>
       <header className="flex h-13 shrink-0 items-center gap-1 border-b px-2 sm:px-4">
-        <Button variant="ghost" size="icon-sm" onClick={onClose} aria-label="Back to list" className="lg:hidden">
+        <Button variant="ghost" size="icon-sm" onClick={onClose} aria-label={t("reader.backToList")} className="lg:hidden">
           <ArrowLeftIcon />
         </Button>
-        <NavButton label="Previous article" keyHint="←" onClick={onPrev}>
+        <NavButton label={t("reader.previous")} keyHint="←" onClick={onPrev}>
           <ChevronLeftIcon />
         </NavButton>
-        <NavButton label="Next article" keyHint="→" onClick={onNext}>
+        <NavButton label={t("reader.next")} keyHint="→" onClick={onNext}>
           <ChevronRightIcon />
         </NavButton>
         <div className="ml-auto flex items-center gap-1">
@@ -58,7 +60,7 @@ export function Reader({ item, onClose, onPrev, onNext, end }: Props) {
             <Button variant="ghost" size="sm" asChild>
               <a href={live.link} target="_blank" rel="noopener noreferrer">
                 <ExternalLinkIcon />
-                <span className="hidden sm:inline">Open original</span>
+                <span className="hidden sm:inline">{t("reader.openOriginal")}</span>
               </a>
             </Button>
           )}
@@ -68,13 +70,13 @@ export function Reader({ item, onClose, onPrev, onNext, end }: Props) {
                 variant="ghost"
                 size="icon-sm"
                 onClick={onClose}
-                aria-label="Close article"
+                aria-label={t("reader.close")}
                 className="hidden lg:inline-flex"
               >
                 <XIcon />
               </Button>
             </TooltipTrigger>
-            <TooltipContent>Close (Esc)</TooltipContent>
+            <TooltipContent>{t("reader.closeTooltip")}</TooltipContent>
           </Tooltip>
         </div>
       </header>
@@ -90,6 +92,7 @@ type FullState = "idle" | "loading" | "done" | "failed";
 
 /** The article's text in Driftpost's own layout. */
 function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed | undefined }) {
+  const { t } = useTranslation();
   const [full, setFull] = useState<FullState>("idle");
 
   // When the feed only has a preview of its own article, fetch the page and pull out the text.
@@ -136,15 +139,15 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
 
         {full === "loading" && (
           <p className="text-muted-foreground mt-6 flex items-center gap-2 text-sm">
-            <Loader2Icon className="size-4 animate-spin" /> Loading the full article…
+            <Loader2Icon className="size-4 animate-spin" /> {t("reader.loadingFull")}
           </p>
         )}
         {full === "failed" && !live.fullContent && (
           <p className="text-muted-foreground bg-muted mt-6 rounded-md px-3 py-2 text-sm">
-            This feed only shares a preview, and the full article couldn't be loaded.{" "}
+            {t("reader.fullFailed")}{" "}
             {live.link && (
               <a href={live.link} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-                Read it on the site
+                {t("reader.readOnSite")}
               </a>
             )}
           </p>
@@ -165,13 +168,14 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
  * on YouTube. YouTube only hears from Driftpost readers who click through.
  */
 function YouTubeVideo({ id, link, image, showImage }: { id: string; link: string; image?: string; showImage: boolean }) {
+  const { t } = useTranslation();
   return (
     <div className="mt-6 flex flex-col items-start gap-3">
       <a
         href={link}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Watch on YouTube"
+        aria-label={t("reader.youtube.watch")}
         className="group bg-muted relative grid aspect-video w-full place-items-center overflow-hidden rounded-md"
       >
         {showImage && (
@@ -189,7 +193,7 @@ function YouTubeVideo({ id, link, image, showImage }: { id: string; link: string
       <Button variant="outline" size="sm" asChild>
         <a href={link} target="_blank" rel="noopener noreferrer">
           <ExternalLinkIcon />
-          Watch on YouTube
+          {t("reader.youtube.watch")}
         </a>
       </Button>
     </div>

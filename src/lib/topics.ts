@@ -2,6 +2,7 @@
 // and the words in its link (theguardian.com/sport/…). No guessing from the text yet,
 // so posts without these clues have no topic.
 
+import i18n from "../i18n";
 import type { Item } from "./db";
 
 interface Topic {
@@ -14,7 +15,9 @@ interface Topic {
 
 export const TOPICS = {
   sport: {
-    label: "Sport",
+    get label() {
+      return i18n.t("topics.sport");
+    },
     tags: [
       "sport", "sports", "football", "soccer", "afl", "aflw", "nrl", "nrlw", "a-league", "cricket", "tennis", "golf",
       "rugby", "rugby union", "rugby league", "basketball", "nba", "nbl", "nfl", "mlb", "nhl", "baseball", "hockey",
@@ -30,27 +33,37 @@ export const TOPICS = {
     ],
   },
   politics: {
-    label: "Politics",
+    get label() {
+      return i18n.t("topics.politics");
+    },
     tags: ["politics", "australian politics", "us politics", "uk politics", "elections", "election", "government", "parliament", "congress", "senate"],
     paths: ["politics", "elections", "election"],
   },
   business: {
-    label: "Business",
+    get label() {
+      return i18n.t("topics.business");
+    },
     tags: ["business", "economy", "economics", "markets", "finance", "money", "stock market", "investing", "banking"],
     paths: ["business", "economy", "markets", "money", "finance"],
   },
   entertainment: {
-    label: "Entertainment",
+    get label() {
+      return i18n.t("topics.entertainment");
+    },
     tags: ["entertainment", "culture", "film", "movies", "television", "tv", "tv & radio", "music", "celebrity", "gaming", "games", "books", "stage"],
     paths: ["entertainment", "culture", "film", "movies", "tv", "tv-and-radio", "music", "celebrity", "games", "books", "stage"],
   },
   technology: {
-    label: "Technology",
+    get label() {
+      return i18n.t("topics.technology");
+    },
     tags: ["technology", "tech", "gadgets", "ai", "artificial intelligence", "software", "apple", "google", "microsoft", "cybersecurity"],
     paths: ["technology", "tech", "gadgets"],
   },
   science: {
-    label: "Science & health",
+    get label() {
+      return i18n.t("topics.science");
+    },
     tags: ["science", "space", "environment", "climate", "climate crisis", "health", "medicine", "biology", "physics"],
     paths: ["science", "space", "environment", "climate", "health"],
   },

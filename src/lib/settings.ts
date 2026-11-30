@@ -1,6 +1,7 @@
 // Reader preferences, stored locally in IndexedDB. Theme lives in next-themes (localStorage).
 
 import { useLiveQuery } from "dexie-react-hooks";
+import i18n from "../i18n";
 import { db, type Item } from "./db";
 import { detectTopics, type TopicId } from "./topics";
 
@@ -8,12 +9,48 @@ import { detectTopics, type TopicId } from "./topics";
 export type FontId = string;
 
 export const SIZES = {
-  s: { label: "S", name: "Small", px: 14 },
-  m: { label: "M", name: "Default", px: 16 },
-  l: { label: "L", name: "Large", px: 18 },
-  xl: { label: "XL", name: "Extra large", px: 20 },
-  xxl: { label: "XXL", name: "Extra extra large", px: 22 },
-  xxxl: { label: "XXXL", name: "Largest", px: 24 },
+  s: {
+    label: "S",
+    get name() {
+      return i18n.t("sizes.s");
+    },
+    px: 14,
+  },
+  m: {
+    label: "M",
+    get name() {
+      return i18n.t("sizes.m");
+    },
+    px: 16,
+  },
+  l: {
+    label: "L",
+    get name() {
+      return i18n.t("sizes.l");
+    },
+    px: 18,
+  },
+  xl: {
+    label: "XL",
+    get name() {
+      return i18n.t("sizes.xl");
+    },
+    px: 20,
+  },
+  xxl: {
+    label: "XXL",
+    get name() {
+      return i18n.t("sizes.xxl");
+    },
+    px: 22,
+  },
+  xxxl: {
+    label: "XXXL",
+    get name() {
+      return i18n.t("sizes.xxxl");
+    },
+    px: 24,
+  },
 } as const;
 export type SizeId = keyof typeof SIZES;
 
@@ -29,9 +66,24 @@ export function sizeOf(settings: Pick<Settings, "size">): number {
 
 /** Space between lines in an article's body text (not titles or headings). */
 export const LINE_HEIGHTS = {
-  compact: { label: "Compact", value: 1.5 },
-  default: { label: "Default", value: 1.75 },
-  relaxed: { label: "Relaxed", value: 2 },
+  compact: {
+    get label() {
+      return i18n.t("lineHeights.compact");
+    },
+    value: 1.5,
+  },
+  default: {
+    get label() {
+      return i18n.t("lineHeights.default");
+    },
+    value: 1.75,
+  },
+  relaxed: {
+    get label() {
+      return i18n.t("lineHeights.relaxed");
+    },
+    value: 2,
+  },
 } as const;
 export type LineHeightId = keyof typeof LINE_HEIGHTS | "custom";
 export const CUSTOM_LINE_HEIGHT = { min: 1, max: 3, step: 0.05 } as const;
@@ -85,15 +137,50 @@ export interface Settings {
 }
 
 export const THUMBNAILS = {
-  image: { label: "Image", hint: "The post's picture when it has one, otherwise the feed's icon." },
-  icon: { label: "Feed icon", hint: "The feed's icon on a tile in its colour, for every post." },
-  none: { label: "None", hint: "Just the text: titles use the full width." },
+  image: {
+    get label() {
+      return i18n.t("thumbnails.image.label");
+    },
+    get hint() {
+      return i18n.t("thumbnails.image.hint");
+    },
+  },
+  icon: {
+    get label() {
+      return i18n.t("thumbnails.icon.label");
+    },
+    get hint() {
+      return i18n.t("thumbnails.icon.hint");
+    },
+  },
+  none: {
+    get label() {
+      return i18n.t("thumbnails.none.label");
+    },
+    get hint() {
+      return i18n.t("thumbnails.none.hint");
+    },
+  },
 } as const;
 export type Thumbnails = keyof typeof THUMBNAILS;
 
 export const OPEN_IN = {
-  reader: { label: "In app", hint: "The article's text, in Driftpost's own layout." },
-  tab: { label: "New tab", hint: "The article's website in a new browser tab." },
+  reader: {
+    get label() {
+      return i18n.t("openIn.reader.label");
+    },
+    get hint() {
+      return i18n.t("openIn.reader.hint");
+    },
+  },
+  tab: {
+    get label() {
+      return i18n.t("openIn.tab.label");
+    },
+    get hint() {
+      return i18n.t("openIn.tab.hint");
+    },
+  },
 } as const;
 export type OpenIn = keyof typeof OPEN_IN;
 

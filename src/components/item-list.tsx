@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useTranslation } from "react-i18next";
 import { useTheme } from "next-themes";
 import { useLiveQuery } from "dexie-react-hooks";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -27,6 +28,7 @@ interface Props {
 }
 
 export function ItemList({ view, items, selectedId, onSelect, compact, onScrolledPast }: Props) {
+  const { t } = useTranslation();
   const { hideRead, thumbnails, showSummaries, markReadOnScroll, colorDots, size } = useSettings();
   const listRef = useRef<HTMLOListElement>(null);
   useMarkReadOnScroll(listRef, items, markReadOnScroll, onScrolledPast);
@@ -58,10 +60,10 @@ export function ItemList({ view, items, selectedId, onSelect, compact, onScrolle
         {hideRead
           ? <CaughtUp key={String(view)} />
           : view === "today"
-            ? "Nothing new today yet. Posts from today drift in as your feeds update."
+            ? t("list.empty.today")
             : view === "yesterday"
-              ? "Nothing from yesterday."
-              : "Nothing here yet. New posts drift in as your feeds update."}
+              ? t("list.empty.yesterday")
+              : t("list.empty.default")}
       </div>
     );
   }
@@ -117,8 +119,8 @@ const SAMPLE_ITEM: Item = {
   id: -1,
   feedId: -1,
   guid: "sample",
-  title: "What the tide left behind",
-  summary: "No rush and nothing to keep up with. Make a coffee, find a calm spot and read at the pace of the waves.",
+  title: "", // set from the translations in ListItemPreview
+  summary: "",
   image: SAMPLE_IMAGE,
   published: 0,
   read: 0,
@@ -128,14 +130,23 @@ const SAMPLE_ITEM: Item = {
 
 /** One list row drawn with the current Reading settings, for Configure. */
 export function ListItemPreview() {
+  const { t } = useTranslation();
   const { thumbnails, showSummaries, colorDots, size } = useSettings();
   const { resolvedTheme } = useTheme();
   const color = dotColor(SAMPLE_COLOR, resolvedTheme === "dark");
   // "2 hours ago", whenever Configure is opened.
-  const item = useMemo(() => ({ ...SAMPLE_ITEM, published: Date.now() - 2 * 60 * 60 * 1000 }), []);
+  const item = useMemo(
+    () => ({
+      ...SAMPLE_ITEM,
+      title: t("list.sample.title"),
+      summary: t("list.sample.summary"),
+      published: Date.now() - 2 * 60 * 60 * 1000,
+    }),
+    [t],
+  );
   return (
     // A picture of a row, not a working one.
-    <div inert aria-label="Preview of a post in your lists" className="bg-muted/50 rounded-lg border px-3">
+    <div inert aria-label={t("list.previewLabel")} className="bg-muted/50 rounded-lg border px-3">
       <ol>
         <ItemRow
           item={item}
@@ -181,6 +192,7 @@ function ItemRow(props: {
   dotColor?: string;
   onSelect: () => void;
 }) {
+  const { t } = useTranslation();
   const { item, feed, showFeed, selected, compact } = props;
   const feedTitle = feed?.title;
   const [broken, setBroken] = useState(false);
@@ -211,7 +223,7 @@ function ItemRow(props: {
               <span
                 className="bg-primary size-1.5 shrink-0 rounded-full"
                 style={props.dotColor ? { backgroundColor: props.dotColor } : undefined}
-                aria-label="Unread"
+                aria-label={t("list.unread")}
               />
             )}
             {showFeed && feedTitle && <span className="truncate">{feedTitle}</span>}
@@ -314,11 +326,12 @@ function useDotColors(feeds: Feed[] | undefined, enabled: boolean): Map<number, 
 
 /** "You're all caught up" with a calm line, or every 5th time a quiet Ko-fi prompt instead. */
 function CaughtUp() {
+  const { t } = useTranslation();
   // Picked once per showing, so it doesn't change while the list updates.
   const [line] = useState(pickCalmLine);
   return (
     <div className="flex flex-col items-center gap-1">
-      <p>You're all caught up.</p>
+      <p>{t("list.caughtUp")}</p>
       {/* The calm line shows when the Ko-fi prompt doesn't, so there's only ever one extra. */}
       <KofiNote
         className="mt-5"

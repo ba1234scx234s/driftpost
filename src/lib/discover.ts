@@ -1,5 +1,6 @@
 // Turns whatever the user pasted (a feed URL, a site URL, or a bare domain) into a working feed.
 
+import i18n from "../i18n";
 import { looksLikeFeed, type ParsedFeed } from "./parse";
 import { fetchViaProxy, FetchError, type ProxyResult } from "./proxy";
 
@@ -21,13 +22,13 @@ const COMMON_PATHS = ["/feed", "/rss.xml", "/feed.xml", "/atom.xml", "/index.xml
 
 export function normaliseInput(input: string): string {
   let raw = input.trim();
-  if (!raw) throw new FetchError("Enter a website or feed address");
+  if (!raw) throw new FetchError(i18n.t("errors.enterAddress"));
   if (raw.startsWith("feed:")) raw = raw.replace(/^feed:(\/\/)?/, "");
   if (!/^https?:\/\//i.test(raw)) raw = `https://${raw}`;
   try {
     return new URL(raw).toString();
   } catch {
-    throw new FetchError("That doesn't look like a web address");
+    throw new FetchError(i18n.t("errors.badAddress"));
   }
 }
 
@@ -72,7 +73,7 @@ export async function discoverFeed(
       // try the next candidate
     }
   }
-  throw new FetchError("Couldn't find a feed on that site");
+  throw new FetchError(i18n.t("errors.noFeedFound"));
 }
 
 function feedLinks(html: string, base: string): string[] {
@@ -92,7 +93,7 @@ function feedLinks(html: string, base: string): string[] {
 
 export class AlreadyFollowingError extends Error {
   constructor(readonly feed: KnownFeed) {
-    super(`You already follow ${feed.title}`);
+    super(i18n.t("errors.alreadyFollowing", { title: feed.title }));
   }
 }
 

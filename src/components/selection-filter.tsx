@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
 import { FilterIcon } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { getSettings, normaliseKeyword, updateSettings } from "@/lib/settings";
@@ -25,6 +26,7 @@ const TOUCH_SETTLE_MS = 350;
  * the words to the keyword filters in Configure.
  */
 export function SelectionFilter({ containerRef }: { containerRef: RefObject<HTMLElement | null> }) {
+  const { t } = useTranslation();
   const [popup, setPopup] = useState<Popup | null>(null);
   // Tapping the button clears the selection before the tap lands; don't hide it for that.
   const pressing = useRef(false);
@@ -93,13 +95,13 @@ export function SelectionFilter({ containerRef }: { containerRef: RefObject<HTML
     window.getSelection()?.removeAllRanges();
     const { keywords } = await getSettings();
     if (keywords.some((k) => k.toLowerCase() === word.toLowerCase())) {
-      toast(`“${word}” is already in your filters`);
+      toast(t("selectionFilter.alreadyFiltered", { word }));
       return;
     }
     await updateSettings({ keywords: [...keywords, word] });
-    toast.success(`Hiding posts with “${word}” in the title`, {
+    toast.success(t("selectionFilter.hiding", { word }), {
       action: {
-        label: "Undo",
+        label: t("selectionFilter.undo"),
         onClick: async () => {
           const current = (await getSettings()).keywords;
           await updateSettings({ keywords: current.filter((k) => k !== word) });
@@ -114,7 +116,7 @@ export function SelectionFilter({ containerRef }: { containerRef: RefObject<HTML
       className={cn("fixed z-50 -translate-x-1/2", popup.below ? "pt-2" : "-translate-y-full pb-2")}
       style={{ left: popup.x, top: popup.y }}
       role="toolbar"
-      aria-label="Add filter"
+      aria-label={t("selectionFilter.toolbar")}
       // Keep the text selected while clicking the button.
       onMouseDown={(e) => e.preventDefault()}
       onPointerDown={() => {
@@ -128,7 +130,7 @@ export function SelectionFilter({ containerRef }: { containerRef: RefObject<HTML
     >
       <Button size="sm" className="shadow-md" onClick={() => void addFilter(popup.word)}>
         <FilterIcon />
-        Add filter “{popup.word.length > 24 ? `${popup.word.slice(0, 23)}…` : popup.word}”?
+        {t("selectionFilter.add", { word: popup.word.length > 24 ? `${popup.word.slice(0, 23)}…` : popup.word })}
       </Button>
     </div>
   );

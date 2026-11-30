@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { toast } from "sonner";
+import i18n from "@/i18n";
 import { describeBackup, downloadBackup } from "@/lib/backup";
 import { db } from "@/lib/db";
 import { getSettings, updateSettings } from "@/lib/settings";
@@ -31,24 +32,24 @@ export function BackupReminder() {
       if (now - since < EVERY) return;
 
       const days = Math.floor((now - since) / DAY);
-      toast("Time for a backup", {
+      toast(i18n.t("backupReminder.title"), {
         id: TOAST_ID,
         duration: Infinity,
         description: settings.lastBackupAt
-          ? `Your last backup was ${days} days ago. Download your feeds, read status and settings in one file, in case this browser's data gets cleared.`
-          : "Driftpost keeps everything in this browser only. Download your feeds, read status and settings in one file, in case its data gets cleared.",
+          ? i18n.t("backupReminder.descriptionSince", { count: days })
+          : i18n.t("backupReminder.descriptionFirst"),
         action: {
-          label: "Download",
+          label: i18n.t("backupReminder.download"),
           onClick: async () => {
             try {
               const summary = await downloadBackup();
-              toast.success("Backup downloaded", { description: describeBackup(summary) });
+              toast.success(i18n.t("backup.toast.downloaded"), { description: describeBackup(summary) });
             } catch {
-              toast.error("Couldn't make the backup");
+              toast.error(i18n.t("backup.toast.downloadFailed"));
             }
           },
         },
-        cancel: { label: "Later", onClick: () => void snooze() },
+        cancel: { label: i18n.t("backupReminder.later"), onClick: () => void snooze() },
         onDismiss: () => void snooze(),
       });
     }

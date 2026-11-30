@@ -1,6 +1,7 @@
 import { useState, type FormEvent, type Ref } from "react";
 import { Loader2Icon, PlusIcon } from "lucide-react";
 import { toast } from "sonner";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { AlreadyFollowingError } from "@/lib/discover";
@@ -19,6 +20,7 @@ export function AddFeedForm({
   onCancel?: () => void;
   inputRef?: Ref<HTMLInputElement>;
 }) {
+  const { t } = useTranslation();
   const [value, setValue] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -28,18 +30,18 @@ export function AddFeedForm({
     setBusy(true);
     try {
       const feed = await subscribe(value);
-      toast.success(`Following ${feed.title}`);
+      toast.success(t("addFeed.following", { title: feed.title }));
       setValue("");
       onAdded(feed);
     } catch (err) {
       if (err instanceof AlreadyFollowingError) {
         // Not an error as such: point to the feed you already have.
         const { id } = err.feed;
-        toast.info(err.message, { action: { label: "Show", onClick: () => onShowFeed(id) } });
+        toast.info(err.message, { action: { label: t("addFeed.show"), onClick: () => onShowFeed(id) } });
         setValue("");
         return;
       }
-      toast.error(err instanceof Error ? err.message : "Couldn't add that feed");
+      toast.error(err instanceof Error ? err.message : t("addFeed.error"));
     } finally {
       setBusy(false);
     }
@@ -57,14 +59,14 @@ export function AddFeedForm({
           }
         }}
         onChange={(e) => setValue(e.target.value)}
-        placeholder="Website or feed address"
-        aria-label="Website or feed address"
+        placeholder={t("addFeed.placeholder")}
+        aria-label={t("addFeed.placeholder")}
         inputMode="url"
         autoComplete="off"
         spellCheck={false}
         disabled={busy}
       />
-      <Button type="submit" size="icon" disabled={busy || !value.trim()} aria-label="Follow">
+      <Button type="submit" size="icon" disabled={busy || !value.trim()} aria-label={t("addFeed.follow")}>
         {busy ? <Loader2Icon className="animate-spin" /> : <PlusIcon />}
       </Button>
     </form>

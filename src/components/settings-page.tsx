@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { useTheme } from "next-themes";
-import { ArchiveIcon, ArrowDownUpIcon, BookOpenIcon, ChevronDownIcon, CircleHelpIcon, EyeIcon, EyeOffIcon, FilterIcon, InfoIcon, Rows3Icon, MonitorIcon, MoonIcon, PaletteIcon, PlusIcon, ShieldIcon, SunIcon, XIcon } from "lucide-react";
+import { Trans, useTranslation } from "react-i18next";
+import i18n from "@/i18n";
+import { ArchiveIcon, ArrowDownUpIcon, BookOpenIcon, CircleHelpIcon, ExternalLinkIcon, EyeIcon, EyeOffIcon, FilterIcon, InfoIcon, Rows3Icon, MonitorIcon, MoonIcon, PaletteIcon, PlusIcon, ShieldIcon, SunIcon, XIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { Input } from "@/components/ui/input";
@@ -16,7 +18,6 @@ import { OpmlSection } from "@/components/opml-section";
 import { DeleteDataSection } from "@/components/delete-data-section";
 import { Acknowledgement } from "@/components/acknowledgement";
 import { KofiButton } from "@/components/kofi-note";
-import { KOFI_URL, rememberKofiFollowed } from "@/lib/kofi";
 import { FontPicker } from "@/components/font-picker";
 import { ListItemPreview } from "@/components/item-list";
 import { useIsMobile, useIsTablet } from "@/hooks/use-is-mobile";
@@ -37,15 +38,69 @@ import {
 
 /** The parts of Configure, in the order the side nav lists them. */
 export const SETTINGS_SECTIONS = [
-  { id: "appearance", label: "Appearance", icon: PaletteIcon },
-  { id: "article-list", label: "Article list", icon: Rows3Icon },
-  { id: "reading", label: "Reading", icon: BookOpenIcon },
-  { id: "filters", label: "Filters", icon: FilterIcon },
-  { id: "import-export", label: "Import & export feeds", icon: ArrowDownUpIcon },
-  { id: "backup", label: "Backup & restore", icon: ArchiveIcon },
-  { id: "privacy", label: "Privacy", icon: ShieldIcon },
-  { id: "faq", label: "FAQ", icon: CircleHelpIcon },
-  { id: "about", label: "About", icon: InfoIcon },
+  {
+    id: "appearance",
+    get label() {
+      return i18n.t("settings.appearance.title");
+    },
+    icon: PaletteIcon,
+  },
+  {
+    id: "article-list",
+    get label() {
+      return i18n.t("settings.articleList.title");
+    },
+    icon: Rows3Icon,
+  },
+  {
+    id: "reading",
+    get label() {
+      return i18n.t("settings.reading.title");
+    },
+    icon: BookOpenIcon,
+  },
+  {
+    id: "filters",
+    get label() {
+      return i18n.t("settings.filters.title");
+    },
+    icon: FilterIcon,
+  },
+  {
+    id: "import-export",
+    get label() {
+      return i18n.t("settings.importExport.title");
+    },
+    icon: ArrowDownUpIcon,
+  },
+  {
+    id: "backup",
+    get label() {
+      return i18n.t("settings.backup.title");
+    },
+    icon: ArchiveIcon,
+  },
+  {
+    id: "privacy",
+    get label() {
+      return i18n.t("settings.privacy.title");
+    },
+    icon: ShieldIcon,
+  },
+  {
+    id: "faq",
+    get label() {
+      return i18n.t("settings.faq.title");
+    },
+    icon: CircleHelpIcon,
+  },
+  {
+    id: "about",
+    get label() {
+      return i18n.t("settings.about.title");
+    },
+    icon: InfoIcon,
+  },
 ] as const;
 export type SettingsSectionId = (typeof SETTINGS_SECTIONS)[number]["id"];
 
@@ -56,18 +111,19 @@ let lastJump = 0;
  * highlights the one you're reading; phones just scroll.
  */
 export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n: number } }) {
+  const { t } = useTranslation();
   const settings = useSettings();
   const isMobile = useIsMobile();
   const isTablet = useIsTablet();
 
   const content: Record<SettingsSectionId, ReactNode> = {
     "appearance": (
-      <Section title="Appearance">
-        <Row label="Theme" htmlFor="theme" wide>
+      <Section title={t("settings.appearance.title")}>
+        <Row label={t("settings.appearance.theme")} htmlFor="theme" wide>
           <ThemePicker />
         </Row>
         <FontPicker font={settings.font} />
-        <Row label="Text size" htmlFor="size" hint="For all text in Driftpost." wide>
+        <Row label={t("settings.appearance.textSize.label")} htmlFor="size" hint={t("settings.appearance.textSize.hint")} wide>
           <ToggleGroup
             id="size"
             type="single"
@@ -85,11 +141,11 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
       </Section>
     ),
     "article-list": (
-      <Section title="Article list">
+      <Section title={t("settings.articleList.title")}>
         <Row
-          label="Hide read posts"
+          label={t("settings.articleList.hideRead.label")}
           htmlFor="hide-read"
-          hint="Posts you open stay visible until you switch to another list."
+          hint={t("settings.articleList.hideRead.hint")}
         >
           <Switch
             id="hide-read"
@@ -98,9 +154,9 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
           />
         </Row>
         <Row
-          label="Mark as read when scrolled past"
+          label={t("settings.articleList.readOnScroll.label")}
           htmlFor="read-on-scroll"
-          hint="Unread posts count as read once they scroll up out of view."
+          hint={t("settings.articleList.readOnScroll.hint")}
         >
           <Switch
             id="read-on-scroll"
@@ -109,9 +165,9 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
           />
         </Row>
         <Row
-          label="Colour unread dots"
+          label={t("settings.articleList.colorDots.label")}
           htmlFor="color-dots"
-          hint="The dot next to unread posts takes the main colour of the feed's icon."
+          hint={t("settings.articleList.colorDots.hint")}
         >
           <Switch
             id="color-dots"
@@ -119,14 +175,16 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
             onCheckedChange={(colorDots) => void updateSettings({ colorDots })}
           />
         </Row>
-        <Row label="Show descriptions" htmlFor="summaries" hint="The short text under each title in your lists.">
+        <Row label={t("settings.articleList.descriptions.label")}
+          htmlFor="summaries"
+          hint={t("settings.articleList.descriptions.hint")}>
           <Switch
             id="summaries"
             checked={settings.showSummaries}
             onCheckedChange={(showSummaries) => void updateSettings({ showSummaries })}
           />
         </Row>
-        <Row label="Thumbnails" htmlFor="thumbnails" hint={THUMBNAILS[settings.thumbnails].hint} wide>
+        <Row label={t("settings.articleList.thumbnails")} htmlFor="thumbnails" hint={THUMBNAILS[settings.thumbnails].hint} wide>
           <ToggleGroup
             id="thumbnails"
             type="single"
@@ -134,23 +192,23 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
             value={settings.thumbnails}
             onValueChange={(thumbnails) => thumbnails && void updateSettings({ thumbnails: thumbnails as Thumbnails })}
           >
-            {Object.entries(THUMBNAILS).map(([id, t]) => (
+            {Object.entries(THUMBNAILS).map(([id, thumb]) => (
               <ToggleGroupItem key={id} value={id} className="px-3">
-                {t.label}
+                {thumb.label}
               </ToggleGroupItem>
             ))}
           </ToggleGroup>
         </Row>
         <div className="flex flex-col gap-2">
-          <p className="text-muted-foreground text-xs">Preview</p>
+          <p className="text-muted-foreground text-xs">{t("settings.preview")}</p>
           <ListItemPreview />
         </div>
       </Section>
     ),
     "reading": (
-      <Section title="Reading">
+      <Section title={t("settings.reading.title")}>
         <Row
-          label="Open articles in app"
+          label={t("settings.reading.openInApp")}
           htmlFor="open-in"
           hint={settings.openIn === "reader" ? OPEN_IN.reader.hint : OPEN_IN.tab.hint}
         >
@@ -162,9 +220,9 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
         </Row>
         {!isMobile && (
           <Row
-            label="Hide sidebar while reading"
+            label={t("settings.reading.hideSidebar.label")}
             htmlFor="hide-sidebar"
-            hint="With an article open, the list and the article get the whole screen. Your feeds are in the menu."
+            hint={t("settings.reading.hideSidebar.hint")}
           >
             <Switch
               id="hide-sidebar"
@@ -174,9 +232,9 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
           </Row>
         )}
         <Row
-          label="Load pictures"
+          label={t("settings.reading.loadPictures.label")}
           htmlFor="load-images"
-          hint="Pictures in articles load from the sites that publish them, so those sites see your IP address."
+          hint={t("settings.reading.loadPictures.hint")}
         >
           <Switch
             id="load-images"
@@ -186,13 +244,11 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
         </Row>
         <LineHeightPicker lineHeight={settings.lineHeight} custom={settings.customLineHeight} />
         <div className="flex flex-col gap-2">
-          <p className="text-muted-foreground text-xs">Preview</p>
+          <p className="text-muted-foreground text-xs">{t("settings.preview")}</p>
           {/* Set like an article's body text, so the line height shows as it will when reading. */}
-          <div inert aria-label="Preview of an article's text" className="bg-muted/50 rounded-lg border px-4 py-3">
+          <div inert aria-label={t("settings.reading.previewLabel")} className="bg-muted/50 rounded-lg border px-4 py-3">
             <p className="prose prose-neutral dark:prose-invert max-w-none leading-(--article-leading)">
-              The tide goes out slowly in the late afternoon, leaving the sand smooth and dark. Gulls walk the water's
-              edge in no particular hurry, and the light turns from white to gold. There's nothing to catch up on here,
-              only the next wave, and the one after that.
+              {t("settings.reading.sample")}
             </p>
           </div>
         </div>
@@ -200,14 +256,14 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
     ),
     "filters": (
       <Section
-        title="Filters"
-        description="Hidden posts don't show in any list and don't count as unread."
+        title={t("settings.filters.title")}
+        description={t("settings.filters.description")}
       >
         <TopicFilters hidden={settings.hiddenTopics} />
         {settings.hiddenTags.length > 0 && <HiddenTags tags={settings.hiddenTags} />}
         <div className="flex flex-col gap-2">
-          <Label htmlFor="keyword">Words in the title</Label>
-          <p className="text-muted-foreground -mt-1 text-xs">Whole words only, upper or lower case doesn't matter.</p>
+          <Label htmlFor="keyword">{t("settings.filters.words.label")}</Label>
+          <p className="text-muted-foreground -mt-1 text-xs">{t("settings.filters.words.hint")}</p>
           <KeywordFilters keywords={settings.keywords} />
         </div>
       </Section>
@@ -215,22 +271,22 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
     "import-export": (
       <Section
         id="import-export"
-        title="Import & export feeds"
-        description="Move your subscriptions between Driftpost and other feed readers with an OPML file. Only the feeds come along, not posts or settings."
+        title={t("settings.importExport.title")}
+        description={t("settings.importExport.description")}
       >
         <OpmlSection />
       </Section>
     ),
     "backup": (
       <Section
-        title="Backup & restore"
-        description="Everything in one file: your feeds, every post with its read status, your settings and filters. Driftpost only keeps your data in this browser, so a backup is how you move it or keep it safe."
+        title={t("settings.backup.title")}
+        description={t("settings.backup.description")}
       >
         <BackupSection />
         <Row
-          label="Remind me to back up"
+          label={t("settings.backup.reminder.label")}
           htmlFor="backup-reminder"
-          hint="Every 30 days, Driftpost asks you to download a backup."
+          hint={t("settings.backup.reminder.hint")}
         >
           <Switch
             id="backup-reminder"
@@ -241,18 +297,18 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
       </Section>
     ),
     "privacy": (
-      <Section title="Privacy">
+      <Section title={t("settings.privacy.title")}>
         <PrivacyNote />
         <DeleteDataSection />
       </Section>
     ),
     "faq": (
-      <Section title="FAQ">
+      <Section title={t("settings.faq.title")}>
         <Faq />
       </Section>
     ),
     "about": (
-      <Section title="About">
+      <Section title={t("settings.about.title")}>
         <About />
       </Section>
     ),
@@ -309,7 +365,7 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
 
   return (
     <div className="flex min-h-0 flex-1">
-      <nav aria-label="Configure" className="hidden w-56 shrink-0 flex-col gap-1 border-r p-3 md:flex">
+      <nav aria-label={t("settings.nav")} className="hidden w-56 shrink-0 flex-col gap-1 border-r p-3 md:flex">
         {SETTINGS_SECTIONS.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
@@ -343,6 +399,7 @@ export function SettingsPage({ jump }: { jump?: { section: SettingsSectionId; n:
 }
 
 function ThemePicker() {
+  const { t } = useTranslation();
   const { theme, setTheme } = useTheme();
   // next-themes only knows the stored theme after mounting.
   const [mounted, setMounted] = useState(false);
@@ -356,28 +413,28 @@ function ThemePicker() {
       value={mounted ? theme : undefined}
       onValueChange={(value) => value && setTheme(value)}
     >
-      <ToggleGroupItem value="light" aria-label="Light" className="gap-1.5 px-3">
-        <SunIcon /> Light
+      <ToggleGroupItem value="light" aria-label={t("settings.appearance.light")} className="gap-1.5 px-3">
+        <SunIcon /> {t("settings.appearance.light")}
       </ToggleGroupItem>
-      <ToggleGroupItem value="dark" aria-label="Dark" className="gap-1.5 px-3">
-        <MoonIcon /> Dark
+      <ToggleGroupItem value="dark" aria-label={t("settings.appearance.dark")} className="gap-1.5 px-3">
+        <MoonIcon /> {t("settings.appearance.dark")}
       </ToggleGroupItem>
-      <ToggleGroupItem value="system" aria-label="System" className="gap-1.5 px-3">
-        <MonitorIcon /> System
+      <ToggleGroupItem value="system" aria-label={t("settings.appearance.system")} className="gap-1.5 px-3">
+        <MonitorIcon /> {t("settings.appearance.system")}
       </ToggleGroupItem>
     </ToggleGroup>
   );
 }
 
 function TopicFilters({ hidden }: { hidden: TopicId[] }) {
+  const { t } = useTranslation();
   return (
     <div className="flex flex-col gap-2">
-      <Label>Topics</Label>
+      <Label>{t("settings.filters.topics.label")}</Label>
       <p className="text-muted-foreground -mt-1 text-xs">
-        Worked out from the tags feeds give their posts and words in the link, like /sport/. Posts without those clues
-        aren't sorted yet.
+        {t("settings.filters.topics.hint")}
       </p>
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Topics to hide">
+      <div className="flex flex-wrap gap-2" role="group" aria-label={t("settings.filters.topics.group")}>
         {TOPIC_IDS.map((id) => {
           const isHidden = hidden.includes(id);
           return (
@@ -387,9 +444,9 @@ function TopicFilters({ hidden }: { hidden: TopicId[] }) {
               size="sm"
               pressed={isHidden}
               onPressedChange={(on) =>
-                void updateSettings({ hiddenTopics: on ? [...hidden, id] : hidden.filter((t) => t !== id) })
+                void updateSettings({ hiddenTopics: on ? [...hidden, id] : hidden.filter((x) => x !== id) })
               }
-              aria-label={`Hide ${TOPICS[id].label}`}
+              aria-label={t("settings.filters.topics.hide", { topic: TOPICS[id].label })}
               className="data-[state=on]:bg-destructive/10 data-[state=on]:text-destructive data-[state=on]:border-destructive/40"
             >
               {isHidden ? <EyeOffIcon /> : <EyeIcon />}
@@ -403,13 +460,14 @@ function TopicFilters({ hidden }: { hidden: TopicId[] }) {
 }
 
 function HiddenTags({ tags }: { tags: string[] }) {
+  const { t } = useTranslation();
   return (
     <div className="flex flex-col gap-2">
-      <Label>Tags</Label>
+      <Label>{t("settings.filters.tags.label")}</Label>
       <p className="text-muted-foreground -mt-1 text-xs">
-        Posts with these tags from their feed are hidden. Add more by clicking a tag on an article.
+        {t("settings.filters.tags.hint")}
       </p>
-      <ul className="flex flex-wrap gap-2" aria-label="Hidden tags">
+      <ul className="flex flex-wrap gap-2" aria-label={t("settings.filters.tags.list")}>
         {tags.map((tag) => (
           <li
             key={tag}
@@ -420,7 +478,7 @@ function HiddenTags({ tags }: { tags: string[] }) {
               variant="ghost"
               size="icon-xs"
               className="rounded-full"
-              aria-label={`Show posts tagged ${tag} again`}
+              aria-label={t("settings.filters.tags.show", { tag })}
               onClick={() => void unhideTag(tag)}
             >
               <XIcon />
@@ -433,6 +491,7 @@ function HiddenTags({ tags }: { tags: string[] }) {
 }
 
 function KeywordFilters({ keywords }: { keywords: string[] }) {
+  const { t } = useTranslation();
   const [draft, setDraft] = useState("");
   const word = normaliseKeyword(draft);
   const exists = keywords.some((k) => k.toLowerCase() === word.toLowerCase());
@@ -450,19 +509,19 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
         <Input
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
-          placeholder="Add a word, e.g. crypto"
+          placeholder={t("settings.filters.words.placeholder")}
           id="keyword"
-          aria-label="Keyword to filter out"
+          aria-label={t("settings.filters.words.inputLabel")}
           autoComplete="off"
           maxLength={60}
         />
         <Button type="submit" variant="outline" disabled={!word || exists}>
-          <PlusIcon /> Add
+          <PlusIcon /> {t("settings.filters.words.add")}
         </Button>
       </form>
-      {exists && <p className="text-muted-foreground text-xs">“{word}” is already in your filters.</p>}
+      {exists && <p className="text-muted-foreground text-xs">{t("settings.filters.words.exists", { word })}</p>}
       {keywords.length > 0 ? (
-        <ul className="flex flex-wrap gap-2" aria-label="Filtered words">
+        <ul className="flex flex-wrap gap-2" aria-label={t("settings.filters.words.list")}>
           {keywords.map((k) => (
             <li
               key={k}
@@ -473,7 +532,7 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
                 variant="ghost"
                 size="icon-xs"
                 className="rounded-full"
-                aria-label={`Remove ${k}`}
+                aria-label={t("settings.filters.words.remove", { word: k })}
                 onClick={() => void updateSettings({ keywords: keywords.filter((x) => x !== k) })}
               >
                 <XIcon />
@@ -482,7 +541,7 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
           ))}
         </ul>
       ) : (
-        <p className="text-muted-foreground text-sm">No filters yet.</p>
+        <p className="text-muted-foreground text-sm">{t("settings.filters.words.none")}</p>
       )}
     </div>
   );
@@ -495,21 +554,22 @@ function About() {
   return (
     <div className="text-muted-foreground flex flex-col gap-3 text-sm">
       <p>
-        Driftpost {__APP_VERSION__}. Free and open source under the MIT licence.{" "}
-        <a href={REPO_URL} target="_blank" rel="noreferrer" className={inline}>
-          GitHub
-        </a>
+        <Trans
+          i18nKey="settings.about.intro"
+          values={{ version: __APP_VERSION__ }}
+          components={{
+            link: <a href={REPO_URL} target="_blank" rel="noreferrer" className={inline} />,
+          }}
+        />
       </p>
       <p>
-        For questions or feedback, please reach out to{" "}
-        <a href="mailto:driftpost_app@pm.me" className="text-foreground underline underline-offset-4">
-          driftpost_app@pm.me
-        </a>{" "}
-        or{" "}
-        <a href={`${REPO_URL}/issues`} target="_blank" rel="noreferrer" className={inline}>
-          submit an issue
-        </a>
-        .
+        <Trans
+          i18nKey="settings.about.contact"
+          components={{
+            mail: <a href="mailto:driftpost_app@pm.me" className={inline} />,
+            issues: <a href={`${REPO_URL}/issues`} target="_blank" rel="noreferrer" className={inline} />,
+          }}
+        />
       </p>
       <div>
         <KofiButton />
@@ -519,137 +579,40 @@ function About() {
   );
 }
 
-const FAQ: { q: string; a: ReactNode }[] = [
-  {
-    q: "Where are my feeds kept?",
-    a: "Only in this browser, on this device. There's no account and no copy on a server, so nobody else can see what you follow or read.",
-  },
-  {
-    q: "What happens if I clear my browsing data?",
-    a: "Your feeds, read status and settings are erased with it. Download a backup now and then (Configure → Backup & restore) and restore it if that happens.",
-  },
-  {
-    q: "Can my browser remove my feeds on its own?",
-    a: (
-      <>
-        It depends on the browser:
-        <span className="mt-2 flex flex-col gap-1.5">
-          <span>
-            <strong className="text-foreground font-medium">Chrome, Edge and Android:</strong> Driftpost asks to keep
-            its data for good, so it's only removed if you clear it yourself.
-          </span>
-          <span>
-            <strong className="text-foreground font-medium">Firefox:</strong> the same, though Firefox may ask you
-            first.
-          </span>
-          <span>
-            <strong className="text-foreground font-medium">Safari on Mac, iPhone and iPad:</strong> Safari clears a
-            site's data when you haven't opened it for 7 days. Open Driftpost at least once a week, or add it to your
-            Home Screen, where that rule doesn't apply.
-          </span>
-        </span>
-        <span className="mt-2 block">A backup keeps you safe in every browser.</span>
-      </>
-    ),
-  },
-  {
-    q: "How long are posts kept?",
-    a: "Unread posts stay until you unfollow their feed. Read posts are removed 90 days after they were published, once the feed itself no longer lists them, so Driftpost doesn't fill up your device.",
-  },
-  {
-    q: "Can I use Driftpost on my phone and computer together?",
-    a: "Yes, but they don't sync: each browser keeps its own feeds and read status. To move everything across, download a backup on one and restore it on the other.",
-  },
-  {
-    q: "How do I follow a site that isn't in Discover?",
-    a: "Press + next to the logo and paste the site's address. Driftpost finds its feed for you. Sites without an RSS, Atom or JSON feed can't be followed.",
-  },
-  {
-    q: "Can I bring my feeds from another reader?",
-    a: "Yes. Export an OPML file from Feedly, Inoreader, NetNewsWire or most other readers and import it under Configure → Import & export feeds.",
-  },
-  {
-    q: "How often do feeds update?",
-    a: "While Driftpost is open, each feed is checked on its own schedule: busy news sites every 30 minutes, quieter blogs every few hours. The refresh button at the top of the list checks them all straight away.",
-  },
-  {
-    q: "Why do some articles only show a summary?",
-    a: "Some feeds only include a preview. Driftpost then tries to load the full text from the site, but some sites block that. \"Open original\" always takes you to the article itself.",
-  },
-  {
-    q: "What does the red warning next to a feed mean?",
-    a: "Its last refresh failed: the site may be down, or the feed may have moved. Hover over the warning for details. Driftpost keeps trying, waiting a little longer each time.",
-  },
-  {
-    q: "Can I install Driftpost as an app?",
-    a: "Yes. On iPhone and iPad, tap Share → Add to Home Screen in Safari. On Android and on desktop Chrome or Edge, choose Install app from the browser menu.",
-  },
-  {
-    q: "Is Driftpost really free?",
-    a: (
-      <>
-        Yes, and open source. There are no ads or paid plans. If you'd like to help with the domain costs, you can{" "}
-        <a
-          href={KOFI_URL}
-          target="_blank"
-          rel="noreferrer"
-          onClick={rememberKofiFollowed}
-          className="text-foreground underline underline-offset-4"
-        >
-          buy me an iced coffee
-        </a>
-        .
-      </>
-    ),
-  },
-];
-
-/** Common questions, each one opening to its answer. */
+/** Common questions: answered on GitHub, so they don't need translating. */
 function Faq() {
+  const { t } = useTranslation();
   return (
-    <div className="flex max-w-prose flex-col">
-      {FAQ.map(({ q, a }) => (
-        <details key={q} className="group border-b last:border-b-0">
-          <summary className="hover:text-foreground flex cursor-pointer list-none items-center justify-between gap-4 py-3 text-sm font-medium [&::-webkit-details-marker]:hidden">
-            {q}
-            <ChevronDownIcon className="text-muted-foreground size-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden />
-          </summary>
-          <p className="text-muted-foreground pb-4 text-sm">{a}</p>
-        </details>
-      ))}
+    <div className="flex max-w-prose flex-col items-start gap-3">
+      <p className="text-muted-foreground text-sm">
+        {t("settings.faq.description")}
+      </p>
+      <DocLink href={`${REPO_URL}/blob/main/docs/FAQ.md`}>{t("settings.faq.link")}</DocLink>
     </div>
   );
 }
 
 function PrivacyNote() {
+  const { t } = useTranslation();
   return (
-    <div className="text-muted-foreground flex max-w-prose flex-col gap-3 text-sm">
-      <p>
-        There are no accounts, ads or tracking. Your feeds, posts, read status and settings are stored only in
-        this browser, and nobody else can see them.
+    <div className="flex max-w-prose flex-col items-start gap-3">
+      <p className="text-muted-foreground text-sm">
+        {t("settings.privacy.note")}
       </p>
-      <p>
-        Most sites don't let browsers read their feeds directly, so Driftpost's server fetches feeds, article
-        pages and site icons for you. It saves nothing about who asked. Recently fetched feeds are kept for a
-        few minutes so they can be shared with other readers, and the number of requests from each internet
-        address is counted briefly to stop misuse.
-      </p>
-      <p>
-        Driftpost and its server run on Cloudflare. Like any web host, Cloudflare sees your IP address when you
-        open Driftpost or it fetches something for you, and keeps overall visitor numbers. Those totals are the
-        only statistics there are: Driftpost has no analytics script and no cookies.
-      </p>
-      <p>
-        If you pick a Google font under Appearance, it's loaded from Google, which then sees your IP address. The
-        built-in fonts don't contact anyone, and nothing is loaded from Google unless you choose one of its fonts.
-      </p>
-      <p>
-        Post thumbnails and the pictures in articles load straight from the sites that publish them, so those sites
-        see your IP address, just as when you visit them. To stop that, turn off Load pictures under Reading and set
-        Thumbnails to Feed icon or None under Article list.
-      </p>
-      <p>Articles belong to the sites that publish them. Driftpost shows them for personal reading only.</p>
+      <DocLink href={`${REPO_URL}/blob/main/docs/PRIVACY.md`}>{t("settings.privacy.link")}</DocLink>
     </div>
+  );
+}
+
+/** A link to a page in Driftpost's GitHub repo, opening in a new tab. */
+function DocLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <Button variant="outline" asChild>
+      <a href={href} target="_blank" rel="noreferrer">
+        {children}
+        <ExternalLinkIcon />
+      </a>
+    </Button>
   );
 }
 
@@ -677,18 +640,19 @@ function Section({
 
 /** Line height of an article's body text: three presets, or any value. */
 function LineHeightPicker({ lineHeight, custom }: { lineHeight: LineHeightId; custom: number }) {
+  const { t } = useTranslation();
   return (
     <PresetOrCustom
       id="line-height"
-      label="Line height"
-      hint="Space between lines in an article's text."
+      label={t("settings.reading.lineHeight.label")}
+      hint={t("settings.reading.lineHeight.hint")}
       options={Object.entries(LINE_HEIGHTS).map(([id, l]) => ({ id, label: l.label }))}
       value={lineHeight}
       onChoose={(value) => void updateSettings({ lineHeight: value as LineHeightId })}
       custom={custom}
       onCustom={(customLineHeight) => void updateSettings({ customLineHeight })}
       range={CUSTOM_LINE_HEIGHT}
-      customName="Custom line height"
+      customName={t("settings.reading.lineHeight.custom")}
     />
   );
 }
@@ -706,6 +670,7 @@ function PresetOrCustom(props: {
   range: { min: number; max: number; step: number };
   customName: string;
 }) {
+  const { t } = useTranslation();
   const { custom, range } = props;
   const [draft, setDraft] = useState(String(custom));
   useEffect(() => setDraft(String(custom)), [custom]);
@@ -734,7 +699,7 @@ function PresetOrCustom(props: {
             </ToggleGroupItem>
           ))}
           <ToggleGroupItem value="custom" className="px-3">
-            Custom
+            {t("settings.custom")}
           </ToggleGroupItem>
         </ToggleGroup>
         {props.value === "custom" && (
