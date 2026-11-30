@@ -8,6 +8,7 @@ import {
   ChevronRightIcon,
   ExternalLinkIcon,
   Loader2Icon,
+  PlayIcon,
   XIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -16,6 +17,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { loadFullArticle, sanitiseArticle, shouldLoadFullText } from "@/lib/article";
 import { db, type Feed, type Item } from "@/lib/db";
 import { useSettings } from "@/lib/settings";
+import { youTubeId, youTubeThumbnail } from "@/lib/youtube";
 import { useSwipe } from "@/hooks/use-swipe";
 
 interface Props {
@@ -105,6 +107,7 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
   }, [item.id, feed?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const { loadImages } = useSettings();
+  const videoId = youTubeId(live.link);
   const html = useMemo(() => {
     const source = live.fullContent ?? live.content ?? (live.summary ? `<p>${escapeHtml(live.summary)}</p>` : "");
     return sanitiseArticle(source, live.link, loadImages);
@@ -127,6 +130,9 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
           {live.title}
         </h1>
         <PostTags item={live} />
+        {videoId && live.link && (
+          <YouTubeVideo id={videoId} link={live.link} image={live.image} showImage={loadImages} />
+        )}
 
         {full === "loading" && (
           <p className="text-muted-foreground mt-6 flex items-center gap-2 text-sm">
@@ -151,6 +157,42 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
         />
       </article>
     </ScrollArea>
+  );
+}
+
+/**
+ * A YouTube video: its still (when pictures load) with a play symbol, both opening the video
+ * on YouTube. YouTube only hears from Driftpost readers who click through.
+ */
+function YouTubeVideo({ id, link, image, showImage }: { id: string; link: string; image?: string; showImage: boolean }) {
+  return (
+    <div className="mt-6 flex flex-col items-start gap-3">
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Watch on YouTube"
+        className="group bg-muted relative grid aspect-video w-full place-items-center overflow-hidden rounded-md"
+      >
+        {showImage && (
+          <img
+            src={image ?? youTubeThumbnail(id)}
+            alt=""
+            referrerPolicy="no-referrer"
+            className="absolute inset-0 size-full object-cover"
+          />
+        )}
+        <span className="relative grid size-16 place-items-center rounded-full bg-black/70 text-white transition-colors group-hover:bg-black/85">
+          <PlayIcon className="size-7 translate-x-0.5 fill-current" aria-hidden />
+        </span>
+      </a>
+      <Button variant="outline" size="sm" asChild>
+        <a href={link} target="_blank" rel="noopener noreferrer">
+          <ExternalLinkIcon />
+          Watch on YouTube
+        </a>
+      </Button>
+    </div>
   );
 }
 

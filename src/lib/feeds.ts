@@ -417,10 +417,17 @@ async function storeItems(feedId: number, feed: ParsedFeed, now: number): Promis
       .toArray();
     const knownGuids = new Set(known.map((k) => k.guid));
 
-    // Posts saved before tags were kept: add the feed's tags to them now.
-    const backfill = known
-      .filter((k) => !k.categories && byGuid.get(k.guid)?.categories)
-      .map((k) => ({ key: k.id, changes: { categories: byGuid.get(k.guid)!.categories } }));
+    // Posts saved before Driftpost read something (tags, or the descriptions and pictures in
+    // YouTube's feeds): fill it in now, without touching anything already there.
+    const backfill = known.flatMap((k) => {
+      const it = byGuid.get(k.guid)!;
+      const changes: Partial<Item> = {};
+      if (!k.categories && it.categories) changes.categories = it.categories;
+      if (!k.content && it.content) changes.content = it.content;
+      if (!k.summary && it.summary) changes.summary = it.summary;
+      if (!k.image && it.image) changes.image = it.image;
+      return Object.keys(changes).length ? [{ key: k.id, changes }] : [];
+    });
     if (backfill.length) await db.items.bulkUpdate(backfill);
 
     const fresh = guids

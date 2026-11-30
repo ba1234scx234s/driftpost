@@ -106,8 +106,11 @@ function parseAtom(root: Element, feedUrl: string): ParsedFeed {
     title: atomText(child(root, "title")) || hostOf(siteUrl ?? feedUrl),
     siteUrl,
     items: children(root, "entry").map((el) => {
-      const content = atomText(atomContent(el));
-      const summary = atomText(child(el, "summary"));
+      // YouTube (and some others) put the description and picture in a media:group.
+      const group = mediaGroup(el);
+      const description = textOf(group && childNs(group, "description"));
+      const content = atomText(atomContent(el)) || (description ? textToHtml(description) : "");
+      const summary = atomText(child(el, "summary")) || description;
       return finishItem({
         guid: textOf(child(el, "id")),
         title: atomText(child(el, "title")),
@@ -116,7 +119,7 @@ function parseAtom(root: Element, feedUrl: string): ParsedFeed {
         published: parseDate(textOf(child(el, "published")) || textOf(child(el, "updated"))),
         summary: summary || content,
         content: content || summary,
-        image: mediaImage(el, feedUrl),
+        image: mediaImage(el, feedUrl) ?? (group && mediaImage(group, feedUrl)),
         categories: children(el, "category").map((c) => c.getAttribute("label") || c.getAttribute("term") || ""),
       });
     }),
@@ -277,6 +280,21 @@ function mediaImage(el: Element, base: string): string | undefined {
     }
   }
   return resolve(best?.url ?? thumbnail ?? enclosure, base);
+}
+
+function mediaGroup(el: Element): Element | undefined {
+  return Array.from(el.children).find((c) => c.namespaceURI === MEDIA_NS && c.localName === "group");
+}
+
+/** Plain text (like a video description) as simple HTML: paragraphs, line breaks and links. */
+function textToHtml(text: string): string {
+  const escape = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const linkify = (s: string) => s.replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)"']/g, (url) => `<a href="${url}">${url}</a>`);
+  return text
+    .trim()
+    .split(/\n\s*\n/)
+    .map((para) => `<p>${linkify(escape(para)).replace(/\n/g, "<br>")}</p>`)
+    .join("");
 }
 
 function firstImage(html: string | undefined, base: string | undefined): string | undefined {

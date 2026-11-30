@@ -6,6 +6,7 @@ import { db, type Feed, type Item } from "./db";
 import { htmlToText } from "./parse";
 import { fetchViaProxy } from "./proxy";
 import { imageFromPage } from "./preview-image";
+import { youTubeId } from "./youtube";
 
 /** Feed content with at least this much text is treated as the full article. */
 const FULL_TEXT_CHARS = 1500;
@@ -28,6 +29,8 @@ export function feedHasFullText(item: Item): boolean {
  */
 export function shouldLoadFullText(item: Item, feed: Feed | undefined): boolean {
   if (!item.link || item.fullContent || feedHasFullText(item)) return false;
+  // A video page has no article to pull out; the reader shows the video instead.
+  if (youTubeId(item.link)) return false;
   const site = feed?.siteUrl ?? feed?.url;
   return !!site && hostOf(item.link) === hostOf(site);
 }
