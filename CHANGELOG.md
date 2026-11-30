@@ -2,16 +2,16 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.9.0 (30 November 2026)
+
+### New
+- YouTube channels read properly: a video shows its picture and description, with a button to watch it on YouTube, instead of "the full article couldn't be loaded". Videos you already have get their descriptions on the next refresh.
+
 ## 1.8.0 (30 November 2026)
 
 ### Changed
 - Backups are much smaller: about 15 times smaller for a typical reader. The file is now gzipped (`.json.gz`), and it leaves out what can be downloaded again: full text pulled from web pages, and the article text of posts you've read and not starred. Their title, summary, link, image and read status are still kept, and opening one after a restore loads the article again.
 - Restore accepts both the new `.json.gz` backups and older `.json` ones.
-
-## 1.8.0 (30 November 2026)
-
-### New
-- YouTube channels read properly: a video shows its picture and description, with a button to watch it on YouTube, instead of "the full article couldn't be loaded". Videos you already have get their descriptions on the next refresh.
 
 ## 1.7.1 (30 November 2026)
 
