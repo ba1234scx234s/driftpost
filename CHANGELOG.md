@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.2 (2 December 2026)
+
+### Fixed
+- Backup and OPML files are named with your own date. Before, they used UTC's, so in Australia a morning backup was named after the day before.
+
 ## 1.14.1 (2 December 2026)
 
 ### Fixed

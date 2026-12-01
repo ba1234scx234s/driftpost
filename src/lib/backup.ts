@@ -9,6 +9,7 @@ import i18n from "../i18n";
 import { db, type Feed, type Item, type SettingRow } from "./db";
 import { markAllCopies } from "./copies";
 import { updateSettings } from "./settings";
+import { localDate } from "./time";
 
 const FORMAT = "driftpost-backup";
 const VERSION = 1;
@@ -155,7 +156,7 @@ export function describeBackup(s: BackupSummary): string {
 }
 
 export function backupFileName(date = new Date()): string {
-  return `driftpost-backup-${date.toISOString().slice(0, 10)}.json.gz`;
+  return `driftpost-backup-${localDate(date)}.json.gz`;
 }
 
 function readTheme(): string | undefined {

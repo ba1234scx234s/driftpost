@@ -26,3 +26,9 @@ export function daysAgo(ms: number, now = Date.now()): string {
   if (days < 1) return i18n.t("time.today");
   return i18n.t("time.daysAgo", { count: days });
 }
+
+/** The date in your own time zone as YYYY-MM-DD, for file names (toISOString would give UTC's). */
+export function localDate(date = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}

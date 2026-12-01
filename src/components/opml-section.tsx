@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import i18n from "@/i18n";
 import { Button } from "@/components/ui/button";
 import { exportOpml, importOpml } from "@/lib/feeds";
+import { localDate } from "@/lib/time";
 
 const MAX_FILE_BYTES = 2 * 1024 * 1024;
 
@@ -20,7 +21,7 @@ export function OpmlSection() {
     const url = URL.createObjectURL(new Blob([text], { type: "text/x-opml;charset=utf-8" }));
     const a = document.createElement("a");
     a.href = url;
-    a.download = `driftpost-subscriptions-${new Date().toISOString().slice(0, 10)}.opml`;
+    a.download = `driftpost-subscriptions-${localDate()}.opml`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast.success(t("opml.toast.exported", { count }));
