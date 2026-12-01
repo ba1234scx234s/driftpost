@@ -276,7 +276,7 @@
     },
     "about": {
       "title": "About",
-      "intro": "Driftpost {{version}}. Free and open source under the MIT licence. <link>GitHub</link>",
+      "intro": "Driftpost {{version}}. Free and open source under the MIT licence. <repo>GitHub</repo>",
       "contact": "For questions or feedback, please reach out to <mail>driftpost_app@pm.me</mail> or <issues>submit an issue</issues>."
     }
   },
@@ -290,7 +290,7 @@
     "useFont": "Use font",
     "cancel": "Cancel",
     "try": "Try:",
-    "browse": "or browse <link>fonts.google.com</link>",
+    "browse": "or browse <site>fonts.google.com</site>",
     "toast": {
       "set": "Font set to {{font}}",
       "notFound": "Couldn't find “{{font}}” on Google Fonts. Check the spelling on fonts.google.com."

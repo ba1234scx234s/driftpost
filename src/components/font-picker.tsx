@@ -155,7 +155,7 @@ function GoogleFontForm({ onDone }: { onDone: () => void }) {
           <Trans
             i18nKey="fontPicker.browse"
             components={{
-              link: (
+              site: (
                 // eslint-disable-next-line jsx-a11y/anchor-has-content
                 <a
                   href="https://fonts.google.com"

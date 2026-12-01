@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.12.3 (1 December 2026)
+
+### Fixed
+- The GitHub link in Configure → About, and the fonts.google.com link when choosing a Google font, work again.
+
 ## 1.12.2 (1 December 2026)
 
 ### Changed

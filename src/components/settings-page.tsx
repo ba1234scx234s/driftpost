@@ -558,7 +558,7 @@ function About() {
           i18nKey="settings.about.intro"
           values={{ version: __APP_VERSION__ }}
           components={{
-            link: <a href={REPO_URL} target="_blank" rel="noreferrer" className={inline} />,
+            repo: <a href={REPO_URL} target="_blank" rel="noreferrer" className={inline} />,
           }}
         />
       </p>
