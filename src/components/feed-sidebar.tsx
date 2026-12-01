@@ -19,7 +19,10 @@ interface Props {
 
 export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   const { t } = useTranslation();
-  const feeds = useLiveQuery(() => db.feeds.orderBy("addedAt").toArray(), []) ?? [];
+  const feedRows = useLiveQuery(() => db.feeds.orderBy("addedAt").toArray(), []);
+  const feeds = feedRows ?? [];
+  // Nothing followed yet: All, Yesterday and Today would only lead to empty lists.
+  const noFeeds = feedRows?.length === 0;
   // Unread counts stay small and quiet on purpose.
   const today = startOfToday();
   const yesterday = startOfYesterday();
@@ -48,27 +51,31 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   return (
     <ScrollArea className="min-h-0 flex-1">
       <nav className="flex flex-col gap-0.5 p-2" aria-label={t("sidebar.feeds")}>
-        <SidebarRow
-          active={selected === "all"}
-          onClick={() => onSelect("all")}
-          icon={<InboxIcon className="size-4" />}
-          label={t("sidebar.allPosts")}
-          count={unread?.all}
-        />
-        <SidebarRow
-          active={selected === "yesterday"}
-          onClick={() => onSelect("yesterday")}
-          icon={<RotateCcwClockIcon className="size-4" />}
-          label={t("sidebar.yesterday")}
-          count={unread?.yesterday}
-        />
-        <SidebarRow
-          active={selected === "today"}
-          onClick={() => onSelect("today")}
-          icon={<SunIcon className="size-4" />}
-          label={t("sidebar.today")}
-          count={unread?.today}
-        />
+        {!noFeeds && (
+          <>
+            <SidebarRow
+              active={selected === "all"}
+              onClick={() => onSelect("all")}
+              icon={<InboxIcon className="size-4" />}
+              label={t("sidebar.allPosts")}
+              count={unread?.all}
+            />
+            <SidebarRow
+              active={selected === "yesterday"}
+              onClick={() => onSelect("yesterday")}
+              icon={<RotateCcwClockIcon className="size-4" />}
+              label={t("sidebar.yesterday")}
+              count={unread?.yesterday}
+            />
+            <SidebarRow
+              active={selected === "today"}
+              onClick={() => onSelect("today")}
+              icon={<SunIcon className="size-4" />}
+              label={t("sidebar.today")}
+              count={unread?.today}
+            />
+          </>
+        )}
         {feeds.length > 0 && <p className="text-muted-foreground px-2 pt-4 pb-1 text-xs font-medium">{t("sidebar.feeds")}</p>}
         {shownFeeds.map((feed) => (
           <SidebarRow
@@ -93,8 +100,8 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
               : t("sidebar.readFeeds", { count: readFeedCount })}
           </button>
         )}
-        {feeds.length === 0 && (
-          <p className="text-muted-foreground px-2 pt-4 text-sm">{t("sidebar.empty")}</p>
+        {noFeeds && (
+          <p className="text-muted-foreground px-2 pt-2 text-sm">{t("sidebar.empty")}</p>
         )}
       </nav>
     </ScrollArea>
