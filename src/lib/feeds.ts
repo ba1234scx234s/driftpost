@@ -357,8 +357,34 @@ function overlap(a: Set<string>, b: Set<string>): number {
   return shared / Math.max(a.size, b.size);
 }
 
+/** Feeds in the sidebar's order: yours where you dragged them, then the rest oldest first. */
+export function inSidebarOrder(feeds: Feed[]): Feed[] {
+  return [...feeds].sort(
+    (a, b) => (a.position ?? Infinity) - (b.position ?? Infinity) || a.addedAt - b.addedAt,
+  );
+}
+
+export async function feedsInOrder(): Promise<Feed[]> {
+  return inSidebarOrder(await db.feeds.toArray());
+}
+
+/** Saves the sidebar order after a drag: every feed gets its place. */
+export async function reorderFeeds(ids: number[]): Promise<void> {
+  await db.feeds.bulkUpdate(ids.map((key, position) => ({ key, changes: { position } })));
+}
+
+/** Moves a feed one place up (-1) or down (1) in the sidebar. */
+export async function moveFeed(id: number, by: -1 | 1): Promise<void> {
+  const ids = (await feedsInOrder()).map((f) => f.id);
+  const from = ids.indexOf(id);
+  const to = from + by;
+  if (from < 0 || to < 0 || to >= ids.length) return;
+  [ids[from], ids[to]] = [ids[to], ids[from]];
+  await reorderFeeds(ids);
+}
+
 export async function exportOpml(): Promise<{ text: string; count: number }> {
-  const feeds = await db.feeds.orderBy("addedAt").toArray();
+  const feeds = await feedsInOrder();
   return { text: buildOpml(feeds), count: feeds.length };
 }
 

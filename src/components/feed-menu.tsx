@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
-import { EllipsisIcon, PencilIcon, Trash2Icon } from "lucide-react";
+import { ArrowDownIcon, ArrowUpIcon, EllipsisIcon, PencilIcon, Trash2Icon } from "lucide-react";
+import { useLiveQuery } from "dexie-react-hooks";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 import {
@@ -29,14 +30,19 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Input } from "@/components/ui/input";
-import type { Feed } from "@/lib/db";
-import { MAX_TITLE_LENGTH, renameFeed, unsubscribe } from "@/lib/feeds";
+import { db, type Feed } from "@/lib/db";
+import { inSidebarOrder, MAX_TITLE_LENGTH, moveFeed, renameFeed, unsubscribe } from "@/lib/feeds";
 
-/** The ⋯ menu next to a feed's title: rename or unfollow it. */
+/** The ⋯ menu next to a feed's title: rename it, move it in the sidebar, or unfollow it. */
 export function FeedMenu({ feed, onUnfollowed }: { feed: Feed; onUnfollowed: () => void }) {
   const { t } = useTranslation();
   const [renaming, setRenaming] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  // Where it sits in the sidebar, so the first can't move up and the last can't move down.
+  const place = useLiveQuery(async () => {
+    const ids = inSidebarOrder(await db.feeds.toArray()).map((f) => f.id);
+    return { at: ids.indexOf(feed.id), last: ids.length - 1 };
+  }, [feed.id]);
 
   return (
     <>
@@ -50,6 +56,17 @@ export function FeedMenu({ feed, onUnfollowed }: { feed: Feed; onUnfollowed: () 
           <DropdownMenuItem onSelect={() => setRenaming(true)}>
             <PencilIcon />
             {t("feedMenu.rename")}
+          </DropdownMenuItem>
+          <DropdownMenuItem disabled={!place || place.at <= 0} onSelect={() => void moveFeed(feed.id, -1)}>
+            <ArrowUpIcon />
+            {t("feedMenu.moveUp")}
+          </DropdownMenuItem>
+          <DropdownMenuItem
+            disabled={!place || place.at < 0 || place.at >= place.last}
+            onSelect={() => void moveFeed(feed.id, 1)}
+          >
+            <ArrowDownIcon />
+            {t("feedMenu.moveDown")}
           </DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuItem variant="destructive" onSelect={() => setConfirming(true)}>

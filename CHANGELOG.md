@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.13.0 (2 December 2026)
+
+### Added
+- Put your feeds in your own order. Drag a feed up or down in the sidebar, or on a phone or tablet, press and hold it for a moment, then drag. You can also use Move up and Move down in the feed's ⋯ menu. New feeds join at the bottom. The order is kept in backups and used for OPML exports and for the next feed at the end of a list.
+
 ## 1.12.5 (2 December 2026)
 
 ### Fixed

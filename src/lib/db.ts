@@ -23,6 +23,8 @@ export interface Feed {
   /** Refreshes that failed in a row: each one waits longer before trying again. */
   failures?: number;
   addedAt: number;
+  /** Place in the sidebar once you drag feeds into your own order; unset feeds follow, oldest first. */
+  position?: number;
 }
 
 export interface Item {

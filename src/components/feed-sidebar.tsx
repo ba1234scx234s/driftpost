@@ -1,4 +1,16 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import {
+  closestCenter,
+  DndContext,
+  MouseSensor,
+  TouchSensor,
+  useSensor,
+  useSensors,
+  type DragEndEvent,
+} from "@dnd-kit/core";
+import { arrayMove, SortableContext, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
+import { restrictToVerticalAxis } from "@dnd-kit/modifiers";
+import { CSS } from "@dnd-kit/utilities";
 import { useLiveQuery } from "dexie-react-hooks";
 import { useTranslation } from "react-i18next";
 import { CircleAlertIcon, InboxIcon, RotateCcwClockIcon, SunIcon } from "lucide-react";
@@ -6,6 +18,7 @@ import { FeedIcon } from "@/components/feed-icon";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { db, type Feed } from "@/lib/db";
+import { inSidebarOrder, reorderFeeds } from "@/lib/feeds";
 import { cn } from "@/lib/utils";
 import { type FilterablePost } from "@/lib/settings";
 import { startOfToday, startOfYesterday, type Screen } from "@/lib/views";
@@ -19,7 +32,7 @@ interface Props {
 
 export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   const { t } = useTranslation();
-  const feedRows = useLiveQuery(() => db.feeds.orderBy("addedAt").toArray(), []);
+  const feedRows = useLiveQuery(async () => inSidebarOrder(await db.feeds.toArray()), []);
   const feeds = feedRows ?? [];
   // Nothing followed yet: All, Yesterday and Today would only lead to empty lists.
   const noFeeds = feedRows?.length === 0;
@@ -47,6 +60,23 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   const isRead = (feed: Feed) => !!unread && !unread.counts.get(feed.id) && selected !== feed.id;
   const readFeedCount = feeds.filter(isRead).length;
   const shownFeeds = readFeedCount && !showReadFeeds ? feeds.filter((f) => !isRead(f)) : feeds;
+
+  // Drag feeds into your own order. A mouse drags as soon as it moves; on touch you press and
+  // hold first, so a swipe still scrolls the list.
+  const sensors = useSensors(
+    useSensor(MouseSensor, { activationConstraint: { distance: 5 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 300, tolerance: 8 } }),
+  );
+  // The mouse is let go over the row it dragged, which would also count as a click on it.
+  const justDragged = useRef(false);
+  const titleOf = (id: number | string) => feeds.find((f) => f.id === Number(id))?.title ?? "";
+  function dropped({ active, over }: DragEndEvent) {
+    justDragged.current = true;
+    setTimeout(() => (justDragged.current = false));
+    if (!over || active.id === over.id) return;
+    const ids = feeds.map((f) => f.id);
+    void reorderFeeds(arrayMove(ids, ids.indexOf(Number(active.id)), ids.indexOf(Number(over.id))));
+  }
 
   return (
     <ScrollArea className="min-h-0 flex-1">
@@ -77,17 +107,36 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
           </>
         )}
         {feeds.length > 0 && <p className="text-muted-foreground px-2 pt-4 pb-1 text-xs font-medium">{t("sidebar.feeds")}</p>}
-        {shownFeeds.map((feed) => (
-          <SidebarRow
-            key={feed.id}
-            active={selected === feed.id}
-            onClick={() => onSelect(feed.id)}
-            icon={<FeedIcon feed={feed} />}
-            label={feed.title}
-            count={unread?.counts.get(feed.id)}
-            error={feed.lastError}
-          />
-        ))}
+        <DndContext
+          sensors={sensors}
+          collisionDetection={closestCenter}
+          modifiers={[restrictToVerticalAxis]}
+          onDragStart={() => navigator.vibrate?.(10)}
+          onDragEnd={dropped}
+          accessibility={{
+            announcements: {
+              onDragStart: ({ active }) => t("sidebar.drag.start", { title: titleOf(active.id) }),
+              onDragOver: () => undefined,
+              onDragEnd: ({ active }) => t("sidebar.drag.end", { title: titleOf(active.id) }),
+              onDragCancel: ({ active }) => t("sidebar.drag.cancel", { title: titleOf(active.id) }),
+            },
+          }}
+        >
+          <SortableContext items={shownFeeds.map((f) => f.id)} strategy={verticalListSortingStrategy}>
+            {shownFeeds.map((feed) => (
+              <SortableFeedRow key={feed.id} id={feed.id}>
+                <SidebarRow
+                  active={selected === feed.id}
+                  onClick={() => !justDragged.current && onSelect(feed.id)}
+                  icon={<FeedIcon feed={feed} />}
+                  label={feed.title}
+                  count={unread?.counts.get(feed.id)}
+                  error={feed.lastError}
+                />
+              </SortableFeedRow>
+            ))}
+          </SortableContext>
+        </DndContext>
         {readFeedCount > 0 && (
           <button
             type="button"
@@ -105,6 +154,27 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
         )}
       </nav>
     </ScrollArea>
+  );
+}
+
+function SortableFeedRow({ id, children }: { id: number; children: React.ReactNode }) {
+  // Keyboard users move feeds from the feed's ⋯ menu instead, so the row's own attributes
+  // (a focusable "button" with drag instructions) are left off and Enter and Space stay clicks.
+  const { listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id });
+  return (
+    <div
+      ref={setNodeRef}
+      {...listeners}
+      // Stops the browser dragging the feed's icon picture out as a link instead.
+      onDragStart={(e) => e.preventDefault()}
+      style={{ transform: CSS.Translate.toString(transform), transition }}
+      className={cn(
+        "rounded-md select-none [-webkit-touch-callout:none]",
+        isDragging && "bg-background relative z-10 shadow-md",
+      )}
+    >
+      {children}
+    </div>
   );
 }
 

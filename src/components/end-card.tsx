@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { db, type Feed, type Item } from "@/lib/db";
 import { pickCalmLine } from "@/lib/calm";
-import { unreadInView } from "@/lib/feeds";
+import { feedsInOrder, unreadInView } from "@/lib/feeds";
 import type { FilterablePost } from "@/lib/settings";
 import { VIEW_NAMES, type View } from "@/lib/views";
 
@@ -94,7 +94,7 @@ export async function nextFeed(
   current: number,
   hidden: (post: FilterablePost) => boolean,
 ): Promise<NextFeed | undefined> {
-  const feeds = await db.feeds.orderBy("addedAt").toArray();
+  const feeds = await feedsInOrder();
   const at = feeds.findIndex((f) => f.id === current);
   const order = [...feeds.slice(at + 1), ...feeds.slice(0, Math.max(0, at))];
   for (const feed of order) {
