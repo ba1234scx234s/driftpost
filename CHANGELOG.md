@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.12.4 (1 December 2026)
+
+### Changed
+- The Ko-fi note under "You're all caught up" shows half as often: every 10th time instead of every 5th.
+
 ## 1.12.3 (1 December 2026)
 
 ### Fixed

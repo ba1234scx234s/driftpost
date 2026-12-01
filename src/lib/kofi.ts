@@ -1,4 +1,4 @@
-// The occasional Ko-fi prompt under "You're all caught up". It shows every 5th time that
+// The occasional Ko-fi prompt under "You're all caught up". It shows every 10th time that
 // message appears, and not for 180 days after someone follows a Ko-fi link. When they did
 // is kept with the settings, so it travels in backups and the 180 days keep counting.
 
@@ -9,7 +9,7 @@ export const KOFI_URL = "https://ko-fi.com/driftpost/tip";
 const COUNT_KEY = "driftpost:caught-up-count";
 /** Earlier versions only paused the prompt for 180 days, in localStorage. */
 const OLD_SNOOZE_KEY = "driftpost:kofi-snoozed-until";
-const EVERY = 5;
+const EVERY = 10;
 const PAUSE_MS = 180 * 24 * 60 * 60 * 1000;
 
 /** Counts one sighting of "You're all caught up" and says whether to ask this time. */

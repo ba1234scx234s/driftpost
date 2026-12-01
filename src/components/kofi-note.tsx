@@ -5,7 +5,7 @@ import { countCaughtUp, KOFI_URL, rememberKofiFollowed } from "@/lib/kofi";
 
 /**
  * A quiet Ko-fi prompt for "you've read everything" moments. Each sighting counts; it only
- * shows every 5th time, and not for 180 days after a Ko-fi link is followed (see kofi.ts).
+ * shows every 10th time, and not for 180 days after a Ko-fi link is followed (see kofi.ts).
  */
 export function KofiNote({ otherwise, className }: { otherwise?: ReactNode; className?: string }) {
   const { t } = useTranslation();

@@ -65,7 +65,7 @@ export function EndCard({ view, hidden, next, onOpenNext, onBackToList }: Props)
           )}
         </div>
         {caughtUp ? (
-          // Just a calm line, or every 5th time the Ko-fi note instead.
+          // Just a calm line, or every 10th time the Ko-fi note instead.
           <KofiNote otherwise={<p className="text-foreground/80 animate-in fade-in italic duration-700">{line}</p>} />
         ) : (
           leftHere !== undefined && (

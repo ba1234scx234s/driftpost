@@ -324,7 +324,7 @@ function useDotColors(feeds: Feed[] | undefined, enabled: boolean): Map<number, 
   return colors;
 }
 
-/** "You're all caught up" with a calm line, or every 5th time a quiet Ko-fi prompt instead. */
+/** "You're all caught up" with a calm line, or every 10th time a quiet Ko-fi prompt instead. */
 function CaughtUp() {
   const { t } = useTranslation();
   // Picked once per showing, so it doesn't change while the list updates.
