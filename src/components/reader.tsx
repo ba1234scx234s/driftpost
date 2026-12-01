@@ -20,6 +20,8 @@ import { db, type Feed, type Item } from "@/lib/db";
 import { useSettings } from "@/lib/settings";
 import { youTubeId, youTubeThumbnail } from "@/lib/youtube";
 import { useSwipe } from "@/hooks/use-swipe";
+import { relativeTime } from "@/lib/time";
+import i18n from "@/i18n";
 
 interface Props {
   item: Item;
@@ -125,8 +127,12 @@ function ArticleView({ item, live, feed }: { item: Item; live: Item; feed: Feed 
       <article ref={articleRef} className="mx-auto max-w-[68ch] px-5 py-8 sm:px-8">
         <p className="text-muted-foreground mb-2 text-sm">
           {feed?.title && <>{feed.title} · </>}
-          <time dateTime={date.toISOString()}>
-            {date.toLocaleString(undefined, { dateStyle: "long", timeStyle: "short" })}
+          {/* Short, like the list ("2 hours ago"); the full date and time on hover. */}
+          <time
+            dateTime={date.toISOString()}
+            title={date.toLocaleString(i18n.language, { dateStyle: "long", timeStyle: "short" })}
+          >
+            {relativeTime(live.published)}
           </time>
         </p>
         <h1 className="font-heading text-2xl leading-tight font-semibold tracking-tight text-balance sm:text-3xl">

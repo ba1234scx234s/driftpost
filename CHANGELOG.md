@@ -2,6 +2,14 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.12.1 (1 December 2026)
+
+### Changed
+- The reader shows when a post was published the short way, like the list ("1 hour ago"). Hover over it for the full date and time.
+
+### Privacy
+- No part of Driftpost tells other sites which page you came from: videos, audio and links now hold this back too, not just pictures.
+
 ## 1.12.0 (1 December 2026)
 
 ### Added
