@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.12.5 (2 December 2026)
+
+### Fixed
+- Posts from feeds that group their pictures, like ABC News, show their photo in the article list again instead of the feed's icon. Posts still in the feed pick up their photo the next time it updates.
+
 ## 1.12.4 (1 December 2026)
 
 ### Changed

@@ -80,6 +80,7 @@ function parseRss(root: Element, feedUrl: string): ParsedFeed {
       const title = textOf(child(el, "title"));
       const description = textOf(child(el, "description"));
       const encoded = textOf(childNs(el, "encoded"));
+      const group = mediaGroup(el);
       const published = parseDate(
         textOf(child(el, "pubDate")) || textOf(child(el, "date")) || textOf(child(el, "published")),
       );
@@ -91,7 +92,8 @@ function parseRss(root: Element, feedUrl: string): ParsedFeed {
         published,
         summary: description,
         content: encoded || description,
-        image: mediaImage(el, feedUrl),
+        // ABC (and others) wrap their pictures in a media:group.
+        image: mediaImage(el, feedUrl) ?? (group && mediaImage(group, feedUrl)),
         categories: [...children(el, "category"), ...children(el, "subject")].map((c) => textOf(c)),
       });
     }),
