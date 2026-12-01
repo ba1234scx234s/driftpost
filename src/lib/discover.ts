@@ -64,6 +64,34 @@ export async function discoverFeed(
   await assertNotKnown(links, findKnown, false);
   const candidates = [...links, ...COMMON_PATHS.map((p) => new URL(p, first.finalUrl).toString())];
 
+  const found = await firstFeed(candidates);
+  if (found) return found;
+
+  // Last resort: feeds linked from the page itself, or from a "Feeds" or "RSS" page it links
+  // to (The Conversation lists its feeds that way). The ones closest to the address you
+  // gave come first, so theconversation.com/au finds the Australian edition's feed.
+  const doc = parseHtml(first.text);
+  let linked = doc ? feedAnchors(doc, first.finalUrl) : [];
+  const feedsPage = doc && feedsPageLink(doc, first.finalUrl);
+  if (!linked.length && feedsPage) {
+    try {
+      const page = await fetchViaProxy(feedsPage);
+      const pageDoc = parseHtml(page.text);
+      linked = [...feedLinks(page.text, page.finalUrl), ...(pageDoc ? feedAnchors(pageDoc, page.finalUrl) : [])];
+    } catch {
+      // no feeds page after all
+    }
+  }
+  const ranked = unique(linked)
+    .sort((a, b) => closeness(b, first.finalUrl) - closeness(a, first.finalUrl))
+    .slice(0, 5);
+  await assertNotKnown(ranked, findKnown, false);
+  const fromLinks = await firstFeed(ranked);
+  if (fromLinks) return fromLinks;
+  throw new FetchError(i18n.t("errors.noFeedFound"));
+}
+
+async function firstFeed(candidates: string[]): Promise<DiscoveredFeed | undefined> {
   for (const candidate of unique(candidates)) {
     try {
       const res = await fetchViaProxy(candidate);
@@ -73,7 +101,50 @@ export async function discoverFeed(
       // try the next candidate
     }
   }
-  throw new FetchError(i18n.t("errors.noFeedFound"));
+  return undefined;
+}
+
+function parseHtml(text: string): Document | undefined {
+  return /<html|<body|<a\s/i.test(text) ? new DOMParser().parseFromString(text, "text/html") : undefined;
+}
+
+function anchors(doc: Document, base: string): { url: URL; text: string }[] {
+  return Array.from(doc.querySelectorAll<HTMLAnchorElement>("a[href]")).flatMap((a) => {
+    try {
+      const url = new URL(a.getAttribute("href")!, base);
+      return url.protocol.startsWith("http") ? [{ url, text: (a.textContent ?? "").trim() }] : [];
+    } catch {
+      return [];
+    }
+  });
+}
+
+/** Ordinary links on a page that point straight at a feed, on the same site. */
+function feedAnchors(doc: Document, base: string): string[] {
+  const host = new URL(base).hostname;
+  return anchors(doc, base)
+    .filter(({ url }) => url.hostname === host && /(\.(atom|rss)|\/(feed|rss)(\.xml)?|\/atom\.xml)\/?$/i.test(url.pathname))
+    .map(({ url }) => url.toString());
+}
+
+/** A link to the site's page listing its feeds, like /au/feeds or /rss. */
+function feedsPageLink(doc: Document, base: string): string | undefined {
+  const host = new URL(base).hostname;
+  const pages = anchors(doc, base).filter(
+    ({ url, text }) =>
+      url.hostname === host &&
+      (/\/(feeds|rss-feeds|syndication)\/?$/i.test(url.pathname) || /^(rss|rss feeds|feeds)$/i.test(text)),
+  );
+  return pages.sort((a, b) => closeness(b.url.toString(), base) - closeness(a.url.toString(), base))[0]?.url.toString();
+}
+
+/** How many leading path segments two addresses share, minus a little for each extra one. */
+function closeness(candidate: string, page: string): number {
+  const a = new URL(candidate).pathname.split("/").filter(Boolean);
+  const b = new URL(page).pathname.split("/").filter(Boolean);
+  let shared = 0;
+  while (shared < a.length && shared < b.length && a[shared] === b[shared]) shared++;
+  return shared * 10 - a.length;
 }
 
 function feedLinks(html: string, base: string): string[] {

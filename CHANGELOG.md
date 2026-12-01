@@ -2,6 +2,14 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.0 (2 December 2026)
+
+### Added
+- The Conversation's Australian, UK and US editions are in Discover → News.
+
+### Fixed
+- Following a site whose homepage only links to a page listing its feeds, like theconversation.com/au, now finds the feed instead of saying there's none. Driftpost picks the feed closest to the address you gave.
+
 ## 1.13.0 (2 December 2026)
 
 ### Added
