@@ -1,4 +1,5 @@
 import Dexie, { type EntityTable } from "dexie";
+import { findCopies } from "./copies";
 
 export interface Feed {
   id: number;
@@ -46,6 +47,10 @@ export interface Item {
   read: 0 | 1;
   starred: 0 | 1;
   addedAt: number;
+  /** Ties together the same article posted in several feeds (see copies.ts). */
+  dupKey?: string;
+  /** 1 when another feed had this article first: it's left out of All, Today and Yesterday. */
+  copy?: 1;
 }
 
 export interface SettingRow {
@@ -82,6 +87,17 @@ db.version(3)
         f.lastFetched = 0;
       }),
   );
+
+// Cross-posts (copies.ts) started being tracked in version 4: find them in what's stored.
+db.version(4)
+  .stores({
+    items: "++id, feedId, &[feedId+guid], published, [feedId+published], read, starred, dupKey",
+  })
+  .upgrade(async (tx) => {
+    const items = tx.table<Item, number>("items");
+    const changes = findCopies(await items.toArray());
+    if (changes.length) await items.bulkUpdate(changes);
+  });
 
 /** Ask the browser not to clear our data under storage pressure. */
 export async function requestPersistence(): Promise<void> {

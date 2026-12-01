@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.12.0 (1 December 2026)
+
+### Added
+- Stories posted in more than one feed you follow (like ABC's "Top Stories" and "Victoria") show once in All posts, Today and Yesterday. Each feed still lists all its own posts, and reading a story marks every copy read.
+
 ## 1.11.0 (1 December 2026)
 
 ### Changed

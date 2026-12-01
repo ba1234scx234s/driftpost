@@ -22,6 +22,7 @@ import { useIsMobile, useIsTablet } from "@/hooks/use-is-mobile";
 import { useVisibleItems } from "@/hooks/use-visible-items";
 import { db, requestPersistence, type Item } from "@/lib/db";
 import { markAllRead, markUnread, unreadInView } from "@/lib/feeds";
+import { setRead } from "@/lib/copies";
 import { fontStack, googleFamily, loadGoogleFont } from "@/lib/fonts";
 import { lineHeightOf, makePostFilter, sizeOf, useSettings } from "@/lib/settings";
 import { relativeTime } from "@/lib/time";
@@ -90,7 +91,8 @@ export default function App() {
   const markRead = useCallback((item: Item) => {
     // Keep every opened post in this list until you leave it (see useVisibleItems).
     setKeepIds((prev) => (prev.has(item.id) ? prev : new Set(prev).add(item.id)));
-    if (!item.read) void db.items.update(item.id, { read: 1 });
+    // Cross-posts of it in other feeds count as read too.
+    if (!item.read) void setRead([item.id], 1);
   }, []);
 
   /** Posts scrolled past in the list: mark them read but keep them in view until you leave. */
@@ -100,7 +102,7 @@ export default function App() {
       ids.forEach((id) => next.add(id));
       return next;
     });
-    void db.items.bulkUpdate(ids.map((key) => ({ key, changes: { read: 1 as const } })));
+    void setRead(ids, 1);
   }, []);
 
   /** Opens an article the way the "Open articles" setting says. */

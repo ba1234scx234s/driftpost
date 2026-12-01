@@ -34,7 +34,12 @@ export function useVisibleItems(view: View, keepIds: ReadonlySet<number>): Item[
     return base
       // Posts opened in this list stay put, even if a new filter or "hide read" would hide them,
       // so stepping through with the arrow keys keeps working.
-      .filter((it) => keepIds.has(it.id) || (!hidden(it) && (!hideRead || !it.read)))
+      // All, Today and Yesterday show a cross-posted article once; its feed still has every copy.
+      .filter(
+        (it) =>
+          (typeof view === "number" || !it.copy) &&
+          (keepIds.has(it.id) || (!hidden(it) && (!hideRead || !it.read))),
+      )
       .limit(PAGE)
       .toArray();
   }, [view, today, hidden, hideRead, keepIds]);

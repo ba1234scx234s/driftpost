@@ -4,6 +4,7 @@ import i18n from "../i18n";
 import { db, type Feed, type Item } from "./db";
 import { AlreadyFollowingError, discoverFeed, type FindKnown } from "./discover";
 import { feedKey } from "./url";
+import { copyKey, markNewCopies, promoteCopies, setRead } from "./copies";
 import { buildOpml, OpmlError, parseOpml } from "./opml";
 import { parseFeed, type ParsedFeed } from "./parse";
 import type { FilterablePost } from "./settings";
@@ -67,8 +68,10 @@ export async function renameFeed(feedId: number, title: string): Promise<void> {
 
 export async function unsubscribe(feedId: number): Promise<void> {
   await db.transaction("rw", db.feeds, db.items, async () => {
-    await db.items.where("feedId").equals(feedId).delete();
+    const gone = await db.items.where("feedId").equals(feedId).toArray();
+    await db.items.bulkDelete(gone.map((it) => it.id));
     await db.feeds.delete(feedId);
+    await promoteCopies(originalKeys(gone));
   });
 }
 
@@ -149,8 +152,11 @@ export async function refreshFeed(feed: Feed): Promise<number> {
  */
 export function unreadInView(view: View, hidden: (post: FilterablePost) => boolean = () => false) {
   const range = dayRange(view);
+  // All, Today and Yesterday show each cross-posted article once (see copies.ts).
   const inView = (it: Item) =>
-    view === "all" || (range ? it.published >= range[0] && it.published < range[1] : it.feedId === view);
+    typeof view === "number"
+      ? it.feedId === view
+      : !it.copy && (view === "all" || (!!range && it.published >= range[0] && it.published < range[1]));
   return db.items
     .where("read")
     .equals(0)
@@ -161,13 +167,18 @@ export function unreadInView(view: View, hidden: (post: FilterablePost) => boole
 export async function markAllRead(view: View, hidden?: (post: FilterablePost) => boolean): Promise<number[]> {
   return db.transaction("rw", db.items, async () => {
     const ids = (await unreadInView(view, hidden).primaryKeys()) as number[];
-    await db.items.bulkUpdate(ids.map((key) => ({ key, changes: { read: 1 as const } })));
-    return ids;
+    // Copies in other feeds are the same articles, so they're read too.
+    return setRead(ids, 1);
   });
 }
 
 export async function markUnread(ids: number[]): Promise<void> {
-  await db.items.bulkUpdate(ids.map((key) => ({ key, changes: { read: 0 as const } })));
+  await setRead(ids, 0);
+}
+
+/** The keys of the originals among these posts, so their copies can take over. */
+function originalKeys(items: Item[]): string[] {
+  return items.flatMap((it) => (it.dupKey && !it.copy ? [it.dupKey] : []));
 }
 
 export interface ImportResult {
@@ -397,11 +408,14 @@ export const KEEP_READ_DAYS = 90;
 async function pruneOldPosts(feedId: number, feed: ParsedFeed, now: number): Promise<void> {
   const cutoff = now - KEEP_READ_DAYS * 24 * 60 * 60 * 1000;
   const listed = new Set(feed.items.map((it) => it.guid));
-  await db.items
+  const old = await db.items
     .where("[feedId+published]")
     .between([feedId, -Infinity], [feedId, cutoff])
     .filter((it) => it.read === 1 && it.starred !== 1 && !listed.has(it.guid))
-    .delete();
+    .toArray();
+  if (!old.length) return;
+  await db.items.bulkDelete(old.map((it) => it.id));
+  await promoteCopies(originalKeys(old));
 }
 
 async function storeItems(feedId: number, feed: ParsedFeed, now: number): Promise<number> {
@@ -450,8 +464,12 @@ async function storeItems(feedId: number, feed: ParsedFeed, now: number): Promis
           read: 0,
           starred: 0,
           addedAt: now,
+          dupKey: copyKey(it.link),
         } as Omit<Item, "id">;
       });
+
+    // Articles another followed feed already had: kept here, but shown once in All.
+    await markNewCopies(feedId, fresh);
 
     if (fresh.length) await db.items.bulkAdd(fresh as Item[]);
     return fresh.length;

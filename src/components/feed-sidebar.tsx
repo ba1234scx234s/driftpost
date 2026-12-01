@@ -25,15 +25,18 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
   const yesterday = startOfYesterday();
   const unread = useLiveQuery(async () => {
     const counts = new Map<number, number>();
+    let allCount = 0;
     let todayCount = 0;
     let yesterdayCount = 0;
     await db.items.where("read").equals(0).each((it) => {
       if (hidden(it)) return;
       counts.set(it.feedId, (counts.get(it.feedId) ?? 0) + 1);
+      if (it.copy) return; // counted once, under its first feed
+      allCount++;
       if (it.published >= today) todayCount++;
       else if (it.published >= yesterday) yesterdayCount++;
     });
-    return { counts, today: todayCount, yesterday: yesterdayCount };
+    return { counts, all: allCount, today: todayCount, yesterday: yesterdayCount };
   }, [today, yesterday, hidden]);
 
   // Feeds with nothing unread go behind a "N feeds read" link, except the one you're in.
@@ -50,7 +53,7 @@ export function FeedSidebar({ selected, onSelect, hidden }: Props) {
           onClick={() => onSelect("all")}
           icon={<InboxIcon className="size-4" />}
           label={t("sidebar.allPosts")}
-          count={unread ? [...unread.counts.values()].reduce((a, b) => a + b, 0) : undefined}
+          count={unread?.all}
         />
         <SidebarRow
           active={selected === "yesterday"}

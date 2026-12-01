@@ -7,6 +7,7 @@
 
 import i18n from "../i18n";
 import { db, type Feed, type Item, type SettingRow } from "./db";
+import { markAllCopies } from "./copies";
 import { updateSettings } from "./settings";
 
 const FORMAT = "driftpost-backup";
@@ -119,6 +120,8 @@ export async function restoreBackup(b: Backup): Promise<void> {
     await db.feeds.bulkAdd(b.feeds);
     await db.items.bulkAdd(b.items);
   });
+  // Backups from before cross-posts were tracked: find them now.
+  await markAllCopies();
   if (b.theme) {
     try {
       localStorage.setItem(THEME_KEY, b.theme);
