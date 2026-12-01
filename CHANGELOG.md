@@ -2,6 +2,15 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.1 (2 December 2026)
+
+### Fixed
+- Posts from The Conversation, and other feeds that hide a tracking picture in every post, no longer show an empty box as their thumbnail. Posts you already have are fixed too.
+
+### Privacy
+- Tracking pixels, the invisible pictures some feeds use to learn who read what, are removed from articles and never loaded.
+- The privacy page now lists what Driftpost does to protect you.
+
 ## 1.14.0 (2 December 2026)
 
 ### Added

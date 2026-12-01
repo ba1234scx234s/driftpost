@@ -6,6 +6,7 @@ import { db, type Feed, type Item } from "./db";
 import { htmlToText } from "./parse";
 import { fetchViaProxy } from "./proxy";
 import { imageFromPage } from "./preview-image";
+import { isTrackingPixel } from "./trackers";
 import { youTubeId } from "./youtube";
 
 /** Feed content with at least this much text is treated as the full article. */
@@ -85,7 +86,7 @@ const FORBID_ATTR = ["style", "class", "id", "srcset", "sizes", "width", "height
 
 /**
  * Cleans article HTML for display: removes scripts, embeds, forms and inline styles,
- * makes links and images absolute, opens links in a new tab, and loads images lazily
+ * leaves out tracking pixels, makes links and images absolute, opens links in a new tab, and loads images lazily
  * without telling the site where you're reading. With images off, pictures, video and audio
  * are left out, so nothing is loaded from the site.
  */
@@ -100,6 +101,13 @@ export function sanitiseArticle(html: string, baseUrl?: string, images = true): 
     }
   };
 
+  // Tracking pixels go before anything else, while their width and height are still there.
+  DOMPurify.addHook("uponSanitizeElement", (node) => {
+    if (node instanceof Element && node.tagName === "IMG") {
+      const src = node.getAttribute("src") ?? node.getAttribute("data-src");
+      if (isTrackingPixel(absolute(src), node.getAttribute("width"), node.getAttribute("height"))) node.remove();
+    }
+  });
   DOMPurify.addHook("afterSanitizeAttributes", (node) => {
     if (node.tagName === "A") {
       const href = absolute(node.getAttribute("href"));
@@ -125,5 +133,6 @@ export function sanitiseArticle(html: string, baseUrl?: string, images = true): 
     return DOMPurify.sanitize(html, { FORBID_TAGS: forbid, FORBID_ATTR });
   } finally {
     DOMPurify.removeHook("afterSanitizeAttributes");
+    DOMPurify.removeHook("uponSanitizeElement");
   }
 }

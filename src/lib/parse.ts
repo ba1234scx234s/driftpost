@@ -1,6 +1,7 @@
 // Parses RSS 2.0, RSS 1.0 (RDF), Atom and JSON Feed into one shape.
 
 import i18n from "../i18n";
+import { isTrackingPixel } from "./trackers";
 
 export interface ParsedItem {
   guid: string;
@@ -234,7 +235,7 @@ function finishItem(item: {
     published: item.published,
     summary: summaryText ? truncate(summaryText, 300) : undefined,
     content: item.content || undefined,
-    image: item.image || firstImage(item.content, item.link),
+    image: (item.image && !isTrackingPixel(item.image) ? item.image : undefined) || firstImage(item.content, item.link),
     categories: cleanCategories(item.categories),
   };
 }
@@ -303,8 +304,13 @@ function textToHtml(text: string): string {
 
 function firstImage(html: string | undefined, base: string | undefined): string | undefined {
   if (!html) return undefined;
-  const m = html.match(/<img[^>]+src=["']([^"']+)["']/i);
-  return m ? resolve(m[1], base) : undefined;
+  // The first real picture, skipping invisible tracking pixels.
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/gi)) {
+    const attr = (name: string) => tag.match(new RegExp(`\\s${name}=["']?([^"'\\s>]+)`, "i"))?.[1];
+    const src = attr("src");
+    if (src && !isTrackingPixel(src, attr("width"), attr("height"))) return resolve(src, base);
+  }
+  return undefined;
 }
 
 function parseDate(value: string | undefined): number | undefined {

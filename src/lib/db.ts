@@ -1,5 +1,6 @@
 import Dexie, { type EntityTable } from "dexie";
 import { findCopies } from "./copies";
+import { isTrackingPixel } from "./trackers";
 
 export interface Feed {
   id: number;
@@ -99,6 +100,20 @@ db.version(4)
     const items = tx.table<Item, number>("items");
     const changes = findCopies(await items.toArray());
     if (changes.length) await items.bulkUpdate(changes);
+  });
+
+// Posts saved with a tracking pixel as their picture (The Conversation's count.gif) lose it,
+// so the list shows the feed's icon and opening the post can find the article's real picture.
+db.version(5)
+  .stores({})
+  .upgrade(async (tx) => {
+    await tx
+      .table<Item, number>("items")
+      .filter((it) => isTrackingPixel(it.image))
+      .modify((it) => {
+        delete it.image;
+        delete it.imageChecked;
+      });
   });
 
 /** Ask the browser not to clear our data under storage pressure. */
