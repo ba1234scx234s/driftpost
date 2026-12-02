@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.5 (2 December 2026)
+
+### Changed
+- When a site can't be followed, the reason now shows right under the address box, which gets a red outline, instead of at the bottom of the screen. It goes away as soon as you change the address, and the cursor stays in the box so you can fix it.
+
 ## 1.14.4 (2 December 2026)
 
 ### Changed
