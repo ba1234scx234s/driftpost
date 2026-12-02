@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.3 (2 December 2026)
+
+### Changed
+- BleepingComputer, Nintendo Life and CBC News are no longer in Discover. Their sites refuse every request from Driftpost's server, so following them always failed.
+
 ## 1.14.2 (2 December 2026)
 
 ### Fixed

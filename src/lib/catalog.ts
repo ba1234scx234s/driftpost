@@ -42,7 +42,6 @@ const CATEGORIES: CatalogCategory[] = [
       { title: "The Atlantic", url: "https://www.theatlantic.com/feed/all/", site: "https://www.theatlantic.com", get about() { return i18n.t("catalog.feeds.news.theAtlantic"); } },
       { title: "The New Yorker", url: "https://www.newyorker.com/feed/everything", site: "https://www.newyorker.com", get about() { return i18n.t("catalog.feeds.news.theNewYorker"); } },
       { title: "Vox", url: "https://www.vox.com/rss/index.xml", site: "https://www.vox.com", get about() { return i18n.t("catalog.feeds.news.vox"); } },
-      { title: "CBC News", url: "https://www.cbc.ca/webfeed/rss/rss-topstories", site: "https://www.cbc.ca", get about() { return i18n.t("catalog.feeds.news.cBCNews"); } },
       { title: "Deutsche Welle", url: "https://rss.dw.com/rdf/rss-en-all", site: "https://www.dw.com", get about() { return i18n.t("catalog.feeds.news.deutscheWelle"); } },
       { title: "Le Monde", url: "https://www.lemonde.fr/rss/une.xml", site: "https://www.lemonde.fr", get about() { return i18n.t("catalog.feeds.news.leMonde"); } },
       { title: "Times of India", url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", site: "https://timesofindia.indiatimes.com", get about() { return i18n.t("catalog.feeds.news.timesOfIndia"); } },
@@ -80,7 +79,6 @@ const CATEGORIES: CatalogCategory[] = [
     feeds: [
       { title: "Krebs on Security", url: "https://krebsonsecurity.com/feed/", site: "https://krebsonsecurity.com", get about() { return i18n.t("catalog.feeds.security.krebsOnSecurity"); } },
       { title: "Schneier on Security", url: "https://www.schneier.com/blog/atom.xml", site: "https://www.schneier.com", get about() { return i18n.t("catalog.feeds.security.schneierOnSecurity"); } },
-      { title: "BleepingComputer", url: "https://www.bleepingcomputer.com/feed/", site: "https://www.bleepingcomputer.com", get about() { return i18n.t("catalog.feeds.security.bleepingComputer"); } },
       { title: "The Hacker News", url: "https://feeds.feedburner.com/TheHackersNews", site: "https://thehackernews.com", get about() { return i18n.t("catalog.feeds.security.theHackerNews"); } },
       { title: "Dark Reading", url: "https://www.darkreading.com/rss.xml", site: "https://www.darkreading.com", get about() { return i18n.t("catalog.feeds.security.darkReading"); } },
     ],
@@ -176,7 +174,6 @@ const CATEGORIES: CatalogCategory[] = [
       { title: "IGN", url: "https://www.ign.com/rss/articles/feed", site: "https://www.ign.com", get about() { return i18n.t("catalog.feeds.gaming.iGN"); } },
       { title: "Rock Paper Shotgun", url: "https://www.rockpapershotgun.com/feed", site: "https://www.rockpapershotgun.com", get about() { return i18n.t("catalog.feeds.gaming.rockPaperShotgun"); } },
       { title: "Eurogamer", url: "https://www.eurogamer.net/feed", site: "https://www.eurogamer.net", get about() { return i18n.t("catalog.feeds.gaming.eurogamer"); } },
-      { title: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest", site: "https://www.nintendolife.com", get about() { return i18n.t("catalog.feeds.gaming.nintendoLife"); } },
     ],
   },
   {

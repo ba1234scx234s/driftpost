@@ -486,7 +486,6 @@
         "theAtlantic": "Ideas, politics and culture",
         "theNewYorker": "Reporting, essays and fiction",
         "vox": "News explained",
-        "cBCNews": "Top stories from Canada",
         "deutscheWelle": "Germany's international broadcaster",
         "leMonde": "French news, in French",
         "timesOfIndia": "Top stories from India"
@@ -512,7 +511,6 @@
       "security": {
         "krebsOnSecurity": "Investigations into cybercrime",
         "schneierOnSecurity": "Security and privacy essays",
-        "bleepingComputer": "Security news and how-tos",
         "theHackerNews": "Cybersecurity news",
         "darkReading": "Security for professionals"
       },
@@ -571,8 +569,7 @@
         "pCGamer": "PC gaming news",
         "iGN": "Game news and reviews",
         "rockPaperShotgun": "PC games",
-        "eurogamer": "Game news and reviews",
-        "nintendoLife": "Nintendo news"
+        "eurogamer": "Game news and reviews"
       },
       "design": {
         "designMilk": "Modern design",
