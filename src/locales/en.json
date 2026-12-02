@@ -60,7 +60,7 @@
   "addFeed": {
     "following": "Following {{title}}",
     "show": "Show",
-    "error": "Couldn't add that feed",
+    "error": "Couldn't follow that site",
     "placeholder": "Website or feed address",
     "follow": "Follow"
   },
@@ -370,7 +370,11 @@
   "errors": {
     "offline": "You seem to be offline",
     "requestFailed": "Request failed ({{status}})",
-    "notFound404": "Nothing found at that address (404)",
+    "notFound": "Nothing found at that address. Check it's right ({{status}})",
+    "noSuchSite": "Couldn't find a site at that address. Check it's right",
+    "siteBlocked": "This site blocks feed readers like Driftpost, so it can't be read here ({{status}})",
+    "siteBusy": "The site is turning away too many requests. Try again later ({{status}})",
+    "siteDown": "The site isn't working properly right now. Try again later ({{status}})",
     "siteError": "The site answered with an error ({{status}})",
     "enterAddress": "Enter a website or feed address",
     "badAddress": "That doesn't look like a web address",

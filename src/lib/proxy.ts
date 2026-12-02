@@ -40,9 +40,9 @@ export async function fetchViaProxy(
     return { status, notModified: true, text: "", contentType: "", finalUrl: url };
   }
   if (status >= 400 || status === 0) {
-    throw new FetchError(
-      status === 404 ? i18n.t("errors.notFound404") : i18n.t("errors.siteError", { status }),
-    );
+    // Cloudflare answers for sites that don't exist itself, with "error code: 1016" and the like.
+    const code = Number((await res.text()).match(/^error code: (\d+)/)?.[1] ?? 0);
+    throw new FetchError(siteErrorMessage(status, code));
   }
 
   return {
@@ -54,4 +54,17 @@ export async function fetchViaProxy(
     etag: res.headers.get("X-ETag") ?? undefined,
     lastModified: res.headers.get("X-Last-Modified") ?? undefined,
   };
+}
+
+/** Says why a site turned Driftpost away, in words a reader can act on. */
+function siteErrorMessage(status: number, cloudflareCode = 0): string {
+  // No such site (1016: its name doesn't lead anywhere; 1001, 1003: not a real address).
+  if ([1001, 1003, 1016].includes(cloudflareCode)) return i18n.t("errors.noSuchSite");
+  // Refused outright: many sites block feed readers, or Cloudflare Workers, which Driftpost runs on.
+  if (status === 401 || status === 403 || status === 451) return i18n.t("errors.siteBlocked", { status });
+  if (status === 404 || status === 410) return i18n.t("errors.notFound", { status });
+  if (status === 429) return i18n.t("errors.siteBusy", { status });
+  // 5xx, including Cloudflare's own 52x codes for a site that gave a broken answer.
+  if (status >= 500) return i18n.t("errors.siteDown", { status });
+  return i18n.t("errors.siteError", { status });
 }

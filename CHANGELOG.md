@@ -2,6 +2,15 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.14.4 (2 December 2026)
+
+### Changed
+- Errors say why a site couldn't be read: it blocks feed readers like Driftpost, there's no site at that address, the page doesn't exist, the site is turning away requests, or it isn't working right now. They show when following a site, refreshing a feed or opening an article.
+- Following a site from the address box shows "Couldn't follow that site" with the reason underneath.
+
+### Fixed
+- Typing a single word or other text that isn't a web address now says so, instead of showing a confusing error (403).
+
 ## 1.14.3 (2 December 2026)
 
 ### Changed

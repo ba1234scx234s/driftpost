@@ -25,11 +25,15 @@ export function normaliseInput(input: string): string {
   if (!raw) throw new FetchError(i18n.t("errors.enterAddress"));
   if (raw.startsWith("feed:")) raw = raw.replace(/^feed:(\/\/)?/, "");
   if (!/^https?:\/\//i.test(raw)) raw = `https://${raw}`;
+  let url: URL;
   try {
-    return new URL(raw).toString();
+    url = new URL(raw);
   } catch {
     throw new FetchError(i18n.t("errors.badAddress"));
   }
+  // A single word ("asdfgh", "news") isn't a site anyone can reach.
+  if (!url.hostname.includes(".")) throw new FetchError(i18n.t("errors.badAddress"));
+  return url.toString();
 }
 
 export interface KnownFeed {

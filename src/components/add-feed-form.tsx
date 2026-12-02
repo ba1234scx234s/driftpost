@@ -41,7 +41,7 @@ export function AddFeedForm({
         setValue("");
         return;
       }
-      toast.error(err instanceof Error ? err.message : t("addFeed.error"));
+      toast.error(t("addFeed.error"), { description: err instanceof Error ? err.message : undefined });
     } finally {
       setBusy(false);
     }
