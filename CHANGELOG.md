@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.15.1 (4 December 2026)
+
+### Privacy
+- Cloudflare Web Analytics is switched off again, so visits are no longer counted. Driftpost has no analytics of any kind, and the security policy no longer allows Cloudflare's analytics script to load. The privacy page says so again.
+
 ## 1.15.0 (3 December 2026)
 
 ### Privacy
