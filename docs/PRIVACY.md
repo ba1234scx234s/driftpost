@@ -10,7 +10,7 @@ There are no accounts, ads or tracking. Your feeds, posts, read status and setti
 - **No referrer is sent.** When a picture loads or you open a link, the site isn't told that you came from Driftpost or which article you were reading.
 - **Links open in a new tab, cut off from Driftpost.** The page you open can't reach back into Driftpost.
 - **YouTube's player isn't embedded.** A video shows as its still picture and a link to watch it on YouTube, so YouTube's player, with its cookies and tracking, never loads inside Driftpost.
-- **No analytics, cookies or accounts.** There's nothing to sign up for and nothing that follows you around.
+- **No cookies or accounts, and only anonymous visitor counts.** There's nothing to sign up for and nothing that follows you around (see Cloudflare below).
 
 ## Driftpost's server
 
@@ -18,7 +18,9 @@ Most sites don't let browsers read their feeds directly, so Driftpost's server f
 
 ## Cloudflare
 
-Driftpost and its server run on Cloudflare. Like any web host, Cloudflare sees your IP address when you open Driftpost or it fetches something for you, and keeps overall visitor numbers. Those totals are the only statistics there are: Driftpost has no analytics script and no cookies.
+Driftpost and its server run on Cloudflare. Like any web host, Cloudflare sees your IP address when you open Driftpost or it fetches something for you, and keeps overall visitor numbers.
+
+Driftpost also uses Cloudflare Web Analytics to count visits. When you open Driftpost, a small script from Cloudflare reports the visit: the page, how fast it loaded, your browser and device type, your country and the site that linked you here. It uses no cookies, doesn't fingerprint your browser and doesn't store your IP address, so visits can't be tied to you or linked together. We only ever see totals. It never sees your feeds, what you read or your settings, because those stay in your browser. Ad blockers often block it, and that's fine.
 
 ## Fonts
 

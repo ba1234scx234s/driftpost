@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.15.0 (3 December 2026)
+
+### Privacy
+- Driftpost now counts visits with Cloudflare Web Analytics. It uses no cookies, doesn't fingerprint your browser and doesn't store your IP address, so visits can't be tied to you or linked together. It only gives totals such as visits per day, countries, browsers and which sites linked here. It never sees your feeds, what you read or your settings. The privacy page explains what's counted.
+
 ## 1.14.5 (2 December 2026)
 
 ### Changed
