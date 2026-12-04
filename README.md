@@ -1,7 +1,5 @@
 # Driftpost
 
-[![Release](https://img.shields.io/github/v/release/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/releases) [![License](https://img.shields.io/github/license/ba1234scx234s/driftpost)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/commits/main)
-
 A calm feed reader for blogs and news sites, all in one list.
 
 **No account, no login, nothing saved on a server.** Your feeds, read status and settings live only in your own browser.
