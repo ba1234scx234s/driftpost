@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.18.0 (4 December 2026)
+
+### Added
+
+- Driftpost in Italian and Portuguese (Brazilian). Driftpost picks the language your browser prefers, and falls back to English. Translations can be improved on Weblate.
+
 ## 1.17.0 (4 December 2026)
 
 ### Added
