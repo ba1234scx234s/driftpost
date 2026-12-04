@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.15.3 (4 December 2026)
+
+### Fixed
+- Full articles from The Verge ended in a big empty space with a few stray bullets. A tiny "Follow" icon was being drawn as a large blank box, and the list it sat in had empty items. Small site icons and empty list items are now left out, along with the "Follow topics and authors" box at the end.
+
 ## 1.15.2 (4 December 2026)
 
 ### Fixed

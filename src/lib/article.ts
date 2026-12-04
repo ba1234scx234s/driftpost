@@ -107,6 +107,12 @@ export function sanitiseArticle(html: string, baseUrl?: string, images = true): 
       const src = node.getAttribute("src") ?? node.getAttribute("data-src");
       if (isTrackingPixel(absolute(src), node.getAttribute("width"), node.getAttribute("height"))) node.remove();
     }
+    // A site's little button icons: without their width and height (removed below) a browser
+    // draws an SVG at 300×150, which leaves a big empty box.
+    if (node instanceof Element && node.nodeName.toLowerCase() === "svg") {
+      const size = Math.max(Number(node.getAttribute("width")) || 0, Number(node.getAttribute("height")) || 0);
+      if ((size > 0 && size <= 48) || node.getAttribute("aria-hidden") === "true") node.remove();
+    }
   });
   DOMPurify.addHook("afterSanitizeAttributes", (node) => {
     if (node.tagName === "A") {
@@ -130,7 +136,7 @@ export function sanitiseArticle(html: string, baseUrl?: string, images = true): 
   });
   try {
     const forbid = images ? FORBID_TAGS : [...FORBID_TAGS, ...MEDIA_TAGS];
-    return dropLeadingMetadata(DOMPurify.sanitize(html, { FORBID_TAGS: forbid, FORBID_ATTR }));
+    return tidyArticle(DOMPurify.sanitize(html, { FORBID_TAGS: forbid, FORBID_ATTR }));
   } finally {
     DOMPurify.removeHook("afterSanitizeAttributes");
     DOMPurify.removeHook("uponSanitizeElement");
@@ -144,17 +150,37 @@ const SHORT = 60;
  * Some pages (ABC News breaking stories, for one) come through Readability with their header still
  * attached: the author and topic links as a bulleted list, and a "Posted … updated …" line. The
  * reader already shows the source and date, so that clutter is dropped, but only before the
- * article's first real paragraph, so lists and dates in the story itself stay.
+ * article's first real paragraph, so lists and dates in the story itself stay. Empty list items
+ * and "follow this author" boxes are dropped too.
  */
-export function dropLeadingMetadata(html: string): string {
+export function tidyArticle(html: string): string {
   const root = document.createElement("template");
   root.innerHTML = html;
   const body = root.content;
+  const before = root.innerHTML;
+  const done = () => (root.innerHTML === before ? html : root.innerHTML);
+
+  // List items left empty once the site's buttons are gone show as stray bullets.
+  for (const li of body.querySelectorAll("li")) {
+    if (!text(li) && !li.querySelector("img, picture, video, audio")) removeWithEmptyParents(li);
+  }
+  // "Follow topics and authors…" boxes at the end of The Verge's articles, with their list of names.
+  for (const el of body.querySelectorAll("p")) {
+    if (!/^follow topics and authors\b/i.test(text(el))) continue;
+    let next = el.nextElementSibling;
+    while (next && /^(UL|OL)$/.test(next.tagName) && [...next.children].every((li) => text(li).length <= SHORT)) {
+      const after = next.nextElementSibling;
+      removeWithEmptyParents(next);
+      next = after;
+    }
+    removeWithEmptyParents(el);
+  }
+
   // The first real paragraph: long enough, and not itself a date line or part of a list.
   const lead = [...body.querySelectorAll("p, blockquote")].find(
     (el) => text(el).length >= 80 && !el.querySelector("time") && !el.closest("li"),
   );
-  if (!lead) return html;
+  if (!lead) return done();
   const beforeLead = (el: Element) => !!(el.compareDocumentPosition(lead) & Node.DOCUMENT_POSITION_FOLLOWING) && !el.contains(lead);
 
   const clutter: Element[] = [];
@@ -176,19 +202,19 @@ export function dropLeadingMetadata(html: string): string {
   for (const el of body.querySelectorAll("p")) {
     if (beforeLead(el) && /^by\s+\S/i.test(text(el)) && text(el).length <= SHORT) clutter.push(el);
   }
-  if (!clutter.length) return html;
+  for (const el of clutter) removeWithEmptyParents(el);
+  return done();
+}
 
-  for (const el of clutter) {
-    let parent = el.parentElement;
-    el.remove();
-    // Tidy up wrappers left empty.
-    while (parent && !text(parent) && !parent.querySelector("img, picture, video, audio, iframe")) {
-      const next = parent.parentElement;
-      parent.remove();
-      parent = next;
-    }
+/** Removes an element, and any wrappers that are left with nothing in them. */
+function removeWithEmptyParents(el: Element) {
+  let parent = el.parentElement;
+  el.remove();
+  while (parent && !text(parent) && !parent.querySelector("img, picture, video, audio, iframe")) {
+    const next = parent.parentElement;
+    parent.remove();
+    parent = next;
   }
-  return root.innerHTML;
 }
 
 function text(el: Element): string {
