@@ -1,0 +1,632 @@
+{
+  "app": {
+    "markedRead_other": "{{count}} 件の投稿を既読にしました",
+    "undo": "元に戻す",
+    "newPosts_other": "新しい投稿 {{count}} 件",
+    "allCaughtUp": "すべて確認済みです",
+    "configure": "設定",
+    "discover": "見つける",
+    "allPosts": "すべての投稿",
+    "goToAllPosts": "Driftpost、すべての投稿へ",
+    "close": "閉じる",
+    "followSite": "サイトをフォロー",
+    "importOpml": "OPMLをインポート",
+    "menu": "メニュー",
+    "menuDescription": "フィード、見つける、設定",
+    "openMenu": "メニューを開く",
+    "updated": "{{time}}に更新",
+    "markAllRead": "すべて既読にする",
+    "refreshFeeds": "フィードを更新",
+    "refresh": "更新"
+  },
+  "sidebar": {
+    "feeds": "フィード",
+    "allPosts": "すべての投稿",
+    "yesterday": "昨日",
+    "today": "今日",
+    "hideReadFeeds": "既読のフィードを非表示",
+    "readFeeds_other": "既読のフィード {{count}} 件",
+    "empty": "上でサイトを追加して、読み始めましょう。",
+    "refreshFailed": "前回の更新に失敗しました",
+    "drag": {
+      "start": "{{title}} を移動中",
+      "end": "{{title}} を移動しました",
+      "cancel": "{{title}} は元の位置のままです"
+    }
+  },
+  "feedMenu": {
+    "options": "{{title}} のオプション",
+    "rename": "名前を変更…",
+    "moveUp": "上へ移動",
+    "moveDown": "下へ移動",
+    "unfollowMenu": "フォローを解除…",
+    "cancel": "キャンセル",
+    "unfollow": {
+      "title": "{{title}} のフォローを解除しますか？",
+      "description": "このフィードの投稿は Driftpost から削除されます。あとで再びフォローできます。",
+      "done": "{{title}} のフォローを解除しました",
+      "confirm": "フォロー解除"
+    },
+    "renameDialog": {
+      "title": "フィード名を変更",
+      "description": "Driftpost 内の名前だけを変更します。更新しても名前は維持されます。",
+      "label": "フィード名",
+      "save": "保存"
+    }
+  },
+  "addFeed": {
+    "following": "{{title}} をフォローしました",
+    "show": "表示",
+    "error": "そのサイトはフォローできませんでした",
+    "placeholder": "サイトかフィードのアドレス",
+    "follow": "フォロー"
+  },
+  "welcome": {
+    "heading": "Driftpost へようこそ",
+    "tagline": "ブログやニュースサイトのための、落ち着いたリーダーです。",
+    "points": {
+      "noAccount": {
+        "title": "アカウントもログインも不要",
+        "text": "登録するものはありません。Driftpost を開けば、すぐに読み始められます。"
+      },
+      "noServer": {
+        "title": "サーバーには何も保存されません",
+        "text": "フィード、既読の状態、設定はこのブラウザにだけ保存されます。ほかの人が見ることはできません。"
+      },
+      "noAds": {
+        "title": "広告もトラッキングもありません",
+        "text": "読んでいるものを誰かが追跡することはなく、ページ上にあなたに何かを売り込むものもありません。"
+      },
+      "noAlgorithm": {
+        "title": "アルゴリズムなし",
+        "text": "選んだサイトの投稿が、新しい順に並ぶだけです。順位付けも、ブーストも、宣伝もありません。"
+      },
+      "noAi": {
+        "title": "あなたから学習するAIはありません",
+        "text": "AIエージェントはなく、読んだ内容から学習したり、あなたのプロフィールを作ったりするものもありません。"
+      },
+      "calm": {
+        "title": "落ち着いた読書",
+        "text": "きれいなリーダーで記事の全文を読めます。読みたくない話題や言葉は、フィルターで除外できます。"
+      }
+    },
+    "discover": "フォローするフィードを見つける",
+    "importOpml": "OPMLをインポート",
+    "restoreBackup": "Driftpost のバックアップを復元",
+    "openMenu": "または<menu>メニューを開いて</menu>、好きなサイトのアドレスを貼り付けてください。"
+  },
+  "discover": {
+    "intro": "人気のフィードで始めましょう。いくつかフォローして、いつでも戻ってきてください。",
+    "search": "フィードを検索",
+    "categories": "カテゴリ",
+    "all": "すべて",
+    "noMatch": "「{{query}}」に一致するフィードはありません。Driftpost のロゴの横にある + を押し、サイトのアドレスを貼り付ければ、どのサイトでもフォローできます。",
+    "following": "{{title}} をフォローしました",
+    "show": "表示",
+    "alreadyFollow": "{{title}} はすでにフォローしています",
+    "followError": "{{title}} をフォローできませんでした",
+    "showFeed": "{{title}} を表示",
+    "followFeed": "{{title}} をフォロー",
+    "followingBtn": "フォロー中",
+    "follow": "フォロー"
+  },
+  "kofi": {
+    "heading": "Driftpost を楽しんでいますか？",
+    "body": "無料で、広告もトラッキングもありません。応援してくださるなら、アイスコーヒーを一杯おごっていただけると嬉しいです。",
+    "buttonAlt": "Ko-fi で応援する"
+  },
+  "endCard": {
+    "heading": "これが最後の投稿です",
+    "in": "{{name}}内",
+    "unreadHere_other": "未読の投稿が {{count}} 件、まだリストの上の方にあります。",
+    "caughtUpHere": "ここまで、すべて確認済みです。",
+    "nextTitle": "次へ: {{title}} (→)",
+    "next": "次へ: {{title}}",
+    "back": "リストに戻る"
+  },
+  "list": {
+    "empty": {
+      "today": "今日の投稿はまだありません。フィードが更新されると、今日の投稿が届きます。",
+      "yesterday": "昨日の投稿はありません。",
+      "default": "まだ何もありません。フィードが更新されると、新しい投稿が届きます。"
+    },
+    "previewLabel": "リスト内の投稿のプレビュー",
+    "unread": "未読",
+    "caughtUp": "すべて確認済みです。",
+    "sample": {
+      "title": "潮が残していったもの",
+      "summary": "急ぐことも、追いかけることもありません。コーヒーでも淹れて、落ち着ける場所で、波のペースで読みましょう。"
+    }
+  },
+  "reader": {
+    "article": "記事",
+    "backToList": "リストに戻る",
+    "previous": "前の記事",
+    "next": "次の記事",
+    "openOriginal": "元のページを開く",
+    "close": "記事を閉じる",
+    "closeTooltip": "閉じる (Esc)",
+    "loadingFull": "記事の全文を読み込んでいます…",
+    "fullFailed": "このフィードは冒頭部分だけを配信しており、記事の全文を読み込めませんでした。",
+    "readOnSite": "サイトで読む",
+    "youtube": {
+      "watch": "YouTube で見る"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "「{{word}}」はすでにフィルターに含まれています",
+    "hiding": "タイトルに「{{word}}」を含む投稿を非表示にしています",
+    "undo": "元に戻す",
+    "toolbar": "フィルターを追加",
+    "add": "フィルター「{{word}}」を追加しますか？"
+  },
+  "postTags": {
+    "tags": "タグ",
+    "topicDescription": "トピック。タグとリンクから判定されます",
+    "hideOptions": "{{label}}: 非表示のオプション",
+    "topic": "トピック",
+    "feedTag": "フィードのタグ",
+    "hideTopic": "{{label}}の投稿をすべて非表示",
+    "hideTag": "「{{label}}」タグの投稿を非表示",
+    "hidingTopic": "{{label}}の投稿を非表示にしています",
+    "changeAnytime": "設定 → フィルター からいつでも変更できます。",
+    "undo": "元に戻す",
+    "alreadyHidden": "「{{tag}}」タグの投稿はすでに非表示です",
+    "hidingTag": "「{{tag}}」タグの投稿を非表示にしています"
+  },
+  "settings": {
+    "nav": "設定",
+    "preview": "プレビュー",
+    "custom": "カスタム",
+    "appearance": {
+      "title": "外観",
+      "theme": "テーマ",
+      "light": "ライト",
+      "dark": "ダーク",
+      "system": "システム",
+      "textSize": {
+        "label": "文字サイズ",
+        "hint": "Driftpost のすべての文字に適用されます。"
+      }
+    },
+    "articleList": {
+      "title": "記事リスト",
+      "hideRead": {
+        "label": "既読の投稿を非表示",
+        "hint": "開いた投稿は、別のリストに切り替えるまで表示されたままです。"
+      },
+      "readOnScroll": {
+        "label": "スクロールで通り過ぎたら既読にする",
+        "hint": "未読の投稿は、画面の上へスクロールして見えなくなると既読として扱われます。"
+      },
+      "colorDots": {
+        "label": "未読の点に色を付ける",
+        "hint": "未読の投稿の横の点は、フィードのアイコンの主な色になります。"
+      },
+      "descriptions": {
+        "label": "説明を表示",
+        "hint": "リスト内の各タイトルの下に表示される短いテキストです。"
+      },
+      "thumbnails": "サムネイル"
+    },
+    "reading": {
+      "title": "読書",
+      "openInApp": "記事をアプリ内で開く",
+      "hideSidebar": {
+        "label": "読書中はサイドバーを非表示",
+        "hint": "記事を開いているときは、リストと記事が画面全体を使います。フィードはメニューにあります。"
+      },
+      "loadPictures": {
+        "label": "画像を読み込む",
+        "hint": "記事内の画像は、公開しているサイトから読み込まれるため、そのサイトはあなたの IP アドレスを確認できます。"
+      },
+      "lineHeight": {
+        "label": "行の高さ",
+        "hint": "記事本文の行間です。",
+        "custom": "カスタムの行の高さ"
+      },
+      "previewLabel": "記事本文のプレビュー",
+      "sample": "夕方遅く、潮がゆっくりと引いていきます。砂は滑らかで暗い色になります。カモメが波打ち際を急ぐ様子もなく歩き、光が白から金色へと変わっていきます。ここでは追いかけるものは何もなく、あるのは次の波と、その次の波だけです。"
+    },
+    "filters": {
+      "title": "フィルター",
+      "description": "非表示にした投稿は、どのリストにも表示されず、未読数にも数えられません。",
+      "topics": {
+        "label": "トピック",
+        "hint": "フィードが投稿に付けたタグや、/sport/ のようにリンクに含まれる言葉から判定します。手がかりのない投稿は、まだ分類されていません。",
+        "group": "非表示にするトピック",
+        "hide": "{{topic}} を非表示"
+      },
+      "tags": {
+        "label": "タグ",
+        "hint": "フィードでこれらのタグが付いた投稿は非表示になります。記事のタグをクリックすると追加できます。",
+        "list": "非表示のタグ",
+        "show": "「{{tag}}」タグの投稿を再び表示"
+      },
+      "words": {
+        "label": "タイトルの言葉",
+        "hint": "単語単位で一致させます。大文字と小文字は区別しません。",
+        "placeholder": "言葉を追加（例: crypto）",
+        "inputLabel": "除外するキーワード",
+        "add": "追加",
+        "exists": "「{{word}}」はすでにフィルターに含まれています。",
+        "list": "フィルターの言葉",
+        "remove": "{{word}} を削除",
+        "none": "フィルターはまだありません。"
+      }
+    },
+    "importExport": {
+      "title": "フィードのインポートとエクスポート",
+      "description": "OPML ファイルを使えば、Driftpost と他のフィードリーダーの間でフォローを移行できます。移行されるのはフィードだけで、投稿や設定は含まれません。"
+    },
+    "backup": {
+      "title": "バックアップと復元",
+      "description": "1 つのファイルにすべてまとめられます。フィード、既読の状態を含むすべての投稿、設定、フィルターです。Driftpost のデータはこのブラウザにだけ保存されるため、バックアップは移行や保管のための手段になります。",
+      "reminder": {
+        "label": "バックアップのリマインダー",
+        "hint": "30 日ごとに、Driftpost がバックアップのダウンロードを促します。"
+      }
+    },
+    "privacy": {
+      "title": "プライバシー",
+      "note": "アカウント、広告、トラッキングはありません。フィード、投稿、既読の状態、設定はこのブラウザにだけ保存され、ほかの人が見ることはできません。",
+      "link": "プライバシーの詳細"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "フィードの保存場所、ブラウザのデータを消去するとどうなるか、Driftpost をアプリとしてインストールする方法などをご覧いただけます。",
+      "link": "FAQ を読む"
+    },
+    "about": {
+      "title": "このアプリについて",
+      "intro": "Driftpost {{version}}。MIT ライセンスのもとで、無料かつオープンソースで公開されています。<repo>GitHub</repo>",
+      "contact": "ご質問やご意見は <mail>driftpost_app@pm.me</mail> まで、または <issues>問題を報告</issues> してください。"
+    }
+  },
+  "fontPicker": {
+    "label": "フォント",
+    "hint": "Google Fonts は Google から読み込まれるため、Google があなたの IP アドレスを確認できます。内蔵フォントは、どこにも接続しません。",
+    "builtIn": "内蔵",
+    "anotherGoogleFont": "ほかの Google Fonts…",
+    "placeholder": "フォント名（例: Lora）",
+    "familyLabel": "Google Fonts のフォントファミリー名",
+    "useFont": "このフォントを使う",
+    "cancel": "キャンセル",
+    "try": "お試し:",
+    "browse": "または <site>fonts.google.com</site> で探す",
+    "toast": {
+      "set": "フォントを {{font}} に設定しました",
+      "notFound": "Google Fonts で「{{font}}」が見つかりませんでした。fonts.google.com で綴りを確認してください。"
+    }
+  },
+  "backup": {
+    "download": "バックアップをダウンロード",
+    "restore": "バックアップから復元",
+    "lastBackup": "前回のバックアップ: <time>{{when}}</time>",
+    "lastBackupNever": "前回のバックアップ: なし",
+    "toast": {
+      "downloaded": "バックアップをダウンロードしました",
+      "downloadFailed": "バックアップを作成できませんでした",
+      "readFailed": "そのファイルを読み込めませんでした",
+      "restored": "バックアップを復元しました",
+      "restoreFailed": "バックアップを復元できませんでした。何も変更されていません。"
+    },
+    "confirm": {
+      "title": "このバックアップですべて置き換えますか？",
+      "description": "{{summary}}。このブラウザにある現在のフィード、投稿、既読の状態、設定は、バックアップの内容で置き換えられます。残したい場合は、先にバックアップをダウンロードしてください。",
+      "cancel": "キャンセル",
+      "action": "置き換えて復元"
+    }
+  },
+  "opml": {
+    "import": "OPMLをインポート",
+    "export": "OPMLをエクスポート",
+    "toast": {
+      "noFeeds": "まだフィードをフォローしていません",
+      "exported_other": "フィード {{count}} 件をエクスポートしました",
+      "tooLarge": "そのファイルは大きすぎて、OPML ファイルとして扱えません",
+      "reading": "購読情報を読み込んでいます…",
+      "fetching": "フィードを取得しています… {{done}} / {{total}}",
+      "failed": "インポートに失敗しました"
+    },
+    "summary": {
+      "allFollowed": "そのファイルのフィードは、すべてすでにフォローしています",
+      "nothing": "インポートするものはありません",
+      "imported_other": "フィード {{count}} 件をインポートしました",
+      "alreadyFollowed": "{{count}} 件はすでにフォローしています",
+      "failed": "{{count}} 件は今は読み込めませんでした"
+    },
+    "duplicateNote": "スキップ（すでにフォロー中）：{{shown}}",
+    "duplicateNoteMore": "スキップ（すでにフォロー中）：{{shown}} ほか {{count}} 件"
+  },
+  "deleteData": {
+    "button": "すべてのデータを削除",
+    "summary": "このブラウザから、フィード、投稿、既読の状態、設定、フィルターを削除します。",
+    "toast": {
+      "failed": "すべてを削除できませんでした",
+      "failedHint": "ほかの Driftpost のタブを閉じてから、もう一度お試しください。"
+    },
+    "confirm": {
+      "title": "すべてのデータを削除しますか？",
+      "description": "このブラウザで Driftpost が保存しているものはすべて削除されます。フィード、投稿、既読の状態、設定、フィルターです。元に戻せないため、必要になるかもしれない場合は先にバックアップをダウンロードしてください。",
+      "cancel": "キャンセル",
+      "action": "すべて削除"
+    }
+  },
+  "backupReminder": {
+    "title": "バックアップの時間です",
+    "descriptionSince_other": "前回のバックアップから {{count}} 日が経過しました。このブラウザのデータが消えても大丈夫なように、フィード、既読の状態、設定を 1 つのファイルにダウンロードしておきましょう。",
+    "descriptionFirst": "Driftpost は、すべてのデータをこのブラウザにだけ保存します。ブラウザのデータが消えても大丈夫なように、フィード、既読の状態、設定を 1 つのファイルにダウンロードしておきましょう。",
+    "download": "ダウンロード",
+    "later": "あとで"
+  },
+  "errors": {
+    "offline": "オフラインのようです",
+    "requestFailed": "リクエストに失敗しました（{{status}}）",
+    "notFound": "そのアドレスには何も見つかりませんでした。正しいか確認してください（{{status}}）",
+    "noSuchSite": "そのアドレスでサイトが見つかりませんでした。正しいか確認してください",
+    "siteBlocked": "このサイトは Driftpost のようなフィードリーダーをブロックしているため、ここでは読めません（{{status}}）",
+    "siteBusy": "サイトへのリクエストが多すぎるため、拒否されています。しばらくしてから再度お試しください（{{status}}）",
+    "siteDown": "サイトが現在正常に動作していません。しばらくしてから再度お試しください（{{status}}）",
+    "siteError": "サイトがエラーを返しました（{{status}}）",
+    "enterAddress": "サイトまたはフィードのアドレスを入力してください",
+    "badAddress": "Web アドレスの形式ではないようです",
+    "noFeedFound": "そのサイトでフィードが見つかりませんでした",
+    "alreadyFollowing": "{{title}} はすでにフォローしています",
+    "feedNeedsName": "フィードに名前を付けてください",
+    "noFeedsInFile": "そのファイルにはフィードが見つかりませんでした",
+    "refreshFailed": "更新に失敗しました",
+    "loadFailed": "このフィードを読み込めませんでした",
+    "notAFeed": "フィードではないようです",
+    "notABackup": "そのファイルは Driftpost のバックアップではありません",
+    "backupNewer": "このバックアップは新しいバージョンの Driftpost で作られたものです。ページを再読み込みして、もう一度お試しください。",
+    "backupFeedsDamaged": "バックアップのフィードが壊れています",
+    "backupPostsDamaged": "バックアップの投稿が壊れています",
+    "notOpml": "そのファイルは有効な OPML ファイルではありません",
+    "opmlEmpty": "その OPML ファイルには購読情報がありません"
+  },
+  "time": {
+    "nowShort": "今",
+    "justNow": "たった今",
+    "minutesShort_other": "{{count}}分",
+    "hoursShort_other": "{{count}}時間",
+    "daysShort_other": "{{count}}日",
+    "today": "今日",
+    "daysAgo_other": "{{count}} 日前"
+  },
+  "topics": {
+    "sport": "スポーツ",
+    "politics": "政治",
+    "business": "ビジネス",
+    "entertainment": "エンタメ",
+    "technology": "テクノロジー",
+    "science": "科学と健康"
+  },
+  "sizes": {
+    "s": "小",
+    "m": "標準",
+    "l": "大",
+    "xl": "特大",
+    "xxl": "超特大",
+    "xxxl": "最大"
+  },
+  "lineHeights": {
+    "compact": "詰め",
+    "default": "標準",
+    "relaxed": "ゆったり"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "画像",
+      "hint": "投稿に画像があればその画像を、なければフィードのアイコンを表示します。"
+    },
+    "icon": {
+      "label": "フィードのアイコン",
+      "hint": "すべての投稿で、フィードのアイコンをその色のタイルとして表示します。"
+    },
+    "none": {
+      "label": "なし",
+      "hint": "テキストだけを表示します。タイトルは全幅を使います。"
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "アプリ内",
+      "hint": "記事の本文を、Driftpost 独自のレイアウトで表示します。"
+    },
+    "tab": {
+      "label": "新しいタブ",
+      "hint": "記事のウェブサイトを、新しいブラウザタブで開きます。"
+    }
+  },
+  "fonts": {
+    "system": "システム",
+    "serif": "セリフ体",
+    "mono": "等幅"
+  },
+  "catalog": {
+    "categories": {
+      "news": "ニュース",
+      "tech": "テクノロジー",
+      "security": "セキュリティ",
+      "programming": "プログラミング",
+      "ai": "AI",
+      "science": "科学",
+      "business": "ビジネス",
+      "sport": "スポーツ",
+      "gaming": "ゲーム",
+      "design": "デザイン",
+      "culture": "カルチャー",
+      "food": "グルメ",
+      "comics": "コミック"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC の主要ニュース",
+        "bBCNewsWorld": "BBC の世界のニュース",
+        "theGuardianWorld": "The Guardian の世界のニュース",
+        "aBCTopStories": "オーストラリア ABC の主要ニュース",
+        "aBCWorld": "ABC の世界のニュース",
+        "theConversationAU": "オーストラリアの研究者が、自分の言葉でニュースを解説",
+        "theConversationUK": "イギリスの研究者が、自分の言葉でニュースを解説",
+        "theConversationUS": "アメリカの研究者が、自分の言葉でニュースを解説",
+        "nPRNews": "アメリカの公共ラジオのニュース",
+        "theNewYorkTimes": "トップページの記事",
+        "nYTWorld": "Times の世界のニュース",
+        "washingtonPostWorld": "Post の世界のニュース",
+        "axios": "その日のニュースを短くまとめて",
+        "proPublica": "調査報道",
+        "theAtlantic": "アイデア、政治、カルチャー",
+        "theNewYorker": "ルポルタージュ、エッセイ、小説",
+        "vox": "ニュースをわかりやすく解説",
+        "deutscheWelle": "ドイツの国際放送局",
+        "leMonde": "フランスのニュース（フランス語）",
+        "timesOfIndia": "インドの主要ニュース"
+      },
+      "tech": {
+        "theVerge": "テック、サイエンス、カルチャー",
+        "arsTechnica": "詳しいテクノロジーニュース",
+        "techCrunch": "スタートアップとテック系ビジネス",
+        "wired": "テクノロジーが世界をどう変えるか",
+        "techmeme": "その日の主要なテックニュース",
+        "404Media": "独立系のテックジャーナリズム",
+        "mITTechnologyReview": "新しい技術",
+        "daringFireball": "Apple とテックのコメント",
+        "engadget": "ガジェットと一般向けテック",
+        "9to5Mac": "Apple のニュース",
+        "9to5Google": "Google と Android のニュース",
+        "macRumors": "Mac と iPhone のニュースと噂",
+        "lifehacker": "物事を片付けるためのヒント",
+        "hackerNews": "Hacker News の読者が支持したリンク",
+        "slashdot": "ギーク向けのニュース",
+        "productHunt": "毎日の新しいプロダクト"
+      },
+      "security": {
+        "krebsOnSecurity": "サイバー犯罪の調査報道",
+        "schneierOnSecurity": "セキュリティとプライバシーのエッセイ",
+        "theHackerNews": "サイバーセキュリティのニュース",
+        "darkReading": "専門家のためのセキュリティ"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHub のニュース",
+        "thePragmaticEngineer": "ソフトウェアエンジニアリングとテック業界のキャリア",
+        "martinFowler": "ソフトウェア設計とアーキテクチャ",
+        "simonWillison": "Python、データ、AI ツール",
+        "codingHorror": "プログラミングと人",
+        "smashingMagazine": "Web デザインと開発",
+        "cSSTricks": "フロントエンドのヒントとコツ",
+        "realPython": "Python のチュートリアル",
+        "dEVCommunity": "開発者による投稿",
+        "theCloudflareBlog": "ネットワーク、セキュリティ、Web",
+        "kubernetes": "Kubernetes プロジェクトのニュース"
+      },
+      "ai": {
+        "openAINews": "OpenAI の発表",
+        "googleDeepMind": "Google DeepMind の研究",
+        "huggingFaceBlog": "オープンなモデルとツール",
+        "oneUsefulThing": "AI の活用について Ethan Mollick",
+        "importAI": "週刊 AI 研究ニュースレター"
+      },
+      "science": {
+        "nASA": "NASA のニュース",
+        "nature": "Nature の研究とニュース",
+        "scientificAmerican": "すべての人のための科学",
+        "scienceDaily": "最新の研究ニュース",
+        "newScientist": "科学とテクノロジーのニュース",
+        "scienceNews": "独立系の科学ジャーナリズム",
+        "physOrg": "物理学、宇宙など",
+        "nautilus": "文化とつながる科学",
+        "pewResearchCenter": "社会と動向に関するデータ"
+      },
+      "business": {
+        "wSJMarkets": "Journal の市場ニュース",
+        "theEconomistWorldThisWeek": "今週のニュースを簡潔に",
+        "theEconomistFinance": "金融と経済",
+        "financialTimes": "国際的なビジネスニュース",
+        "cNBC": "主要なニュースと分析",
+        "fastCompany": "ビジネス、デザイン、イノベーション",
+        "fortune": "ビジネスニュース",
+        "sethSBlog": "マーケティングと仕事に関する短い毎日の投稿",
+        "aBCBusiness": "ABC のビジネスニュース"
+      },
+      "sport": {
+        "bBCSport": "BBC のスポーツ",
+        "theGuardianFootball": "サッカーのニュースと記事",
+        "theAthletic": "スポーツジャーナリズム",
+        "formula1": "F1 の最新ニュース",
+        "yahooSports": "スポーツの見出し",
+        "aBCSport": "ABC のスポーツ"
+      },
+      "gaming": {
+        "polygon": "ゲームとエンタメ",
+        "pCGamer": "PC ゲームのニュース",
+        "iGN": "ゲームのニュースとレビュー",
+        "rockPaperShotgun": "PC ゲーム",
+        "eurogamer": "ゲームのニュースとレビュー"
+      },
+      "design": {
+        "designMilk": "モダンデザイン",
+        "colossal": "アートとビジュアルカルチャー",
+        "itSNiceThat": "クリエイティブな作品",
+        "uXCollective": "UX デザインの記事",
+        "dezeen": "建築、インテリア、デザイン",
+        "designboom": "建築、デザイン、アート",
+        "creativeBloq": "アート、デザイン、クリエイティブツール",
+        "creativeBoom": "グラフィックデザイン、イラスト、クリエイティブな仕事",
+        "nielsenNormanGroup": "調査に基づく UX のアドバイス",
+        "sidebar": "毎日のデザインリンク 5 選",
+        "codrops": "Web デザインとクリエイティブコーディング",
+        "core77": "工業デザイン",
+        "abduzeedo": "デザインのインスピレーション",
+        "yankoDesign": "プロダクトデザイン",
+        "pRINT": "グラフィックデザインとビジュアルカルチャー",
+        "typewolf": "実際に使われるフォントと書体",
+        "aListApart": "Web デザインとコンテンツ、今も昔も"
+      },
+      "culture": {
+        "atlasObscura": "知られざる場所と物語",
+        "openCulture": "無料のカルチャーと教育",
+        "variety": "映画、テレビ、音楽業界",
+        "pitchfork": "音楽ニュース",
+        "aBCCulture": "ABC のエンタメとカルチャー"
+      },
+      "food": {
+        "bonAppTit": "レシピと食の物語",
+        "smittenKitchen": "家庭料理",
+        "budgetBytes": "安くて美味しいレシピ",
+        "minimalistBaker": "シンプルな植物性レシピ"
+      },
+      "comics": {
+        "xkcd": "恋愛、皮肉、数学、言語",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "ちょっと不条理な小さなマンガ",
+        "existentialComics": "哲学ジョーク",
+        "pennyArcade": "ゲームのマンガ",
+        "gunnerkriggCourt": "長期連載のファンタジー物語",
+        "orderOfTheStick": "棒人間のファンタジー大河作品"
+      }
+    }
+  },
+  "views": {
+    "all": "すべての投稿",
+    "today": "今日",
+    "yesterday": "昨日"
+  },
+  "calm": {
+    "0": "息を吸って、吐きましょう。",
+    "1": "潮は待ってくれます。",
+    "2": "窓の外を眺める時間です。",
+    "3": "足を伸ばしてみましょう。",
+    "4": "インターネットは、後でもちゃんとそこにあります。",
+    "5": "お茶でも淹れてみてはいかがですか。",
+    "6": "追いかけるものは、何もありません。",
+    "7": "目を休めましょう。",
+    "8": "お水を一杯飲みましょう。",
+    "9": "今日はここまでで十分です。",
+    "10": "外に出てみましょう。",
+    "11": "落ち着いていて大丈夫です。",
+    "12": "足を上げて、くつろぎましょう。",
+    "13": "静けさも、いいものです。",
+    "14": "考えごとを、ふわりと流しましょう。"
+  }
+}

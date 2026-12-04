@@ -135,6 +135,10 @@
   body {
     @apply bg-background text-foreground;
     }
+  /* Japanese has no spaces: wrap between phrases instead of mid-word where the browser can. */
+  :lang(ja) {
+    word-break: auto-phrase;
+    }
   html {
     @apply font-sans;
     }

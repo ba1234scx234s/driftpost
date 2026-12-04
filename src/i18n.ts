@@ -10,8 +10,18 @@ const resources = Object.fromEntries(
   Object.entries(files).map(([path, file]) => [path.match(/([\w-]+)\.json$/)![1], { translation: file.default }]),
 );
 
-// Browsers that say plain Norwegian mean Bokmål in practice.
-const ALIASES: Record<string, string> = { no: "nb" };
+// Browsers that say plain Norwegian mean Bokmål in practice. Chinese browsers send a region,
+// not a script: mainland China and Singapore write Simplified, Taiwan, Hong Kong and Macau
+// Traditional.
+const ALIASES: Record<string, string> = {
+  no: "nb",
+  zh: "zh-Hans",
+  "zh-CN": "zh-Hans",
+  "zh-SG": "zh-Hans",
+  "zh-TW": "zh-Hant",
+  "zh-HK": "zh-Hant",
+  "zh-MO": "zh-Hant",
+};
 
 function preferredLanguage(): string {
   const available = Object.keys(resources);

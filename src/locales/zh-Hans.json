@@ -1,0 +1,632 @@
+{
+  "app": {
+    "markedRead_other": "已将 {{count}} 篇文章标为已读",
+    "undo": "撤销",
+    "newPosts_other": "{{count}} 篇新文章",
+    "allCaughtUp": "你已经全部读完了",
+    "configure": "设置",
+    "discover": "发现",
+    "allPosts": "全部文章",
+    "goToAllPosts": "Driftpost，前往全部文章",
+    "close": "关闭",
+    "followSite": "关注网站",
+    "importOpml": "导入 OPML",
+    "menu": "菜单",
+    "menuDescription": "你的订阅源、发现和设置",
+    "openMenu": "打开菜单",
+    "updated": "{{time}}更新",
+    "markAllRead": "全部标为已读",
+    "refreshFeeds": "刷新订阅源",
+    "refresh": "刷新"
+  },
+  "sidebar": {
+    "feeds": "订阅源",
+    "allPosts": "全部文章",
+    "yesterday": "昨天",
+    "today": "今天",
+    "hideReadFeeds": "隐藏已读订阅源",
+    "readFeeds_other": "已读 {{count}} 个订阅源",
+    "empty": "在上方添加网站，开始阅读。",
+    "refreshFailed": "上次刷新失败",
+    "drag": {
+      "start": "正在移动 {{title}}",
+      "end": "已移动 {{title}}",
+      "cancel": "{{title}} 保持原位"
+    }
+  },
+  "feedMenu": {
+    "options": "{{title}} 的选项",
+    "rename": "重命名…",
+    "moveUp": "上移",
+    "moveDown": "下移",
+    "unfollowMenu": "取消关注…",
+    "cancel": "取消",
+    "unfollow": {
+      "title": "取消关注 {{title}}？",
+      "description": "它的文章会从 Driftpost 中移除。你以后可以再次关注。",
+      "done": "已取消关注 {{title}}",
+      "confirm": "取消关注"
+    },
+    "renameDialog": {
+      "title": "重命名订阅源",
+      "description": "只会更改 Driftpost 中的名称。刷新后会保留你起的名称。",
+      "label": "订阅源名称",
+      "save": "保存"
+    }
+  },
+  "addFeed": {
+    "following": "已关注 {{title}}",
+    "show": "查看",
+    "error": "无法关注该网站",
+    "placeholder": "网站或订阅源地址",
+    "follow": "关注"
+  },
+  "welcome": {
+    "heading": "欢迎使用 Driftpost",
+    "tagline": "一个安静的博客和新闻阅读器。",
+    "points": {
+      "noAccount": {
+        "title": "无需账号，无需登录",
+        "text": "没有什么需要注册的。打开 Driftpost，就可以开始阅读。"
+      },
+      "noServer": {
+        "title": "服务器上不保存任何内容",
+        "text": "你的订阅源、已读状态和设置只保存在这个浏览器里，别人看不到。"
+      },
+      "noAds": {
+        "title": "没有广告，没有跟踪",
+        "text": "没人在看你读了什么，页面上也没有任何东西想向你推销。"
+      },
+      "noAlgorithm": {
+        "title": "没有算法",
+        "text": "只有你选择的网站的文章，按最新顺序排列。没有排名，没有加权，也没有推广。"
+      },
+      "noAi": {
+        "title": "没有向你学习的 AI",
+        "text": "没有 AI 代理，也没有任何东西会学习你读了什么，或为你建立画像。"
+      },
+      "calm": {
+        "title": "安静地阅读",
+        "text": "在简洁的阅读器中看完整文章，还可以过滤掉你不想看的主题和词语。"
+      }
+    },
+    "discover": "发现值得关注的订阅源",
+    "importOpml": "导入 OPML",
+    "restoreBackup": "恢复 Driftpost 备份",
+    "openMenu": "或者<menu>打开菜单</menu>，粘贴任意网站的地址。"
+  },
+  "discover": {
+    "intro": "热门订阅源，帮你快速上手。先关注几个，随时再回来看看。",
+    "search": "搜索订阅源",
+    "categories": "分类",
+    "all": "全部",
+    "noMatch": "没有与“{{query}}”匹配的订阅源。你仍然可以关注任何网站：点击 Driftpost 标志旁边的 +，然后粘贴它的地址。",
+    "following": "已关注 {{title}}",
+    "show": "查看",
+    "alreadyFollow": "你已经关注了 {{title}}",
+    "followError": "无法关注 {{title}}",
+    "showFeed": "查看 {{title}}",
+    "followFeed": "关注 {{title}}",
+    "followingBtn": "已关注",
+    "follow": "关注"
+  },
+  "kofi": {
+    "heading": "喜欢 Driftpost 吗？",
+    "body": "它是免费的，没有广告，也没有跟踪。如果你想支持它，可以请我喝一杯冰咖啡。",
+    "buttonAlt": "在 Ko-fi 上支持我"
+  },
+  "endCard": {
+    "heading": "这是最后一篇了",
+    "in": "来自 {{name}}",
+    "unreadHere_other": "列表更靠上的位置还有 {{count}} 篇未读文章。",
+    "caughtUpHere": "这里你已经全部读完了。",
+    "nextTitle": "下一个：{{title}} (→)",
+    "next": "下一个：{{title}}",
+    "back": "返回列表"
+  },
+  "list": {
+    "empty": {
+      "today": "今天还没有新内容。随着订阅源更新，今天的文章会慢慢漂来。",
+      "yesterday": "昨天没有内容。",
+      "default": "这里还没有内容。随着订阅源更新，新文章会慢慢漂来。"
+    },
+    "previewLabel": "列表中文章的预览",
+    "unread": "未读",
+    "caughtUp": "你已经全部读完了。",
+    "sample": {
+      "title": "潮水留下的东西",
+      "summary": "不用着急，也没有什么要赶上。泡杯咖啡，找个安静的地方，按海浪的节奏慢慢读。"
+    }
+  },
+  "reader": {
+    "article": "文章",
+    "backToList": "返回列表",
+    "previous": "上一篇文章",
+    "next": "下一篇文章",
+    "openOriginal": "打开原文",
+    "close": "关闭文章",
+    "closeTooltip": "关闭 (Esc)",
+    "loadingFull": "正在加载全文…",
+    "fullFailed": "这个订阅源只提供预览，无法加载全文。",
+    "readOnSite": "去网站阅读",
+    "youtube": {
+      "watch": "在 YouTube 上观看"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "“{{word}}”已在你的过滤词中",
+    "hiding": "正在隐藏标题中含有“{{word}}”的文章",
+    "undo": "撤销",
+    "toolbar": "添加过滤词",
+    "add": "添加过滤词“{{word}}”？"
+  },
+  "postTags": {
+    "tags": "标签",
+    "topicDescription": "主题，根据标签和链接判断",
+    "hideOptions": "{{label}}：隐藏选项",
+    "topic": "主题",
+    "feedTag": "来自订阅源的标签",
+    "hideTopic": "隐藏所有{{label}}文章",
+    "hideTag": "隐藏带有“{{label}}”标签的文章",
+    "hidingTopic": "正在隐藏{{label}}文章",
+    "changeAnytime": "你可以随时在 设置 → 过滤 中更改。",
+    "undo": "撤销",
+    "alreadyHidden": "带有“{{tag}}”标签的文章已被隐藏",
+    "hidingTag": "正在隐藏带有“{{tag}}”标签的文章"
+  },
+  "settings": {
+    "nav": "设置",
+    "preview": "预览",
+    "custom": "自定义",
+    "appearance": {
+      "title": "外观",
+      "theme": "主题",
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统",
+      "textSize": {
+        "label": "文字大小",
+        "hint": "适用于 Driftpost 中的所有文字。"
+      }
+    },
+    "articleList": {
+      "title": "文章列表",
+      "hideRead": {
+        "label": "隐藏已读文章",
+        "hint": "你打开过的文章会一直显示，直到你切换到其他列表。"
+      },
+      "readOnScroll": {
+        "label": "滚动经过后标为已读",
+        "hint": "未读文章向上滚出视野后，就算作已读。"
+      },
+      "colorDots": {
+        "label": "给未读圆点上色",
+        "hint": "未读文章旁的圆点会采用订阅源图标的主色。"
+      },
+      "descriptions": {
+        "label": "显示摘要",
+        "hint": "列表中每个标题下方的简短文字。"
+      },
+      "thumbnails": "缩略图"
+    },
+    "reading": {
+      "title": "阅读",
+      "openInApp": "在应用内打开文章",
+      "hideSidebar": {
+        "label": "阅读时隐藏侧边栏",
+        "hint": "打开文章后，列表和文章会占满整个屏幕。你的订阅源在菜单里。"
+      },
+      "loadPictures": {
+        "label": "加载图片",
+        "hint": "文章中的图片会从发布它们的网站加载，所以这些网站能看到你的 IP 地址。"
+      },
+      "lineHeight": {
+        "label": "行距",
+        "hint": "文章正文的行与行之间的间距。",
+        "custom": "自定义行距"
+      },
+      "previewLabel": "文章文字预览",
+      "sample": "傍晚时分，潮水缓缓退去，留下平滑而深色的沙滩。海鸥沿着水边漫步，并不着急，光线从白色渐渐变成金色。这里没有什么需要赶上的，只有下一道海浪，以及再下一道。"
+    },
+    "filters": {
+      "title": "过滤",
+      "description": "被隐藏的文章不会出现在任何列表中，也不计入未读。",
+      "topics": {
+        "label": "主题",
+        "hint": "根据订阅源给文章加的标签，以及链接中的词语（例如 /sport/）判断。没有这些线索的文章暂时无法归类。",
+        "group": "要隐藏的主题",
+        "hide": "隐藏{{topic}}"
+      },
+      "tags": {
+        "label": "标签",
+        "hint": "订阅源中带有这些标签的文章会被隐藏。点击文章上的标签可以添加更多。",
+        "list": "已隐藏的标签",
+        "show": "重新显示带有{{tag}}标签的文章"
+      },
+      "words": {
+        "label": "标题中的词语",
+        "hint": "只匹配完整的词，不区分大小写。",
+        "placeholder": "添加一个词，例如 crypto",
+        "inputLabel": "要过滤掉的关键词",
+        "add": "添加",
+        "exists": "“{{word}}”已在你的过滤词中。",
+        "list": "已过滤的词语",
+        "remove": "移除 {{word}}",
+        "none": "还没有过滤词。"
+      }
+    },
+    "importExport": {
+      "title": "导入和导出订阅源",
+      "description": "通过 OPML 文件，在 Driftpost 和其他订阅源阅读器之间迁移你的订阅。只会带上订阅源，不包含文章和设置。"
+    },
+    "backup": {
+      "title": "备份和恢复",
+      "description": "所有内容都在一个文件里：你的订阅源、每篇文章及其已读状态、你的设置和过滤。Driftpost 只会把数据保存在这个浏览器中，所以备份是你迁移数据或妥善保管的方式。",
+      "reminder": {
+        "label": "提醒我备份",
+        "hint": "每 30 天，Driftpost 会提醒你下载一份备份。"
+      }
+    },
+    "privacy": {
+      "title": "隐私",
+      "note": "没有账号，没有广告，也没有跟踪。你的订阅源、文章、已读状态和设置只保存在这个浏览器中，别人看不到。",
+      "link": "隐私详情"
+    },
+    "faq": {
+      "title": "常见问题",
+      "description": "你的订阅源保存在哪里，清除浏览数据会怎样，如何把 Driftpost 安装成应用，等等。",
+      "link": "阅读常见问题"
+    },
+    "about": {
+      "title": "关于",
+      "intro": "Driftpost {{version}}。免费开源，采用 MIT 许可。<repo>GitHub</repo>",
+      "contact": "如有问题或反馈，请联系 <mail>driftpost_app@pm.me</mail> 或<issues>提交问题</issues>。"
+    }
+  },
+  "fontPicker": {
+    "label": "字体",
+    "hint": "Google Fonts 字体从 Google 加载，Google 因此能看到你的 IP 地址。内置字体不会联系任何人。",
+    "builtIn": "内置",
+    "anotherGoogleFont": "其他 Google 字体…",
+    "placeholder": "字体名称，例如 Lora",
+    "familyLabel": "Google Fonts 字体系列名称",
+    "useFont": "使用字体",
+    "cancel": "取消",
+    "try": "试试：",
+    "browse": "或浏览 <site>fonts.google.com</site>",
+    "toast": {
+      "set": "字体已设为 {{font}}",
+      "notFound": "在 Google Fonts 上找不到“{{font}}”。请到 fonts.google.com 检查拼写。"
+    }
+  },
+  "backup": {
+    "download": "下载备份",
+    "restore": "从备份恢复",
+    "lastBackup": "上次备份：<time>{{when}}</time>",
+    "lastBackupNever": "上次备份：从未",
+    "toast": {
+      "downloaded": "备份已下载",
+      "downloadFailed": "无法生成备份",
+      "readFailed": "无法读取该文件",
+      "restored": "备份已恢复",
+      "restoreFailed": "无法恢复备份。没有任何内容被更改。"
+    },
+    "confirm": {
+      "title": "用此备份替换所有内容？",
+      "description": "{{summary}}。这个浏览器中当前的订阅源、文章、已读状态和设置会被备份中的内容替换。如果想保留它们，请先下载一份备份。",
+      "cancel": "取消",
+      "action": "替换并恢复"
+    }
+  },
+  "opml": {
+    "import": "导入 OPML",
+    "export": "导出 OPML",
+    "toast": {
+      "noFeeds": "你还没有关注任何订阅源",
+      "exported_other": "已导出 {{count}} 个订阅源",
+      "tooLarge": "该文件太大，不可能是 OPML 文件",
+      "reading": "正在读取订阅…",
+      "fetching": "正在获取订阅源… {{done}}/{{total}}",
+      "failed": "导入失败"
+    },
+    "summary": {
+      "allFollowed": "你已经关注了该文件中的所有订阅源",
+      "nothing": "没有可导入的内容",
+      "imported_other": "已导入 {{count}} 个订阅源",
+      "alreadyFollowed": "{{count}} 个已关注",
+      "failed": "{{count}} 个暂时无法加载"
+    },
+    "duplicateNote": "已跳过，已在关注：{{shown}}",
+    "duplicateNoteMore": "已跳过，已在关注：{{shown}} 等另外 {{count}} 个"
+  },
+  "deleteData": {
+    "button": "删除所有数据",
+    "summary": "从这个浏览器中移除你的订阅源、文章、已读状态、设置和过滤。",
+    "toast": {
+      "failed": "无法删除全部内容",
+      "failedHint": "请关闭其他 Driftpost 标签页，然后重试。"
+    },
+    "confirm": {
+      "title": "删除所有数据？",
+      "description": "Driftpost 保存在这个浏览器中的所有内容都会被删除：你的订阅源、文章、已读状态、设置和过滤。此操作无法撤销，如果以后可能还想找回，请先下载一份备份。",
+      "cancel": "取消",
+      "action": "全部删除"
+    }
+  },
+  "backupReminder": {
+    "title": "该备份了",
+    "descriptionSince_other": "你上次备份是在 {{count}} 天前。把你的订阅源、已读状态和设置下载为一个文件，以防这个浏览器的数据被清除。",
+    "descriptionFirst": "Driftpost 只会把所有内容保存在这个浏览器中。把你的订阅源、已读状态和设置下载为一个文件，以防数据被清除。",
+    "download": "下载",
+    "later": "稍后"
+  },
+  "errors": {
+    "offline": "你似乎已离线",
+    "requestFailed": "请求失败 ({{status}})",
+    "notFound": "该地址下没有找到内容。请检查地址是否正确 ({{status}})",
+    "noSuchSite": "在该地址找不到网站。请检查地址是否正确",
+    "siteBlocked": "这个网站屏蔽了像 Driftpost 这样的订阅源阅读器，所以无法在这里读取 ({{status}})",
+    "siteBusy": "该网站拒绝了过多的请求。请稍后再试 ({{status}})",
+    "siteDown": "该网站目前运行不正常。请稍后再试 ({{status}})",
+    "siteError": "该网站返回了错误 ({{status}})",
+    "enterAddress": "请输入网站或订阅源地址",
+    "badAddress": "这看起来不像网址",
+    "noFeedFound": "在该网站上找不到订阅源",
+    "alreadyFollowing": "你已经关注了 {{title}}",
+    "feedNeedsName": "请给订阅源起个名字",
+    "noFeedsInFile": "该文件中没有找到订阅源",
+    "refreshFailed": "刷新失败",
+    "loadFailed": "无法加载这个订阅源",
+    "notAFeed": "这看起来不像订阅源",
+    "notABackup": "该文件不是 Driftpost 备份",
+    "backupNewer": "这份备份来自更新版本的 Driftpost。请重新加载页面后再试。",
+    "backupFeedsDamaged": "备份中的订阅源已损坏",
+    "backupPostsDamaged": "备份中的文章已损坏",
+    "notOpml": "该文件不是有效的 OPML 文件",
+    "opmlEmpty": "该 OPML 文件中没有订阅"
+  },
+  "time": {
+    "nowShort": "现在",
+    "justNow": "刚刚",
+    "minutesShort_other": "{{count}}分钟",
+    "hoursShort_other": "{{count}}小时",
+    "daysShort_other": "{{count}}天",
+    "today": "今天",
+    "daysAgo_other": "{{count}}天前"
+  },
+  "topics": {
+    "sport": "体育",
+    "politics": "政治",
+    "business": "商业",
+    "entertainment": "娱乐",
+    "technology": "科技",
+    "science": "科学与健康"
+  },
+  "sizes": {
+    "s": "小",
+    "m": "默认",
+    "l": "大",
+    "xl": "特大",
+    "xxl": "超大",
+    "xxxl": "最大"
+  },
+  "lineHeights": {
+    "compact": "紧凑",
+    "default": "默认",
+    "relaxed": "宽松"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "图片",
+      "hint": "文章有图片时显示图片，否则显示订阅源的图标。"
+    },
+    "icon": {
+      "label": "订阅源图标",
+      "hint": "每篇文章都显示订阅源的图标，底色为其主色。"
+    },
+    "none": {
+      "label": "无",
+      "hint": "只显示文字：标题占满整个宽度。"
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "应用内",
+      "hint": "文章正文，采用 Driftpost 自己的版式。"
+    },
+    "tab": {
+      "label": "新标签页",
+      "hint": "在新的浏览器标签页中打开文章所在的网站。"
+    }
+  },
+  "fonts": {
+    "system": "系统",
+    "serif": "衬线",
+    "mono": "等宽"
+  },
+  "catalog": {
+    "categories": {
+      "news": "新闻",
+      "tech": "科技",
+      "security": "安全",
+      "programming": "编程",
+      "ai": "AI",
+      "science": "科学",
+      "business": "商业",
+      "sport": "体育",
+      "gaming": "游戏",
+      "design": "设计",
+      "culture": "文化",
+      "food": "美食",
+      "comics": "漫画"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC 的头条新闻",
+        "bBCNewsWorld": "BBC 的国际新闻",
+        "theGuardianWorld": "《卫报》的国际新闻",
+        "aBCTopStories": "澳大利亚 ABC 的头条新闻",
+        "aBCWorld": "ABC 的国际新闻",
+        "theConversationAU": "澳大利亚学者用自己的话解读新闻",
+        "theConversationUK": "英国学者用自己的话解读新闻",
+        "theConversationUS": "美国学者用自己的话解读新闻",
+        "nPRNews": "美国公共广播新闻",
+        "theNewYorkTimes": "首页报道",
+        "nYTWorld": "《纽约时报》的国际新闻",
+        "washingtonPostWorld": "《华盛顿邮报》的国际新闻",
+        "axios": "当日新闻的简短点评",
+        "proPublica": "调查性新闻",
+        "theAtlantic": "思想、政治与文化",
+        "theNewYorker": "报道、随笔与小说",
+        "vox": "新闻解读",
+        "deutscheWelle": "德国的国际广播机构",
+        "leMonde": "法国新闻，法语",
+        "timesOfIndia": "印度的头条新闻"
+      },
+      "tech": {
+        "theVerge": "科技、科学与文化",
+        "arsTechnica": "深度科技新闻",
+        "techCrunch": "创业公司与科技商业",
+        "wired": "科技如何改变世界",
+        "techmeme": "当天的科技头条",
+        "404Media": "独立科技新闻",
+        "mITTechnologyReview": "新兴技术",
+        "daringFireball": "苹果与科技评论",
+        "engadget": "数码产品与消费科技",
+        "9to5Mac": "苹果新闻",
+        "9to5Google": "Google 与安卓新闻",
+        "macRumors": "Mac 和 iPhone 的新闻与传闻",
+        "lifehacker": "高效做事的小技巧",
+        "hackerNews": "Hacker News 读者投票推荐的链接",
+        "slashdot": "极客的新闻",
+        "productHunt": "每天都有新产品"
+      },
+      "security": {
+        "krebsOnSecurity": "网络犯罪调查",
+        "schneierOnSecurity": "安全与隐私随笔",
+        "theHackerNews": "网络安全新闻",
+        "darkReading": "面向专业人士的安全资讯"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHub 的新闻",
+        "thePragmaticEngineer": "软件工程与技术职业",
+        "martinFowler": "软件设计与架构",
+        "simonWillison": "Python、数据与 AI 工具",
+        "codingHorror": "编程与人",
+        "smashingMagazine": "网页设计与开发",
+        "cSSTricks": "前端技巧与窍门",
+        "realPython": "Python 教程",
+        "dEVCommunity": "来自开发者的文章",
+        "theCloudflareBlog": "网络、安全与网络世界",
+        "kubernetes": "Kubernetes 项目的新闻"
+      },
+      "ai": {
+        "openAINews": "OpenAI 的公告",
+        "googleDeepMind": "Google DeepMind 的研究",
+        "huggingFaceBlog": "开放模型与工具",
+        "oneUsefulThing": "Ethan Mollick 谈如何使用 AI",
+        "importAI": "每周 AI 研究简报"
+      },
+      "science": {
+        "nASA": "NASA 的新闻",
+        "nature": "《自然》的研究与新闻",
+        "scientificAmerican": "人人都能读的科学",
+        "scienceDaily": "最新研究新闻",
+        "newScientist": "科学与技术新闻",
+        "scienceNews": "独立科学新闻",
+        "physOrg": "物理、太空等",
+        "nautilus": "与文化相连的科学",
+        "pewResearchCenter": "关于社会与趋势的数据"
+      },
+      "business": {
+        "wSJMarkets": "《华尔街日报》的市场新闻",
+        "theEconomistWorldThisWeek": "一周新闻简报",
+        "theEconomistFinance": "金融与经济",
+        "financialTimes": "国际商业新闻",
+        "cNBC": "头条新闻与分析",
+        "fastCompany": "商业、设计与创新",
+        "fortune": "商业新闻",
+        "sethSBlog": "关于营销和工作的每日短文",
+        "aBCBusiness": "ABC 的商业新闻"
+      },
+      "sport": {
+        "bBCSport": "BBC 的体育新闻",
+        "theGuardianFootball": "足球新闻与报道",
+        "theAthletic": "体育新闻报道",
+        "formula1": "最新 F1 新闻",
+        "yahooSports": "体育头条",
+        "aBCSport": "ABC 的体育新闻"
+      },
+      "gaming": {
+        "polygon": "游戏与娱乐",
+        "pCGamer": "PC 游戏新闻",
+        "iGN": "游戏新闻与评测",
+        "rockPaperShotgun": "PC 游戏",
+        "eurogamer": "游戏新闻与评测"
+      },
+      "design": {
+        "designMilk": "现代设计",
+        "colossal": "艺术与视觉文化",
+        "itSNiceThat": "创意作品",
+        "uXCollective": "UX 设计文章",
+        "dezeen": "建筑、室内与设计",
+        "designboom": "建筑、设计与艺术",
+        "creativeBloq": "艺术、设计与创意工具",
+        "creativeBoom": "平面设计、插画与创意职业",
+        "nielsenNormanGroup": "基于研究的 UX 建议",
+        "sidebar": "每天五个设计链接",
+        "codrops": "网页设计与创意编程",
+        "core77": "工业设计",
+        "abduzeedo": "设计灵感",
+        "yankoDesign": "产品设计",
+        "pRINT": "平面设计与视觉文化",
+        "typewolf": "字体与字体的实际应用",
+        "aListApart": "网页设计与内容，不定期更新"
+      },
+      "culture": {
+        "atlasObscura": "奇妙的地方与故事",
+        "openCulture": "免费的文化与教育",
+        "variety": "影视和音乐行业",
+        "pitchfork": "音乐新闻",
+        "aBCCulture": "ABC 的娱乐与文化"
+      },
+      "food": {
+        "bonAppTit": "食谱与美食故事",
+        "smittenKitchen": "家常烹饪",
+        "budgetBytes": "便宜又好吃的食谱",
+        "minimalistBaker": "简单的植物性食谱"
+      },
+      "comics": {
+        "xkcd": "浪漫、讽刺、数学与语言",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "荒诞的小漫画",
+        "existentialComics": "哲学笑话",
+        "pennyArcade": "游戏漫画",
+        "gunnerkriggCourt": "连载多年的奇幻故事",
+        "orderOfTheStick": "火柴人奇幻传奇"
+      }
+    }
+  },
+  "views": {
+    "all": "全部文章",
+    "today": "今天",
+    "yesterday": "昨天"
+  },
+  "calm": {
+    "0": "深呼吸，慢慢呼气。",
+    "1": "潮水可以等一等。",
+    "2": "看看窗外吧。",
+    "3": "起来活动活动腿脚。",
+    "4": "网络待会儿还在。",
+    "5": "不如泡杯茶。",
+    "6": "没什么需要追赶的。",
+    "7": "让眼睛休息一下。",
+    "8": "喝杯水吧。",
+    "9": "今天先到这里。",
+    "10": "到外面走走。",
+    "11": "平静就很好。",
+    "12": "把脚翘起来歇歇。",
+    "13": "安静也很好。",
+    "14": "让思绪随意漂流。"
+  }
+}

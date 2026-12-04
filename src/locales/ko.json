@@ -1,0 +1,632 @@
+{
+  "app": {
+    "markedRead_other": "글 {{count}}개를 읽음으로 표시했어요",
+    "undo": "실행 취소",
+    "newPosts_other": "새 글 {{count}}개",
+    "allCaughtUp": "모두 읽었어요",
+    "configure": "설정",
+    "discover": "찾아보기",
+    "allPosts": "모든 글",
+    "goToAllPosts": "Driftpost, 모든 글로 이동",
+    "close": "닫기",
+    "followSite": "사이트 구독",
+    "importOpml": "OPML 가져오기",
+    "menu": "메뉴",
+    "menuDescription": "내 피드, 찾아보기, 설정",
+    "openMenu": "메뉴 열기",
+    "updated": "{{time}}에 업데이트됨",
+    "markAllRead": "모두 읽음으로 표시",
+    "refreshFeeds": "피드 새로고침",
+    "refresh": "새로고침"
+  },
+  "sidebar": {
+    "feeds": "피드",
+    "allPosts": "모든 글",
+    "yesterday": "어제",
+    "today": "오늘",
+    "hideReadFeeds": "읽은 피드 숨기기",
+    "readFeeds_other": "피드 {{count}}개 읽음",
+    "empty": "위에서 사이트를 추가하면 읽기 시작할 수 있어요.",
+    "refreshFailed": "마지막 새로고침에 실패했어요",
+    "drag": {
+      "start": "{{title}} 이동 중",
+      "end": "{{title}} 이동 완료",
+      "cancel": "{{title}} 원래 자리 그대로예요"
+    }
+  },
+  "feedMenu": {
+    "options": "{{title}} 옵션",
+    "rename": "이름 바꾸기…",
+    "moveUp": "위로 이동",
+    "moveDown": "아래로 이동",
+    "unfollowMenu": "구독 취소…",
+    "cancel": "취소",
+    "unfollow": {
+      "title": "‘{{title}}’ 구독 취소할까요?",
+      "description": "이 피드의 글이 Driftpost에서 삭제돼요. 나중에 다시 구독할 수 있어요.",
+      "done": "{{title}} 구독 취소됨",
+      "confirm": "구독 취소"
+    },
+    "renameDialog": {
+      "title": "피드 이름 바꾸기",
+      "description": "Driftpost에서만 이름이 바뀌어요. 새로고침해도 이름은 그대로예요.",
+      "label": "피드 이름",
+      "save": "저장"
+    }
+  },
+  "addFeed": {
+    "following": "{{title}} 구독 중",
+    "show": "보기",
+    "error": "이 사이트를 구독하지 못했어요",
+    "placeholder": "웹사이트나 피드 주소",
+    "follow": "구독"
+  },
+  "welcome": {
+    "heading": "Driftpost에 오신 것을 환영해요",
+    "tagline": "블로그와 뉴스 사이트를 위한 차분한 리더예요.",
+    "points": {
+      "noAccount": {
+        "title": "계정도 로그인도 없어요",
+        "text": "가입할 것이 없어요. Driftpost를 열고 바로 읽기 시작하세요."
+      },
+      "noServer": {
+        "title": "서버에 저장되는 것은 없어요",
+        "text": "피드, 읽음 상태, 설정은 이 브라우저에만 남아요. 다른 누구도 볼 수 없어요."
+      },
+      "noAds": {
+        "title": "광고도, 추적도 없어요",
+        "text": "무엇을 읽는지 지켜보는 사람은 없고, 페이지도 무언가를 팔려고 하지 않아요."
+      },
+      "noAlgorithm": {
+        "title": "알고리즘이 없어요",
+        "text": "선택한 사이트의 글만 최신순으로 보여줘요. 순위를 매기거나, 띄우거나, 홍보하지 않아요."
+      },
+      "noAi": {
+        "title": "당신을 학습하는 AI가 없어요",
+        "text": "AI 에이전트가 없고, 읽은 내용을 학습하거나 프로필을 만드는 기능도 없어요."
+      },
+      "calm": {
+        "title": "차분한 읽기",
+        "text": "깔끔한 리더에서 전체 글을 읽고, 건너뛰고 싶은 주제와 단어를 거르는 필터를 쓸 수 있어요."
+      }
+    },
+    "discover": "구독할 피드 찾아보기",
+    "importOpml": "OPML 가져오기",
+    "restoreBackup": "Driftpost 백업 복원",
+    "openMenu": "또는 <menu>메뉴 열기</menu>를 눌러 웹사이트 주소를 붙여넣으세요."
+  },
+  "discover": {
+    "intro": "시작하기 좋은 인기 피드예요. 몇 개 구독해 보고, 언제든 다시 돌아와도 돼요.",
+    "search": "피드 검색",
+    "categories": "카테고리",
+    "all": "전체",
+    "noMatch": "‘{{query}}’에 맞는 피드가 없어요. 그래도 Driftpost 로고 옆 +를 누르고 주소를 붙여넣으면 어떤 사이트든 구독할 수 있어요.",
+    "following": "{{title}} 구독 중",
+    "show": "보기",
+    "alreadyFollow": "이미 {{title}} 구독 중이에요",
+    "followError": "{{title}} 구독하지 못했어요",
+    "showFeed": "{{title}} 보기",
+    "followFeed": "{{title}} 구독",
+    "followingBtn": "구독 중",
+    "follow": "구독"
+  },
+  "kofi": {
+    "heading": "Driftpost 잘 쓰고 계세요?",
+    "body": "무료이고 광고나 추적도 없어요. 지원하고 싶다면 아이스 커피 한 잔 사 주실 수 있어요.",
+    "buttonAlt": "Ko-fi에서 후원하기"
+  },
+  "endCard": {
+    "heading": "여기가 마지막 글이에요",
+    "in": "{{name}}에서",
+    "unreadHere_other": "아직 읽지 않은 글 {{count}}개가 목록 위쪽에 있어요.",
+    "caughtUpHere": "여기서는 모두 읽었어요.",
+    "nextTitle": "다음: {{title}} (→)",
+    "next": "다음: {{title}}",
+    "back": "목록으로 돌아가기"
+  },
+  "list": {
+    "empty": {
+      "today": "오늘 새 글은 아직 없어요. 피드가 업데이트되면 오늘 글이 하나씩 도착해요.",
+      "yesterday": "어제 글은 없어요.",
+      "default": "아직 아무것도 없어요. 피드가 업데이트되면 새 글이 도착해요."
+    },
+    "previewLabel": "목록에 있는 글 미리보기",
+    "unread": "안 읽음",
+    "caughtUp": "모두 읽었어요.",
+    "sample": {
+      "title": "밀물이 남긴 것",
+      "summary": "서두를 필요도, 따라잡을 것도 없어요. 커피 한 잔 준비하고 조용한 자리에서 파도의 속도에 맞춰 읽어 보세요."
+    }
+  },
+  "reader": {
+    "article": "글",
+    "backToList": "목록으로",
+    "previous": "이전 글",
+    "next": "다음 글",
+    "openOriginal": "원문 열기",
+    "close": "글 닫기",
+    "closeTooltip": "닫기 (Esc)",
+    "loadingFull": "전체 글을 불러오는 중…",
+    "fullFailed": "이 피드는 미리보기만 제공해요. 전체 글을 불러오지 못했어요.",
+    "readOnSite": "사이트에서 읽기",
+    "youtube": {
+      "watch": "YouTube에서 보기"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "‘{{word}}’ 필터가 이미 있어요",
+    "hiding": "제목에 ‘{{word}}’ 단어가 있는 글을 숨기는 중",
+    "undo": "실행 취소",
+    "toolbar": "필터 추가",
+    "add": "‘{{word}}’ 필터를 추가할까요?"
+  },
+  "postTags": {
+    "tags": "태그",
+    "topicDescription": "태그와 링크로 판단한 주제",
+    "hideOptions": "{{label}}: 숨기기 옵션",
+    "topic": "주제",
+    "feedTag": "피드의 태그",
+    "hideTopic": "{{label}} 글 모두 숨기기",
+    "hideTag": "‘{{label}}’ 태그가 붙은 글 숨기기",
+    "hidingTopic": "{{label}} 글 숨기는 중",
+    "changeAnytime": "언제든지 설정 → 필터에서 바꿀 수 있어요.",
+    "undo": "실행 취소",
+    "alreadyHidden": "‘{{tag}}’ 태그가 붙은 글은 이미 숨겨져 있어요",
+    "hidingTag": "‘{{tag}}’ 태그가 붙은 글 숨기는 중"
+  },
+  "settings": {
+    "nav": "설정",
+    "preview": "미리보기",
+    "custom": "사용자 설정",
+    "appearance": {
+      "title": "모양",
+      "theme": "테마",
+      "light": "밝게",
+      "dark": "어둡게",
+      "system": "시스템",
+      "textSize": {
+        "label": "글자 크기",
+        "hint": "Driftpost의 모든 글자에 적용돼요."
+      }
+    },
+    "articleList": {
+      "title": "글 목록",
+      "hideRead": {
+        "label": "읽은 글 숨기기",
+        "hint": "연 글은 다른 목록으로 바꾸기 전까지 계속 보여요."
+      },
+      "readOnScroll": {
+        "label": "스크롤해서 지나가면 읽음으로 표시",
+        "hint": "안 읽은 글은 화면 위로 스크롤되어 나가면 읽은 것으로 처리돼요."
+      },
+      "colorDots": {
+        "label": "안 읽은 점에 색 넣기",
+        "hint": "안 읽은 글 옆의 점이 피드 아이콘의 주된 색을 따라요."
+      },
+      "descriptions": {
+        "label": "설명 보기",
+        "hint": "목록에서 각 제목 아래에 보이는 짧은 글이에요."
+      },
+      "thumbnails": "썸네일"
+    },
+    "reading": {
+      "title": "읽기",
+      "openInApp": "앱에서 글 열기",
+      "hideSidebar": {
+        "label": "읽는 동안 사이드바 숨기기",
+        "hint": "글을 열면 목록과 글이 화면 전체를 써요. 피드는 메뉴에 있어요."
+      },
+      "loadPictures": {
+        "label": "사진 불러오기",
+        "hint": "글 속 사진은 사진을 올린 사이트에서 불러오므로, 그 사이트가 IP 주소를 볼 수 있어요."
+      },
+      "lineHeight": {
+        "label": "줄 간격",
+        "hint": "글 본문의 줄 사이 간격이에요.",
+        "custom": "사용자 지정 줄 간격"
+      },
+      "previewLabel": "글 본문 미리보기",
+      "sample": "늦은 오후가 되면 썰물이 천천히 빠져나가고, 모래는 매끄럽고 어둡게 가라앉아요. 갈매기들은 서두르지 않고 물가를 거닐고, 빛은 흰색에서 금빛으로 바뀌어요. 여기에는 따라잡을 것이 없고, 오직 다음 파도와 그다음 파도가 있을 뿐이에요."
+    },
+    "filters": {
+      "title": "필터",
+      "description": "숨긴 글은 어떤 목록에도 보이지 않고, 안 읽은 글로도 세지 않아요.",
+      "topics": {
+        "label": "주제",
+        "hint": "피드가 글에 붙인 태그와 링크 속 단서(예: /sport/)로 판단해요. 이런 단서가 없는 글은 아직 분류되지 않아요.",
+        "group": "숨길 주제",
+        "hide": "{{topic}} 숨기기"
+      },
+      "tags": {
+        "label": "태그",
+        "hint": "피드에서 이 태그가 붙은 글은 숨겨져요. 글의 태그를 클릭하면 더 추가할 수 있어요.",
+        "list": "숨긴 태그",
+        "show": "{{tag}} 태그가 붙은 글 다시 보기"
+      },
+      "words": {
+        "label": "제목의 단어",
+        "hint": "단어 전체만 일치하며, 대소문자는 구분하지 않아요.",
+        "placeholder": "단어 추가, 예: 암호화폐",
+        "inputLabel": "걸러낼 키워드",
+        "add": "추가",
+        "exists": "‘{{word}}’ 필터가 이미 있어요.",
+        "list": "필터된 단어",
+        "remove": "{{word}} 삭제",
+        "none": "아직 필터가 없어요."
+      }
+    },
+    "importExport": {
+      "title": "피드 가져오기 및 내보내기",
+      "description": "OPML 파일로 구독 목록을 Driftpost와 다른 피드 리더 사이에서 옮길 수 있어요. 피드만 함께 옮겨지며, 글과 설정은 옮겨지지 않아요."
+    },
+    "backup": {
+      "title": "백업 및 복원",
+      "description": "피드, 모든 글과 읽음 상태, 설정, 필터를 파일 하나에 담아요. Driftpost는 데이터를 이 브라우저에만 보관하므로, 백업은 데이터를 옮기거나 안전하게 보관하는 방법이에요.",
+      "reminder": {
+        "label": "백업하라고 알려주기",
+        "hint": "30일마다 Driftpost가 백업 파일 다운로드를 제안해요."
+      }
+    },
+    "privacy": {
+      "title": "개인정보",
+      "note": "계정, 광고, 추적이 없어요. 피드, 글, 읽음 상태, 설정은 이 브라우저에만 저장되며 다른 누구도 볼 수 없어요.",
+      "link": "개인정보 자세히 보기"
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "피드가 어디에 보관되는지, 브라우저 데이터를 지우면 어떻게 되는지, Driftpost를 앱으로 설치하는 방법 등을 안내해요.",
+      "link": "FAQ 읽기"
+    },
+    "about": {
+      "title": "정보",
+      "intro": "Driftpost {{version}}. MIT 라이선스의 무료 오픈소스예요. <repo>GitHub</repo>",
+      "contact": "질문이나 의견은 <mail>driftpost_app@pm.me</mail>로 보내 주시거나 <issues>이슈를 등록</issues>해 주세요."
+    }
+  },
+  "fontPicker": {
+    "label": "글꼴",
+    "hint": "Google Fonts는 Google에서 불러오며, 이때 Google이 IP 주소를 확인해요. 기본 제공 글꼴은 어디에도 연결하지 않아요.",
+    "builtIn": "기본 제공",
+    "anotherGoogleFont": "다른 Google 글꼴…",
+    "placeholder": "글꼴 이름, 예: Lora",
+    "familyLabel": "Google Fonts 글꼴 이름",
+    "useFont": "글꼴 사용",
+    "cancel": "취소",
+    "try": "예시:",
+    "browse": "또는 <site>fonts.google.com</site>에서 둘러보기",
+    "toast": {
+      "set": "글꼴 설정: {{font}}",
+      "notFound": "Google Fonts에서 ‘{{font}}’ 글꼴을 찾지 못했어요. fonts.google.com에서 철자를 확인해 보세요."
+    }
+  },
+  "backup": {
+    "download": "백업 다운로드",
+    "restore": "백업에서 복원",
+    "lastBackup": "마지막 백업: <time>{{when}}</time>",
+    "lastBackupNever": "마지막 백업: 없음",
+    "toast": {
+      "downloaded": "백업을 다운로드했어요",
+      "downloadFailed": "백업을 만들지 못했어요",
+      "readFailed": "이 파일을 읽지 못했어요",
+      "restored": "백업을 복원했어요",
+      "restoreFailed": "백업을 복원하지 못했어요. 아무것도 바뀌지 않았어요."
+    },
+    "confirm": {
+      "title": "이 백업으로 모두 바꿀까요?",
+      "description": "{{summary}}. 이 브라우저의 현재 피드, 글, 읽음 상태, 설정이 백업 내용으로 바뀌어요. 지금 상태를 남기고 싶다면 먼저 백업을 다운로드하세요.",
+      "cancel": "취소",
+      "action": "바꾸고 복원"
+    }
+  },
+  "opml": {
+    "import": "OPML 가져오기",
+    "export": "OPML 내보내기",
+    "toast": {
+      "noFeeds": "아직 구독 중인 피드가 없어요",
+      "exported_other": "피드 {{count}}개를 내보냈어요",
+      "tooLarge": "이 파일은 OPML 파일로 보기에는 너무 커요",
+      "reading": "구독 목록을 읽는 중…",
+      "fetching": "피드를 가져오는 중… {{done}}/{{total}}",
+      "failed": "가져오지 못했어요"
+    },
+    "summary": {
+      "allFollowed": "이 파일의 피드는 이미 모두 구독 중이에요",
+      "nothing": "가져올 것이 없어요",
+      "imported_other": "피드 {{count}}개를 가져왔어요",
+      "alreadyFollowed": "이미 구독 중인 피드 {{count}}개",
+      "failed": "{{count}}개는 지금 불러올 수 없어요"
+    },
+    "duplicateNote": "건너뜀, 이미 구독 중: {{shown}}",
+    "duplicateNoteMore": "건너뜀, 이미 구독 중: {{shown}} 외 {{count}}개"
+  },
+  "deleteData": {
+    "button": "모든 데이터 삭제",
+    "summary": "이 브라우저에서 피드, 글, 읽음 상태, 설정, 필터를 삭제해요.",
+    "toast": {
+      "failed": "모두 삭제하지 못했어요",
+      "failedHint": "다른 Driftpost 탭을 닫고 다시 시도해 주세요."
+    },
+    "confirm": {
+      "title": "모든 데이터를 삭제할까요?",
+      "description": "Driftpost가 이 브라우저에 보관하는 모든 것이 삭제돼요. 피드, 글, 읽음 상태, 설정, 필터가 모두 포함돼요. 되돌릴 수 없으니, 나중에 필요할 수도 있다면 먼저 백업을 다운로드하세요.",
+      "cancel": "취소",
+      "action": "모두 삭제"
+    }
+  },
+  "backupReminder": {
+    "title": "백업할 시간이에요",
+    "descriptionSince_other": "마지막 백업은 {{count}}일 전이에요. 이 브라우저의 데이터가 지워질 경우를 대비해 피드, 읽음 상태, 설정을 한 파일로 다운로드하세요.",
+    "descriptionFirst": "Driftpost는 모든 것을 이 브라우저에만 보관해요. 데이터가 지워질 경우를 대비해 피드, 읽음 상태, 설정을 한 파일로 다운로드하세요.",
+    "download": "다운로드",
+    "later": "나중에"
+  },
+  "errors": {
+    "offline": "오프라인인 것 같아요",
+    "requestFailed": "요청에 실패했어요 ({{status}})",
+    "notFound": "그 주소에서 아무것도 찾지 못했어요. 주소가 맞는지 확인해 주세요 ({{status}})",
+    "noSuchSite": "그 주소에서 사이트를 찾지 못했어요. 주소가 맞는지 확인해 주세요",
+    "siteBlocked": "이 사이트는 Driftpost 같은 피드 리더를 막고 있어서 여기서 읽을 수 없어요 ({{status}})",
+    "siteBusy": "사이트가 요청을 너무 많이 거절하고 있어요. 나중에 다시 시도해 주세요 ({{status}})",
+    "siteDown": "사이트가 지금 제대로 작동하지 않아요. 나중에 다시 시도해 주세요 ({{status}})",
+    "siteError": "사이트가 오류로 응답했어요 ({{status}})",
+    "enterAddress": "웹사이트나 피드 주소를 입력해 주세요",
+    "badAddress": "웹 주소처럼 보이지 않아요",
+    "noFeedFound": "그 사이트에서 피드를 찾지 못했어요",
+    "alreadyFollowing": "이미 {{title}} 구독 중이에요",
+    "feedNeedsName": "피드에 이름을 붙여 주세요",
+    "noFeedsInFile": "그 파일에서 피드를 찾지 못했어요",
+    "refreshFailed": "새로고침에 실패했어요",
+    "loadFailed": "이 피드를 불러오지 못했어요",
+    "notAFeed": "피드처럼 보이지 않아요",
+    "notABackup": "Driftpost 백업 파일이 아니에요",
+    "backupNewer": "이 백업은 더 최신 버전의 Driftpost에서 만들어졌어요. 페이지를 새로고침하고 다시 시도해 주세요.",
+    "backupFeedsDamaged": "백업의 피드가 손상됐어요",
+    "backupPostsDamaged": "백업의 글이 손상됐어요",
+    "notOpml": "올바른 OPML 파일이 아니에요",
+    "opmlEmpty": "그 OPML 파일에는 구독 목록이 없어요"
+  },
+  "time": {
+    "nowShort": "지금",
+    "justNow": "방금",
+    "minutesShort_other": "{{count}}분",
+    "hoursShort_other": "{{count}}시간",
+    "daysShort_other": "{{count}}일",
+    "today": "오늘",
+    "daysAgo_other": "{{count}}일 전"
+  },
+  "topics": {
+    "sport": "스포츠",
+    "politics": "정치",
+    "business": "비즈니스",
+    "entertainment": "엔터테인먼트",
+    "technology": "기술",
+    "science": "과학 및 건강"
+  },
+  "sizes": {
+    "s": "작게",
+    "m": "기본",
+    "l": "크게",
+    "xl": "아주 크게",
+    "xxl": "매우 크게",
+    "xxxl": "가장 크게"
+  },
+  "lineHeights": {
+    "compact": "좁게",
+    "default": "기본",
+    "relaxed": "넓게"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "이미지",
+      "hint": "글에 사진이 있으면 그 사진을, 없으면 피드 아이콘을 보여줘요."
+    },
+    "icon": {
+      "label": "피드 아이콘",
+      "hint": "모든 글에 피드 아이콘을 자기 색깔의 타일로 보여줘요."
+    },
+    "none": {
+      "label": "없음",
+      "hint": "텍스트만 보여줘요. 제목이 전체 너비를 써요."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "앱 안에서",
+      "hint": "Driftpost 자체 레이아웃으로 글 본문을 보여줘요."
+    },
+    "tab": {
+      "label": "새 탭",
+      "hint": "글이 있는 웹사이트를 새 브라우저 탭에서 열어요."
+    }
+  },
+  "fonts": {
+    "system": "시스템",
+    "serif": "세리프",
+    "mono": "모노"
+  },
+  "catalog": {
+    "categories": {
+      "news": "뉴스",
+      "tech": "기술",
+      "security": "보안",
+      "programming": "프로그래밍",
+      "ai": "AI",
+      "science": "과학",
+      "business": "비즈니스",
+      "sport": "스포츠",
+      "gaming": "게임",
+      "design": "디자인",
+      "culture": "문화",
+      "food": "음식",
+      "comics": "만화"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC의 주요 뉴스",
+        "bBCNewsWorld": "BBC의 세계 뉴스",
+        "theGuardianWorld": "The Guardian의 세계 뉴스",
+        "aBCTopStories": "호주 ABC의 주요 뉴스",
+        "aBCWorld": "ABC의 세계 뉴스",
+        "theConversationAU": "호주 학자들이 자신의 말로 풀어 주는 뉴스",
+        "theConversationUK": "영국 학자들이 자신의 말로 풀어 주는 뉴스",
+        "theConversationUS": "미국 학자들이 자신의 말로 풀어 주는 뉴스",
+        "nPRNews": "미국 공영 라디오 뉴스",
+        "theNewYorkTimes": "홈 페이지 기사",
+        "nYTWorld": "뉴욕타임스의 세계 뉴스",
+        "washingtonPostWorld": "워싱턴 포스트의 세계 뉴스",
+        "axios": "그날의 뉴스를 짧게 정리",
+        "proPublica": "탐사 보도",
+        "theAtlantic": "아이디어, 정치, 문화",
+        "theNewYorker": "취재, 에세이, 소설",
+        "vox": "쉽게 풀어 쓴 뉴스",
+        "deutscheWelle": "독일의 국제 방송",
+        "leMonde": "프랑스어로 전하는 프랑스 뉴스",
+        "timesOfIndia": "인도의 주요 뉴스"
+      },
+      "tech": {
+        "theVerge": "기술, 과학, 문화",
+        "arsTechnica": "심층 기술 뉴스",
+        "techCrunch": "스타트업과 기술 비즈니스",
+        "wired": "기술이 세상을 바꾸는 방식",
+        "techmeme": "그날의 주요 기술 뉴스",
+        "404Media": "독립 기술 저널리즘",
+        "mITTechnologyReview": "떠오르는 기술",
+        "daringFireball": "Apple과 기술 칼럼",
+        "engadget": "가젯과 소비자 기술",
+        "9to5Mac": "Apple 뉴스",
+        "9to5Google": "Google과 Android 뉴스",
+        "macRumors": "Mac과 iPhone 뉴스 및 소문",
+        "lifehacker": "일을 해내는 요령",
+        "hackerNews": "Hacker News 독자들이 추천한 링크",
+        "slashdot": "괴짜들을 위한 뉴스",
+        "productHunt": "매일 나오는 새 제품"
+      },
+      "security": {
+        "krebsOnSecurity": "사이버 범죄 취재",
+        "schneierOnSecurity": "보안과 개인정보 에세이",
+        "theHackerNews": "사이버 보안 뉴스",
+        "darkReading": "전문가를 위한 보안"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHub 소식",
+        "thePragmaticEngineer": "소프트웨어 엔지니어링과 기술 커리어",
+        "martinFowler": "소프트웨어 설계와 아키텍처",
+        "simonWillison": "Python, 데이터, AI 도구",
+        "codingHorror": "프로그래밍과 사람",
+        "smashingMagazine": "웹 디자인과 개발",
+        "cSSTricks": "프런트엔드 팁과 요령",
+        "realPython": "Python 튜토리얼",
+        "dEVCommunity": "개발자들이 올리는 글",
+        "theCloudflareBlog": "네트워킹, 보안, 웹",
+        "kubernetes": "Kubernetes 프로젝트 소식"
+      },
+      "ai": {
+        "openAINews": "OpenAI의 발표",
+        "googleDeepMind": "Google DeepMind의 연구",
+        "huggingFaceBlog": "오픈 모델과 도구",
+        "oneUsefulThing": "AI 활용에 대한 Ethan Mollick의 글",
+        "importAI": "주간 AI 연구 뉴스레터"
+      },
+      "science": {
+        "nASA": "NASA 소식",
+        "nature": "Nature의 연구와 뉴스",
+        "scientificAmerican": "모두를 위한 과학",
+        "scienceDaily": "최신 연구 뉴스",
+        "newScientist": "과학과 기술 뉴스",
+        "scienceNews": "독립 과학 저널리즘",
+        "physOrg": "물리, 우주 등",
+        "nautilus": "문화와 이어진 과학",
+        "pewResearchCenter": "사회와 트렌드에 관한 데이터"
+      },
+      "business": {
+        "wSJMarkets": "월스트리트저널의 시장 뉴스",
+        "theEconomistWorldThisWeek": "이번 주 뉴스 요약",
+        "theEconomistFinance": "금융과 경제",
+        "financialTimes": "국제 비즈니스 뉴스",
+        "cNBC": "주요 뉴스와 분석",
+        "fastCompany": "비즈니스, 디자인, 혁신",
+        "fortune": "비즈니스 뉴스",
+        "sethSBlog": "마케팅과 일에 관한 짧은 매일 글",
+        "aBCBusiness": "ABC의 비즈니스 뉴스"
+      },
+      "sport": {
+        "bBCSport": "BBC 스포츠",
+        "theGuardianFootball": "축구 뉴스와 보도",
+        "theAthletic": "스포츠 저널리즘",
+        "formula1": "F1 최신 뉴스",
+        "yahooSports": "스포츠 헤드라인",
+        "aBCSport": "ABC 스포츠"
+      },
+      "gaming": {
+        "polygon": "게임과 엔터테인먼트",
+        "pCGamer": "PC 게임 뉴스",
+        "iGN": "게임 뉴스와 리뷰",
+        "rockPaperShotgun": "PC 게임",
+        "eurogamer": "게임 뉴스와 리뷰"
+      },
+      "design": {
+        "designMilk": "모던 디자인",
+        "colossal": "예술과 시각 문화",
+        "itSNiceThat": "창작 작업",
+        "uXCollective": "UX 디자인 글",
+        "dezeen": "건축, 인테리어, 디자인",
+        "designboom": "건축, 디자인, 예술",
+        "creativeBloq": "예술, 디자인, 창작 도구",
+        "creativeBoom": "그래픽 디자인, 일러스트, 창작 커리어",
+        "nielsenNormanGroup": "연구에 근거한 UX 조언",
+        "sidebar": "하루 디자인 링크 다섯 개",
+        "codrops": "웹 디자인과 크리에이티브 코딩",
+        "core77": "산업 디자인",
+        "abduzeedo": "디자인 영감",
+        "yankoDesign": "제품 디자인",
+        "pRINT": "그래픽 디자인과 시각 문화",
+        "typewolf": "실제로 쓰이는 글꼴과 타이포그래피",
+        "aListApart": "웹 디자인과 콘텐츠, 그리고 지난 이야기"
+      },
+      "culture": {
+        "atlasObscura": "신기한 장소와 이야기",
+        "openCulture": "무료 문화와 교육",
+        "variety": "영화, TV, 음악 산업",
+        "pitchfork": "음악 뉴스",
+        "aBCCulture": "ABC의 엔터테인먼트와 문화"
+      },
+      "food": {
+        "bonAppTit": "레시피와 음식 이야기",
+        "smittenKitchen": "집밥",
+        "budgetBytes": "저렴하고 맛있는 레시피",
+        "minimalistBaker": "간단한 식물성 레시피"
+      },
+      "comics": {
+        "xkcd": "로맨스, 비꼼, 수학, 언어",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "엉뚱한 짧은 만화",
+        "existentialComics": "철학 농담",
+        "pennyArcade": "게임 만화",
+        "gunnerkriggCourt": "오랫동안 이어진 판타지 이야기",
+        "orderOfTheStick": "판타지 막대 인간 대서사시"
+      }
+    }
+  },
+  "views": {
+    "all": "모든 글",
+    "today": "오늘",
+    "yesterday": "어제"
+  },
+  "calm": {
+    "0": "숨을 들이마시고, 내쉬세요.",
+    "1": "파도는 기다려 줄 수 있어요.",
+    "2": "창밖을 바라볼 시간이에요.",
+    "3": "일어나서 다리를 쭉 펴 보세요.",
+    "4": "인터넷은 나중에도 그대로 있을 거예요.",
+    "5": "차 한 잔 마셔 볼까요?",
+    "6": "쫓아갈 것은 없어요.",
+    "7": "눈을 쉬게 해 주세요.",
+    "8": "물 한 잔 드세요.",
+    "9": "지금은 이만하면 충분해요.",
+    "10": "밖에 나가 보세요.",
+    "11": "차분한 것도 괜찮아요.",
+    "12": "발을 뻗고 편히 쉬세요.",
+    "13": "조용한 것도 좋아요.",
+    "14": "생각이 흘러가도록 두세요."
+  }
+}

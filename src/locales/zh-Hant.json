@@ -1,0 +1,632 @@
+{
+  "app": {
+    "markedRead_other": "已將 {{count}} 篇文章標為已讀",
+    "undo": "復原",
+    "newPosts_other": "{{count}} 篇新文章",
+    "allCaughtUp": "你已經全部看完了",
+    "configure": "設定",
+    "discover": "探索",
+    "allPosts": "所有文章",
+    "goToAllPosts": "Driftpost，前往所有文章",
+    "close": "關閉",
+    "followSite": "追蹤網站",
+    "importOpml": "匯入 OPML",
+    "menu": "選單",
+    "menuDescription": "你的訂閱來源、探索與設定",
+    "openMenu": "開啟選單",
+    "updated": "更新於 {{time}}",
+    "markAllRead": "全部標為已讀",
+    "refreshFeeds": "重新整理訂閱來源",
+    "refresh": "重新整理"
+  },
+  "sidebar": {
+    "feeds": "訂閱來源",
+    "allPosts": "所有文章",
+    "yesterday": "昨天",
+    "today": "今天",
+    "hideReadFeeds": "隱藏已讀的訂閱來源",
+    "readFeeds_other": "{{count}} 個訂閱來源已全部讀完",
+    "empty": "在上方新增網站，開始閱讀吧。",
+    "refreshFailed": "上次重新整理失敗",
+    "drag": {
+      "start": "正在移動 {{title}}",
+      "end": "已移動 {{title}}",
+      "cancel": "{{title}} 維持原位"
+    }
+  },
+  "feedMenu": {
+    "options": "{{title}} 的選項",
+    "rename": "重新命名…",
+    "moveUp": "上移",
+    "moveDown": "下移",
+    "unfollowMenu": "取消追蹤…",
+    "cancel": "取消",
+    "unfollow": {
+      "title": "要取消追蹤 {{title}} 嗎？",
+      "description": "它的文章會從 Driftpost 移除。之後仍可以再次追蹤。",
+      "done": "已取消追蹤 {{title}}",
+      "confirm": "取消追蹤"
+    },
+    "renameDialog": {
+      "title": "重新命名訂閱來源",
+      "description": "只會更改 Driftpost 中的名稱。重新整理時會保留你設定的名稱。",
+      "label": "訂閱來源名稱",
+      "save": "儲存"
+    }
+  },
+  "addFeed": {
+    "following": "已追蹤 {{title}}",
+    "show": "顯示",
+    "error": "無法追蹤該網站",
+    "placeholder": "網站或訂閱網址",
+    "follow": "追蹤"
+  },
+  "welcome": {
+    "heading": "歡迎使用 Driftpost",
+    "tagline": "一款平靜的部落格與新聞網站閱讀器。",
+    "points": {
+      "noAccount": {
+        "title": "不需要帳號，也不用登入",
+        "text": "不需要註冊。打開 Driftpost 就能開始閱讀。"
+      },
+      "noServer": {
+        "title": "不會儲存在伺服器上",
+        "text": "你的訂閱來源、已讀狀態與設定只會留在這個瀏覽器中，其他人無法看到。"
+      },
+      "noAds": {
+        "title": "沒有廣告，也沒有追蹤",
+        "text": "沒有人會監看你讀了什麼，頁面上也不會有任何東西想向你推銷。"
+      },
+      "noAlgorithm": {
+        "title": "沒有演算法",
+        "text": "只會依時間由新到舊，顯示你選擇的網站文章。不會有任何排序、加權或推廣。"
+      },
+      "noAi": {
+        "title": "沒有從你身上學習的 AI",
+        "text": "沒有 AI 代理，也不會從你的閱讀內容學習，或建立你的個人檔案。"
+      },
+      "calm": {
+        "title": "平靜閱讀",
+        "text": "在乾淨的閱讀版面中看完整文章，還能篩選你不想看的主題與字詞。"
+      }
+    },
+    "discover": "探索可追蹤的訂閱來源",
+    "importOpml": "匯入 OPML",
+    "restoreBackup": "還原 Driftpost 備份",
+    "openMenu": "或<menu>開啟選單</menu>，貼上任何網站的網址。"
+  },
+  "discover": {
+    "intro": "熱門訂閱來源，幫你快速開始。追蹤幾個，之後隨時回來看看。",
+    "search": "搜尋訂閱來源",
+    "categories": "分類",
+    "all": "全部",
+    "noMatch": "沒有符合「{{query}}」的訂閱來源。你仍可以追蹤任何網站：按下 Driftpost 標誌旁的 +，然後貼上網址。",
+    "following": "已追蹤 {{title}}",
+    "show": "顯示",
+    "alreadyFollow": "你已經追蹤 {{title}}",
+    "followError": "無法追蹤 {{title}}",
+    "showFeed": "顯示 {{title}}",
+    "followFeed": "追蹤 {{title}}",
+    "followingBtn": "追蹤中",
+    "follow": "追蹤"
+  },
+  "kofi": {
+    "heading": "喜歡 Driftpost 嗎？",
+    "body": "它免費使用，沒有廣告，也沒有追蹤。如果你想支持它，可以請我喝一杯冰咖啡。",
+    "buttonAlt": "在 Ko-fi 支持我"
+  },
+  "endCard": {
+    "heading": "這是最後一篇文章",
+    "in": "來自 {{name}}",
+    "unreadHere_other": "還有 {{count}} 篇未讀文章在列表上方。",
+    "caughtUpHere": "這裡的內容你已全部看完了。",
+    "nextTitle": "下一篇：{{title}} (→)",
+    "next": "下一篇：{{title}}",
+    "back": "回到列表"
+  },
+  "list": {
+    "empty": {
+      "today": "今天還沒有新內容。訂閱來源更新時，今天的文章會陸續出現。",
+      "yesterday": "昨天沒有文章。",
+      "default": "這裡還沒有內容。訂閱來源更新時，新文章會陸續出現。"
+    },
+    "previewLabel": "列表中文章的預覽",
+    "unread": "未讀",
+    "caughtUp": "你已經全部看完了。",
+    "sample": {
+      "title": "潮水留下的東西",
+      "summary": "不急，也不用追趕任何東西。泡杯咖啡，找個安靜的位置，依照海浪的節奏閱讀吧。"
+    }
+  },
+  "reader": {
+    "article": "文章",
+    "backToList": "返回列表",
+    "previous": "上一篇文章",
+    "next": "下一篇文章",
+    "openOriginal": "開啟原文",
+    "close": "關閉文章",
+    "closeTooltip": "關閉 (Esc)",
+    "loadingFull": "正在載入完整文章…",
+    "fullFailed": "這個訂閱來源只提供摘要，無法載入完整文章。",
+    "readOnSite": "前往網站閱讀",
+    "youtube": {
+      "watch": "在 YouTube 上觀看"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "「{{word}}」已在你的篩選中",
+    "hiding": "正在隱藏標題含「{{word}}」的文章",
+    "undo": "復原",
+    "toolbar": "新增篩選",
+    "add": "要新增篩選「{{word}}」嗎？"
+  },
+  "postTags": {
+    "tags": "標籤",
+    "topicDescription": "主題，根據標籤與連結判斷",
+    "hideOptions": "{{label}}：隱藏選項",
+    "topic": "主題",
+    "feedTag": "訂閱來源的標籤",
+    "hideTopic": "隱藏所有{{label}}文章",
+    "hideTag": "隱藏標有「{{label}}」的文章",
+    "hidingTopic": "正在隱藏{{label}}文章",
+    "changeAnytime": "隨時可以在「設定」→「篩選」中變更。",
+    "undo": "復原",
+    "alreadyHidden": "標有「{{tag}}」的文章已隱藏",
+    "hidingTag": "正在隱藏標有「{{tag}}」的文章"
+  },
+  "settings": {
+    "nav": "設定",
+    "preview": "預覽",
+    "custom": "自訂",
+    "appearance": {
+      "title": "外觀",
+      "theme": "配色",
+      "light": "淺色",
+      "dark": "深色",
+      "system": "跟隨系統",
+      "textSize": {
+        "label": "文字大小",
+        "hint": "套用於 Driftpost 中的所有文字。"
+      }
+    },
+    "articleList": {
+      "title": "文章列表",
+      "hideRead": {
+        "label": "隱藏已讀文章",
+        "hint": "你打開過的文章會保持可見，直到你切換到其他列表。"
+      },
+      "readOnScroll": {
+        "label": "捲過時標為已讀",
+        "hint": "未讀文章向上捲出畫面後，就會視為已讀。"
+      },
+      "colorDots": {
+        "label": "為未讀圓點上色",
+        "hint": "未讀文章旁的圓點，會使用訂閱來源圖示的主要顏色。"
+      },
+      "descriptions": {
+        "label": "顯示摘要",
+        "hint": "列表中每則標題下方的簡短文字。"
+      },
+      "thumbnails": "縮圖"
+    },
+    "reading": {
+      "title": "閱讀",
+      "openInApp": "在應用程式內開啟文章",
+      "hideSidebar": {
+        "label": "閱讀時隱藏側邊欄",
+        "hint": "開啟文章時，列表與文章會佔滿整個畫面。你的訂閱來源可在選單中找到。"
+      },
+      "loadPictures": {
+        "label": "載入圖片",
+        "hint": "文章中的圖片會從發布它們的網站載入，因此那些網站會看到你的 IP 位址。"
+      },
+      "lineHeight": {
+        "label": "行距",
+        "hint": "文章內文的行與行之間的距離。",
+        "custom": "自訂行距"
+      },
+      "previewLabel": "文章內文預覽",
+      "sample": "退潮的速度很慢，傍晚時分，沙灘變得平滑而深暗。海鷗不慌不忙地走在水邊，光線從白色慢慢轉為金黃。這裡沒有什麼需要趕上的，只有下一道浪，還有再下一道。"
+    },
+    "filters": {
+      "title": "篩選",
+      "description": "被隱藏的文章不會出現在任何列表中，也不會計入未讀。",
+      "topics": {
+        "label": "主題",
+        "hint": "根據訂閱來源提供的標籤，以及連結中的字詞（例如 /sport/）判斷。沒有這些線索的文章目前尚未分類。",
+        "group": "要隱藏的主題",
+        "hide": "隱藏{{topic}}"
+      },
+      "tags": {
+        "label": "標籤",
+        "hint": "訂閱來源中帶有這些標籤的文章會被隱藏。在文章上點選標籤即可新增更多。",
+        "list": "已隱藏的標籤",
+        "show": "重新顯示標有 {{tag}} 的文章"
+      },
+      "words": {
+        "label": "標題中的字詞",
+        "hint": "只比對完整字詞，不分大小寫。",
+        "placeholder": "新增字詞，例如 crypto",
+        "inputLabel": "要過濾掉的關鍵字",
+        "add": "新增",
+        "exists": "「{{word}}」已在你的篩選中。",
+        "list": "已篩選的字詞",
+        "remove": "移除 {{word}}",
+        "none": "還沒有篩選。"
+      }
+    },
+    "importExport": {
+      "title": "匯入與匯出訂閱來源",
+      "description": "透過 OPML 檔案，在 Driftpost 與其他訂閱閱讀器之間搬移你的訂閱。只會包含訂閱來源，不包含文章或設定。"
+    },
+    "backup": {
+      "title": "備份與還原",
+      "description": "所有內容都放在一個檔案中：你的訂閱來源、每篇文章及其已讀狀態、你的設定與篩選。Driftpost 只會把資料保存在這個瀏覽器中，因此備份是搬移或保存資料的方式。",
+      "reminder": {
+        "label": "提醒我備份",
+        "hint": "每 30 天，Driftpost 會請你下載一次備份。"
+      }
+    },
+    "privacy": {
+      "title": "隱私",
+      "note": "沒有帳號、廣告或追蹤。你的訂閱來源、文章、已讀狀態與設定只會儲存在這個瀏覽器中，其他人無法看到。",
+      "link": "隱私詳情"
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "說明你的訂閱來源保存在哪裡、清除瀏覽資料會發生什麼事、如何將 Driftpost 安裝為應用程式，以及更多內容。",
+      "link": "閱讀常見問題"
+    },
+    "about": {
+      "title": "關於",
+      "intro": "Driftpost {{version}}。免費且開放原始碼，採用 MIT 授權。<repo>GitHub</repo>",
+      "contact": "如有問題或意見，歡迎聯絡 <mail>driftpost_app@pm.me</mail>，或<issues>提交問題回報</issues>。"
+    }
+  },
+  "fontPicker": {
+    "label": "字型",
+    "hint": "Google Fonts 字型會從 Google 載入，因此 Google 會看到你的 IP 位址。內建字型則不會連線到任何地方。",
+    "builtIn": "內建",
+    "anotherGoogleFont": "其他 Google 字型…",
+    "placeholder": "字型名稱，例如 Lora",
+    "familyLabel": "Google Fonts 字型家族名稱",
+    "useFont": "使用此字型",
+    "cancel": "取消",
+    "try": "試試看：",
+    "browse": "或瀏覽 <site>fonts.google.com</site>",
+    "toast": {
+      "set": "字型已設為 {{font}}",
+      "notFound": "在 Google Fonts 中找不到「{{font}}」。請到 fonts.google.com 確認拼字。"
+    }
+  },
+  "backup": {
+    "download": "下載備份",
+    "restore": "從備份還原",
+    "lastBackup": "上次備份：<time>{{when}}</time>",
+    "lastBackupNever": "上次備份：從未備份",
+    "toast": {
+      "downloaded": "備份已下載",
+      "downloadFailed": "無法建立備份",
+      "readFailed": "無法讀取該檔案",
+      "restored": "備份已還原",
+      "restoreFailed": "無法還原備份。沒有任何內容被更改。"
+    },
+    "confirm": {
+      "title": "要用這份備份取代所有資料嗎？",
+      "description": "{{summary}}。此瀏覽器中目前的訂閱來源、文章、已讀狀態與設定，都會被備份中的內容取代。如果想保留它們，請先下載備份。",
+      "cancel": "取消",
+      "action": "取代並還原"
+    }
+  },
+  "opml": {
+    "import": "匯入 OPML",
+    "export": "匯出 OPML",
+    "toast": {
+      "noFeeds": "你還沒有追蹤任何訂閱來源",
+      "exported_other": "已匯出 {{count}} 個訂閱來源",
+      "tooLarge": "該檔案太大，不像是 OPML 檔案",
+      "reading": "正在讀取訂閱清單…",
+      "fetching": "正在擷取訂閱來源… {{done}} / {{total}}",
+      "failed": "匯入失敗"
+    },
+    "summary": {
+      "allFollowed": "該檔案中的所有訂閱來源你都已追蹤",
+      "nothing": "沒有可匯入的內容",
+      "imported_other": "已匯入 {{count}} 個訂閱來源",
+      "alreadyFollowed": "{{count}} 個已追蹤",
+      "failed": "{{count}} 個目前無法載入"
+    },
+    "duplicateNote": "已略過，你已追蹤：{{shown}}",
+    "duplicateNoteMore": "已略過，你已追蹤：{{shown}}，以及另外 {{count}} 個"
+  },
+  "deleteData": {
+    "button": "刪除所有資料",
+    "summary": "從這個瀏覽器中移除你的訂閱來源、文章、已讀狀態、設定與篩選。",
+    "toast": {
+      "failed": "無法刪除全部資料",
+      "failedHint": "請關閉其他 Driftpost 分頁後再試一次。"
+    },
+    "confirm": {
+      "title": "要刪除所有資料嗎？",
+      "description": "Driftpost 保存在這個瀏覽器中的所有內容都會被刪除：你的訂閱來源、文章、已讀狀態、設定與篩選。此操作無法復原，如果之後可能還需要，請先下載備份。",
+      "cancel": "取消",
+      "action": "全部刪除"
+    }
+  },
+  "backupReminder": {
+    "title": "該備份了",
+    "descriptionSince_other": "你上次備份是 {{count}} 天前。請將你的訂閱來源、已讀狀態與設定下載成一個檔案，以防此瀏覽器的資料被清除。",
+    "descriptionFirst": "Driftpost 只會把所有內容保存在這個瀏覽器中。請將你的訂閱來源、已讀狀態與設定下載成一個檔案，以防資料被清除。",
+    "download": "下載",
+    "later": "稍後再說"
+  },
+  "errors": {
+    "offline": "你似乎離線了",
+    "requestFailed": "請求失敗（{{status}}）",
+    "notFound": "該網址找不到任何內容。請確認網址正確（{{status}}）",
+    "noSuchSite": "該網址找不到網站。請確認網址正確",
+    "siteBlocked": "此網站會阻擋 Driftpost 等訂閱閱讀器，因此無法在這裡閱讀（{{status}}）",
+    "siteBusy": "網站目前收到太多請求，請稍後再試（{{status}}）",
+    "siteDown": "網站目前無法正常運作，請稍後再試（{{status}}）",
+    "siteError": "網站回傳了錯誤（{{status}}）",
+    "enterAddress": "請輸入網站或訂閱網址",
+    "badAddress": "這看起來不像網址",
+    "noFeedFound": "在該網站上找不到訂閱來源",
+    "alreadyFollowing": "你已經追蹤 {{title}}",
+    "feedNeedsName": "請為訂閱來源命名",
+    "noFeedsInFile": "該檔案中找不到訂閱來源",
+    "refreshFailed": "重新整理失敗",
+    "loadFailed": "無法載入此訂閱來源",
+    "notAFeed": "這看起來不是訂閱來源",
+    "notABackup": "該檔案不是 Driftpost 備份",
+    "backupNewer": "此備份來自較新版本的 Driftpost。請重新載入頁面後再試一次。",
+    "backupFeedsDamaged": "備份中的訂閱來源已損毀",
+    "backupPostsDamaged": "備份中的文章已損毀",
+    "notOpml": "該檔案不是有效的 OPML 檔案",
+    "opmlEmpty": "該 OPML 檔案中沒有任何訂閱"
+  },
+  "time": {
+    "nowShort": "現在",
+    "justNow": "剛剛",
+    "minutesShort_other": "{{count}} 分",
+    "hoursShort_other": "{{count}} 時",
+    "daysShort_other": "{{count}} 天",
+    "today": "今天",
+    "daysAgo_other": "{{count}} 天前"
+  },
+  "topics": {
+    "sport": "體育",
+    "politics": "政治",
+    "business": "商業",
+    "entertainment": "娛樂",
+    "technology": "科技",
+    "science": "科學與健康"
+  },
+  "sizes": {
+    "s": "小",
+    "m": "預設",
+    "l": "大",
+    "xl": "特大",
+    "xxl": "超大",
+    "xxxl": "最大"
+  },
+  "lineHeights": {
+    "compact": "緊湊",
+    "default": "預設",
+    "relaxed": "寬鬆"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "圖片",
+      "hint": "有的話顯示文章圖片，否則顯示訂閱來源的圖示。"
+    },
+    "icon": {
+      "label": "訂閱來源圖示",
+      "hint": "每篇文章都會以訂閱來源的顏色圖示作為小方塊顯示。"
+    },
+    "none": {
+      "label": "無",
+      "hint": "只顯示文字，標題會使用整個寬度。"
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "應用程式內",
+      "hint": "文章內文，以 Driftpost 自己的版面呈現。"
+    },
+    "tab": {
+      "label": "新分頁",
+      "hint": "在新的瀏覽器分頁中開啟文章所在的網站。"
+    }
+  },
+  "fonts": {
+    "system": "系統",
+    "serif": "襯線",
+    "mono": "等寬"
+  },
+  "catalog": {
+    "categories": {
+      "news": "新聞",
+      "tech": "科技",
+      "security": "資安",
+      "programming": "程式設計",
+      "ai": "AI",
+      "science": "科學",
+      "business": "商業",
+      "sport": "體育",
+      "gaming": "遊戲",
+      "design": "設計",
+      "culture": "文化",
+      "food": "美食",
+      "comics": "漫畫"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC 的頭條新聞",
+        "bBCNewsWorld": "BBC 的國際新聞",
+        "theGuardianWorld": "The Guardian 的國際新聞",
+        "aBCTopStories": "澳洲 ABC 的頭條新聞",
+        "aBCWorld": "ABC 的國際新聞",
+        "theConversationAU": "澳洲學者用自己的話解讀新聞",
+        "theConversationUK": "英國學者用自己的話解讀新聞",
+        "theConversationUS": "美國學者用自己的話解讀新聞",
+        "nPRNews": "美國公共廣播電台的新聞",
+        "theNewYorkTimes": "首頁報導",
+        "nYTWorld": "Times 的國際新聞",
+        "washingtonPostWorld": "Post 的國際新聞",
+        "axios": "每日新聞速覽",
+        "proPublica": "深度調查報導",
+        "theAtlantic": "思想、政治與文化",
+        "theNewYorker": "報導、散文與小說",
+        "vox": "新聞解析",
+        "deutscheWelle": "德國的國際廣播電台",
+        "leMonde": "法文新聞，以法文呈現",
+        "timesOfIndia": "印度頭條新聞"
+      },
+      "tech": {
+        "theVerge": "科技、科學與文化",
+        "arsTechnica": "深入的科技新聞",
+        "techCrunch": "新創與科技商業",
+        "wired": "科技如何改變世界",
+        "techmeme": "每日科技頭條",
+        "404Media": "獨立科技新聞",
+        "mITTechnologyReview": "新興科技",
+        "daringFireball": "蘋果與科技評論",
+        "engadget": "電子產品與消費性科技",
+        "9to5Mac": "蘋果新聞",
+        "9to5Google": "Google 與 Android 新聞",
+        "macRumors": "Mac 與 iPhone 的新聞及傳聞",
+        "lifehacker": "讓事情完成的小技巧",
+        "hackerNews": "Hacker News 讀者投票推薦的連結",
+        "slashdot": "給技術迷的新聞",
+        "productHunt": "每天都有新產品"
+      },
+      "security": {
+        "krebsOnSecurity": "網路犯罪調查",
+        "schneierOnSecurity": "資安與隱私散文",
+        "theHackerNews": "資安新聞",
+        "darkReading": "給專業人士的資安內容"
+      },
+      "programming": {
+        "theGitHubBlog": "來自 GitHub 的消息",
+        "thePragmaticEngineer": "軟體工程與科技職涯",
+        "martinFowler": "軟體設計與架構",
+        "simonWillison": "Python、資料與 AI 工具",
+        "codingHorror": "程式設計與人",
+        "smashingMagazine": "網頁設計與開發",
+        "cSSTricks": "前端技巧與訣竅",
+        "realPython": "Python 教學",
+        "dEVCommunity": "開發者的文章",
+        "theCloudflareBlog": "網路、資安與網頁",
+        "kubernetes": "來自 Kubernetes 專案的消息"
+      },
+      "ai": {
+        "openAINews": "OpenAI 的公告",
+        "googleDeepMind": "Google DeepMind 的研究",
+        "huggingFaceBlog": "開放模型與工具",
+        "oneUsefulThing": "Ethan Mollick 談如何使用 AI",
+        "importAI": "每週 AI 研究電子報"
+      },
+      "science": {
+        "nASA": "NASA 的消息",
+        "nature": "Nature 的研究與新聞",
+        "scientificAmerican": "給每個人的科學",
+        "scienceDaily": "最新研究新聞",
+        "newScientist": "科學與科技新聞",
+        "scienceNews": "獨立科學新聞",
+        "physOrg": "物理、太空等主題",
+        "nautilus": "連結文化的科學",
+        "pewResearchCenter": "社會與趨勢的數據"
+      },
+      "business": {
+        "wSJMarkets": "華爾街日報的市場新聞",
+        "theEconomistWorldThisWeek": "本週新聞簡報",
+        "theEconomistFinance": "金融與經濟",
+        "financialTimes": "國際商業新聞",
+        "cNBC": "頭條新聞與分析",
+        "fastCompany": "商業、設計與創新",
+        "fortune": "商業新聞",
+        "sethSBlog": "每日短文，談行銷與工作",
+        "aBCBusiness": "ABC 的商業新聞"
+      },
+      "sport": {
+        "bBCSport": "BBC 的體育新聞",
+        "theGuardianFootball": "足球新聞與報導",
+        "theAthletic": "體育新聞報導",
+        "formula1": "F1 最新消息",
+        "yahooSports": "體育頭條",
+        "aBCSport": "ABC 的體育新聞"
+      },
+      "gaming": {
+        "polygon": "遊戲與娛樂",
+        "pCGamer": "PC 遊戲新聞",
+        "iGN": "遊戲新聞與評測",
+        "rockPaperShotgun": "PC 遊戲",
+        "eurogamer": "遊戲新聞與評測"
+      },
+      "design": {
+        "designMilk": "現代設計",
+        "colossal": "藝術與視覺文化",
+        "itSNiceThat": "創意作品",
+        "uXCollective": "UX 設計文章",
+        "dezeen": "建築、室內與設計",
+        "designboom": "建築、設計與藝術",
+        "creativeBloq": "藝術、設計與創意工具",
+        "creativeBoom": "平面設計、插畫與創意職涯",
+        "nielsenNormanGroup": "以研究為本的 UX 建議",
+        "sidebar": "每天五則設計連結",
+        "codrops": "網頁設計與創意程式",
+        "core77": "工業設計",
+        "abduzeedo": "設計靈感",
+        "yankoDesign": "產品設計",
+        "pRINT": "平面設計與視覺文化",
+        "typewolf": "字型與實際應用",
+        "aListApart": "網頁設計與內容，過去與現在"
+      },
+      "culture": {
+        "atlasObscura": "奇特的地方與故事",
+        "openCulture": "免費的文化與教育資源",
+        "variety": "電影、電視與音樂產業",
+        "pitchfork": "音樂新聞",
+        "aBCCulture": "ABC 的娛樂與文化"
+      },
+      "food": {
+        "bonAppTit": "食譜與美食故事",
+        "smittenKitchen": "家常料理",
+        "budgetBytes": "便宜又好吃的食譜",
+        "minimalistBaker": "簡單的植物性食譜"
+      },
+      "comics": {
+        "xkcd": "愛情、諷刺、數學與語言",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "荒謬的小漫畫",
+        "existentialComics": "哲學笑話",
+        "pennyArcade": "遊戲漫畫",
+        "gunnerkriggCourt": "長篇奇幻故事",
+        "orderOfTheStick": "奇幻火柴人史詩"
+      }
+    }
+  },
+  "views": {
+    "all": "所有文章",
+    "today": "今天",
+    "yesterday": "昨天"
+  },
+  "calm": {
+    "0": "吸氣，吐氣。",
+    "1": "潮水可以等等。",
+    "2": "該看看窗外了。",
+    "3": "起來伸展一下腿吧。",
+    "4": "網路之後還是在的。",
+    "5": "或許泡杯茶吧。",
+    "6": "沒什麼需要追趕的。",
+    "7": "讓眼睛休息一下。",
+    "8": "喝杯水吧。",
+    "9": "今天就到這裡吧。",
+    "10": "出去走走吧。",
+    "11": "平靜就好。",
+    "12": "把腳翹起來休息吧。",
+    "13": "安靜也很好。",
+    "14": "讓思緒隨意飄走吧。"
+  }
+}
