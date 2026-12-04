@@ -1,6 +1,6 @@
 # Driftpost
 
-[![Release](https://img.shields.io/github/v/release/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/releases) [![Stars](https://img.shields.io/github/stars/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/stargazers) [![Forks](https://img.shields.io/github/forks/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/forks) [![License](https://img.shields.io/github/license/ba1234scx234s/driftpost)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/commits/main)
+[![Release](https://img.shields.io/github/v/release/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/releases) [![License](https://img.shields.io/github/license/ba1234scx234s/driftpost)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/ba1234scx234s/driftpost)](https://github.com/ba1234scx234s/driftpost/commits/main)
 
 A calm feed reader for blogs and news sites, all in one list.
 
