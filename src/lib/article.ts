@@ -130,9 +130,67 @@ export function sanitiseArticle(html: string, baseUrl?: string, images = true): 
   });
   try {
     const forbid = images ? FORBID_TAGS : [...FORBID_TAGS, ...MEDIA_TAGS];
-    return DOMPurify.sanitize(html, { FORBID_TAGS: forbid, FORBID_ATTR });
+    return dropLeadingMetadata(DOMPurify.sanitize(html, { FORBID_TAGS: forbid, FORBID_ATTR }));
   } finally {
     DOMPurify.removeHook("afterSanitizeAttributes");
     DOMPurify.removeHook("uponSanitizeElement");
   }
+}
+
+/** Text shorter than this, before the article's first real paragraph, can be byline or date clutter. */
+const SHORT = 60;
+
+/**
+ * Some pages (ABC News breaking stories, for one) come through Readability with their header still
+ * attached: the author and topic links as a bulleted list, and a "Posted … updated …" line. The
+ * reader already shows the source and date, so that clutter is dropped, but only before the
+ * article's first real paragraph, so lists and dates in the story itself stay.
+ */
+export function dropLeadingMetadata(html: string): string {
+  const root = document.createElement("template");
+  root.innerHTML = html;
+  const body = root.content;
+  // The first real paragraph: long enough, and not itself a date line or part of a list.
+  const lead = [...body.querySelectorAll("p, blockquote")].find(
+    (el) => text(el).length >= 80 && !el.querySelector("time") && !el.closest("li"),
+  );
+  if (!lead) return html;
+  const beforeLead = (el: Element) => !!(el.compareDocumentPosition(lead) & Node.DOCUMENT_POSITION_FOLLOWING) && !el.contains(lead);
+
+  const clutter: Element[] = [];
+  for (const list of body.querySelectorAll("ul, ol")) {
+    const items = [...list.children];
+    const linksOnly =
+      items.length > 0 &&
+      items.every((li) => {
+        const words = text(li);
+        const linked = [...li.querySelectorAll("a")].map(text).join(" ");
+        return words.length <= SHORT && linked.length >= words.length - 1;
+      });
+    if (linksOnly && beforeLead(list)) clutter.push(list);
+  }
+  for (const time of body.querySelectorAll("time")) {
+    const line = time.closest("p, div, span") ?? time;
+    if (beforeLead(line) && text(line).length <= SHORT * 3 && !line.querySelector("img, figure, video")) clutter.push(line);
+  }
+  for (const el of body.querySelectorAll("p")) {
+    if (beforeLead(el) && /^by\s+\S/i.test(text(el)) && text(el).length <= SHORT) clutter.push(el);
+  }
+  if (!clutter.length) return html;
+
+  for (const el of clutter) {
+    let parent = el.parentElement;
+    el.remove();
+    // Tidy up wrappers left empty.
+    while (parent && !text(parent) && !parent.querySelector("img, picture, video, audio, iframe")) {
+      const next = parent.parentElement;
+      parent.remove();
+      parent = next;
+    }
+  }
+  return root.innerHTML;
+}
+
+function text(el: Element): string {
+  return (el.textContent ?? "").replace(/\s+/g, " ").trim();
 }

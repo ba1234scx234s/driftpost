@@ -2,6 +2,11 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.15.2 (4 December 2026)
+
+### Fixed
+- Some full articles, especially ABC News breaking stories, started with the author and topic as bullet points and a "Posted … updated …" line with every time shown twice. That clutter before the story is now left out (the reader already shows the source and time), and articles you've already opened are tidied too.
+
 ## 1.15.1 (4 December 2026)
 
 ### Privacy
