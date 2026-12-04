@@ -4,7 +4,7 @@ A calm feed reader for blogs and news sites, all in one list.
 
 **No account, no login, nothing saved on a server.** Your feeds, read status and settings live only in your own browser.
 
-Live: https://driftpost.app · [What's new](CHANGELOG.md) · [Releases](https://github.com/ba1234scx234s/driftpost/releases) · [FAQ](docs/FAQ.md) · [Privacy](docs/PRIVACY.md)
+Live: https://driftpost.app · [What's new](CHANGELOG.md) · [Releases](https://github.com/ba1234scx234s/driftpost/releases) · [FAQ](docs/FAQ.md) · [Privacy](docs/PRIVACY.md) · [Run your own copy](docs/SELF-HOSTING.md)
 
 ![Driftpost in light mode: feeds on the left, the post list in the middle and an article open in the reader](docs/screenshots/reader-light.png)
 
@@ -61,6 +61,10 @@ Driftpost is a single-page React app served by a small Cloudflare Worker.
 - **On the Worker:** most sites don't let browsers read their feeds directly (CORS), so the Worker fetches feeds, article pages and site icons on the app's behalf. It stores and logs nothing about who asked. It only passes on text (feeds, web pages, JSON), shares recently fetched feeds between readers for 10 minutes, and limits requests per visitor to stop misuse.
 
 Built with Vite, React, TypeScript, Tailwind CSS and shadcn/ui.
+
+## Run your own copy
+
+You can host Driftpost yourself on a free Cloudflare account. [Self-hosting guide](docs/SELF-HOSTING.md)
 
 ## Licence
 
