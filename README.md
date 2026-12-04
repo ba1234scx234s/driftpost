@@ -64,6 +64,12 @@ Driftpost is a single-page React app served by a small Cloudflare Worker.
 
 Built with Vite, React, TypeScript, Tailwind CSS and shadcn/ui.
 
+## Languages
+
+Driftpost shows in the language your browser prefers, and falls back to English. Translations are managed on [Weblate](https://hosted.weblate.org/engage/driftpost/), where anyone can improve them or start a new language.
+
+[![Translation status by language](https://hosted.weblate.org/widget/driftpost/multi-auto.svg)](https://hosted.weblate.org/engage/driftpost/)
+
 ## Run your own copy
 
 You can host Driftpost yourself on a free Cloudflare account. [Self-hosting guide](docs/SELF-HOSTING.md)
