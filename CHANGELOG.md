@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.20.1 (4 December 2026)
+
+### Added
+
+- Driftpost in Austrian German, with a few Austrian words. Browsers set to German (Austria) get it automatically.
+
 ## 1.20.0 (4 December 2026)
 
 ### Added
