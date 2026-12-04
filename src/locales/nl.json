@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} bericht als gelezen gemarkeerd",
+    "markedRead_other": "{{count}} berichten als gelezen gemarkeerd",
+    "undo": "Ongedaan maken",
+    "newPosts_one": "{{count}} nieuw bericht",
+    "newPosts_other": "{{count}} nieuwe berichten",
+    "allCaughtUp": "Je bent helemaal bij",
+    "configure": "Instellingen",
+    "discover": "Ontdekken",
+    "allPosts": "Alle berichten",
+    "goToAllPosts": "Driftpost, ga naar Alle berichten",
+    "close": "Sluiten",
+    "followSite": "Een site volgen",
+    "importOpml": "OPML importeren",
+    "menu": "Menu",
+    "menuDescription": "Je feeds, Ontdekken en Instellingen",
+    "openMenu": "Menu openen",
+    "updated": "Bijgewerkt {{time}}",
+    "markAllRead": "Alles als gelezen markeren",
+    "refreshFeeds": "Feeds vernieuwen",
+    "refresh": "Vernieuwen"
+  },
+  "sidebar": {
+    "feeds": "Feeds",
+    "allPosts": "Alle berichten",
+    "yesterday": "Gisteren",
+    "today": "Vandaag",
+    "hideReadFeeds": "Gelezen feeds verbergen",
+    "readFeeds_one": "{{count}} feed gelezen",
+    "readFeeds_other": "{{count}} feeds gelezen",
+    "empty": "Voeg hierboven een site toe om te beginnen met lezen.",
+    "refreshFailed": "Laatste vernieuwing mislukt",
+    "drag": {
+      "start": "{{title}} wordt verplaatst",
+      "end": "{{title}} is verplaatst",
+      "cancel": "{{title}} blijft waar het was"
+    }
+  },
+  "feedMenu": {
+    "options": "Opties voor {{title}}",
+    "rename": "Hernoemen…",
+    "moveUp": "Omhoog",
+    "moveDown": "Omlaag",
+    "unfollowMenu": "Ontvolgen…",
+    "cancel": "Annuleren",
+    "unfollow": {
+      "title": "{{title}} ontvolgen?",
+      "description": "De berichten worden uit Driftpost verwijderd. Je kunt de feed later weer volgen.",
+      "done": "{{title}} ontvolgd",
+      "confirm": "Ontvolgen"
+    },
+    "renameDialog": {
+      "title": "Feed hernoemen",
+      "description": "Verandert alleen de naam in Driftpost. Bij vernieuwen blijft jouw naam behouden.",
+      "label": "Feednaam",
+      "save": "Opslaan"
+    }
+  },
+  "addFeed": {
+    "following": "Je volgt nu {{title}}",
+    "show": "Tonen",
+    "error": "Kon die site niet volgen",
+    "placeholder": "Website of feedadres",
+    "follow": "Volgen"
+  },
+  "welcome": {
+    "heading": "Welkom bij Driftpost",
+    "tagline": "Een rustige lezer voor blogs en nieuwssites.",
+    "points": {
+      "noAccount": {
+        "title": "Geen account, geen login",
+        "text": "Je hoeft je nergens voor aan te melden. Open Driftpost en begin met lezen."
+      },
+      "noServer": {
+        "title": "Niets opgeslagen op een server",
+        "text": "Je feeds, leesstatus en instellingen blijven alleen in deze browser. Niemand anders kan ze zien."
+      },
+      "noAds": {
+        "title": "Geen advertenties, geen tracking",
+        "text": "Niemand kijkt mee met wat je leest, en niets op de pagina probeert je iets te verkopen."
+      },
+      "noAlgorithm": {
+        "title": "Geen algoritme",
+        "text": "Alleen de berichten van de sites die je kiest, nieuwste eerst. Niets wordt gerangschikt, gepusht of gepromoot."
+      },
+      "noAi": {
+        "title": "Geen AI die van je leert",
+        "text": "Geen AI-agents, en niets dat leert van wat je leest of een profiel van je opbouwt."
+      },
+      "calm": {
+        "title": "Rustig lezen",
+        "text": "Volledige artikelen in een overzichtelijke lezer, en filters voor onderwerpen en woorden die je liever overslaat."
+      }
+    },
+    "discover": "Ontdek feeds om te volgen",
+    "importOpml": "OPML importeren",
+    "restoreBackup": "Driftpost-back-up herstellen",
+    "openMenu": "Of <menu>open het menu</menu> en plak het adres van een website."
+  },
+  "discover": {
+    "intro": "Populaire feeds om mee te beginnen. Volg er een paar en kom altijd terug.",
+    "search": "Feeds zoeken",
+    "categories": "Categorieën",
+    "all": "Alles",
+    "noMatch": "Geen feeds gevonden voor “{{query}}”. Je kunt nog steeds elke site volgen: druk op + naast het Driftpost-logo en plak het adres.",
+    "following": "Je volgt nu {{title}}",
+    "show": "Tonen",
+    "alreadyFollow": "Je volgt {{title}} al",
+    "followError": "Kon {{title}} niet volgen",
+    "showFeed": "{{title}} tonen",
+    "followFeed": "{{title}} volgen",
+    "followingBtn": "Volgend",
+    "follow": "Volgen"
+  },
+  "kofi": {
+    "heading": "Bevalt Driftpost?",
+    "body": "Het is gratis, zonder advertenties of tracking. Wil je het steunen, dan kun je een ijskoffie voor me kopen.",
+    "buttonAlt": "Steun me op Ko-fi"
+  },
+  "endCard": {
+    "heading": "Dat was het laatste bericht",
+    "in": "in {{name}}",
+    "unreadHere_one": "{{count}} ongelezen bericht staat nog hoger in de lijst.",
+    "unreadHere_other": "{{count}} ongelezen berichten staan nog hoger in de lijst.",
+    "caughtUpHere": "Je bent hier helemaal bij.",
+    "nextTitle": "Volgende: {{title}} (→)",
+    "next": "Volgende: {{title}}",
+    "back": "Terug naar de lijst"
+  },
+  "list": {
+    "empty": {
+      "today": "Vandaag nog niets nieuws. Berichten van vandaag komen binnendrijven zodra je feeds bijwerken.",
+      "yesterday": "Niets van gisteren.",
+      "default": "Nog niets hier. Nieuwe berichten komen binnendrijven zodra je feeds bijwerken."
+    },
+    "previewLabel": "Voorbeeld van een bericht in je lijsten",
+    "unread": "Ongelezen",
+    "caughtUp": "Je bent helemaal bij.",
+    "sample": {
+      "title": "Wat het tij achterliet",
+      "summary": "Geen haast en niets bij te houden. Zet een kop koffie, zoek een rustig plekje en lees in het tempo van de golven."
+    }
+  },
+  "reader": {
+    "article": "Artikel",
+    "backToList": "Terug naar de lijst",
+    "previous": "Vorig artikel",
+    "next": "Volgend artikel",
+    "openOriginal": "Origineel openen",
+    "close": "Artikel sluiten",
+    "closeTooltip": "Sluiten (Esc)",
+    "loadingFull": "Het volledige artikel laden…",
+    "fullFailed": "Deze feed deelt alleen een voorbeeld en het volledige artikel kon niet worden geladen.",
+    "readOnSite": "Lees het op de site",
+    "youtube": {
+      "watch": "Bekijken op YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "“{{word}}” staat al in je filters",
+    "hiding": "Berichten met “{{word}}” in de titel worden verborgen",
+    "undo": "Ongedaan maken",
+    "toolbar": "Filter toevoegen",
+    "add": "Filter “{{word}}” toevoegen?"
+  },
+  "postTags": {
+    "tags": "Tags",
+    "topicDescription": "Onderwerp, afgeleid van de tags en de link",
+    "hideOptions": "{{label}}: opties voor verbergen",
+    "topic": "Onderwerp",
+    "feedTag": "Tag uit de feed",
+    "hideTopic": "Alle berichten over {{label}} verbergen",
+    "hideTag": "Berichten met de tag “{{label}}” verbergen",
+    "hidingTopic": "Berichten over {{label}} worden verborgen",
+    "changeAnytime": "Dit kun je altijd aanpassen in Instellingen → Filters.",
+    "undo": "Ongedaan maken",
+    "alreadyHidden": "Berichten met de tag “{{tag}}” zijn al verborgen",
+    "hidingTag": "Berichten met de tag “{{tag}}” worden verborgen"
+  },
+  "settings": {
+    "nav": "Instellingen",
+    "preview": "Voorbeeld",
+    "custom": "Aangepast",
+    "appearance": {
+      "title": "Weergave",
+      "theme": "Thema",
+      "light": "Licht",
+      "dark": "Donker",
+      "system": "Systeem",
+      "textSize": {
+        "label": "Tekstgrootte",
+        "hint": "Voor alle tekst in Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Artikellijst",
+      "hideRead": {
+        "label": "Gelezen berichten verbergen",
+        "hint": "Berichten die je opent blijven zichtbaar tot je naar een andere lijst gaat."
+      },
+      "readOnScroll": {
+        "label": "Als gelezen markeren na voorbijscrollen",
+        "hint": "Ongelezen berichten tellen als gelezen zodra ze omhoog uit beeld scrollen."
+      },
+      "colorDots": {
+        "label": "Ongelezen stipjes kleuren",
+        "hint": "Het stipje naast ongelezen berichten krijgt de hoofdkleur van het icoon van de feed."
+      },
+      "descriptions": {
+        "label": "Beschrijvingen tonen",
+        "hint": "De korte tekst onder elke titel in je lijsten."
+      },
+      "thumbnails": "Miniaturen"
+    },
+    "reading": {
+      "title": "Lezen",
+      "openInApp": "Artikelen openen in de app",
+      "hideSidebar": {
+        "label": "Zijbalk verbergen tijdens het lezen",
+        "hint": "Bij een geopend artikel krijgen de lijst en het artikel het hele scherm. Je feeds vind je in het menu."
+      },
+      "loadPictures": {
+        "label": "Afbeeldingen laden",
+        "hint": "Afbeeldingen in artikelen worden geladen van de sites die ze publiceren, dus die sites zien je IP-adres."
+      },
+      "lineHeight": {
+        "label": "Regelafstand",
+        "hint": "Ruimte tussen de regels in de tekst van een artikel.",
+        "custom": "Eigen regelafstand"
+      },
+      "previewLabel": "Voorbeeld van de tekst van een artikel",
+      "sample": "Aan het eind van de middag trekt het tij langzaam weg en blijft het zand glad en donker achter. Meeuwen lopen zonder haast langs de waterkant, en het licht verandert van wit naar goud. Hier valt niets in te halen, alleen de volgende golf, en de golf daarna."
+    },
+    "filters": {
+      "title": "Filters",
+      "description": "Verborgen berichten verschijnen in geen enkele lijst en tellen niet mee als ongelezen.",
+      "topics": {
+        "label": "Onderwerpen",
+        "hint": "Afgeleid van de tags die feeds aan hun berichten geven en van woorden in de link, zoals /sport/. Berichten zonder zulke aanwijzingen zijn nog niet gesorteerd.",
+        "group": "Te verbergen onderwerpen",
+        "hide": "{{topic}} verbergen"
+      },
+      "tags": {
+        "label": "Tags",
+        "hint": "Berichten met deze tags uit hun feed worden verborgen. Voeg er meer toe door op een tag in een artikel te klikken.",
+        "list": "Verborgen tags",
+        "show": "Berichten met de tag {{tag}} weer tonen"
+      },
+      "words": {
+        "label": "Woorden in de titel",
+        "hint": "Alleen hele woorden, hoofdletters of kleine letters maken niet uit.",
+        "placeholder": "Voeg een woord toe, bijv. crypto",
+        "inputLabel": "Trefwoord om weg te filteren",
+        "add": "Toevoegen",
+        "exists": "“{{word}}” staat al in je filters.",
+        "list": "Gefilterde woorden",
+        "remove": "{{word}} verwijderen",
+        "none": "Nog geen filters."
+      }
+    },
+    "importExport": {
+      "title": "Feeds importeren en exporteren",
+      "description": "Verplaats je abonnementen tussen Driftpost en andere feedlezers met een OPML-bestand. Alleen de feeds gaan mee, geen berichten of instellingen."
+    },
+    "backup": {
+      "title": "Back-up en herstel",
+      "description": "Alles in één bestand: je feeds, elk bericht met leesstatus, je instellingen en filters. Driftpost bewaart je gegevens alleen in deze browser, dus met een back-up neem je ze mee of houd je ze veilig.",
+      "reminder": {
+        "label": "Herinner me aan een back-up",
+        "hint": "Driftpost vraagt je elke 30 dagen om een back-up te downloaden."
+      }
+    },
+    "privacy": {
+      "title": "Privacy",
+      "note": "Er zijn geen accounts, advertenties of tracking. Je feeds, berichten, leesstatus en instellingen worden alleen in deze browser opgeslagen en niemand anders kan ze zien.",
+      "link": "Privacydetails"
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Waar je feeds worden bewaard, wat er gebeurt als je je browsegegevens wist, hoe je Driftpost als app installeert en meer.",
+      "link": "Lees de veelgestelde vragen"
+    },
+    "about": {
+      "title": "Over",
+      "intro": "Driftpost {{version}}. Gratis en open source onder de MIT-licentie. <repo>GitHub</repo>",
+      "contact": "Heb je vragen of feedback? Mail naar <mail>driftpost_app@pm.me</mail> of <issues>dien een issue in</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Lettertype",
+    "hint": "Google Fonts worden geladen van Google, dat daarbij je IP-adres ziet. Ingebouwde lettertypen nemen met niemand contact op.",
+    "builtIn": "Ingebouwd",
+    "anotherGoogleFont": "Een ander Google-lettertype…",
+    "placeholder": "Lettertypenaam, bijv. Lora",
+    "familyLabel": "Naam van de Google Fonts-familie",
+    "useFont": "Lettertype gebruiken",
+    "cancel": "Annuleren",
+    "try": "Probeer:",
+    "browse": "of bekijk <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Lettertype ingesteld op {{font}}",
+      "notFound": "Kon “{{font}}” niet vinden op Google Fonts. Controleer de spelling op fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Back-up downloaden",
+    "restore": "Herstellen vanuit back-up",
+    "lastBackup": "Laatste back-up: <time>{{when}}</time>",
+    "lastBackupNever": "Laatste back-up: nooit",
+    "toast": {
+      "downloaded": "Back-up gedownload",
+      "downloadFailed": "Kon de back-up niet maken",
+      "readFailed": "Kon dat bestand niet lezen",
+      "restored": "Back-up hersteld",
+      "restoreFailed": "Kon de back-up niet herstellen. Er is niets gewijzigd."
+    },
+    "confirm": {
+      "title": "Alles vervangen door deze back-up?",
+      "description": "{{summary}}. Je huidige feeds, berichten, leesstatus en instellingen in deze browser worden vervangen door die van de back-up. Download eerst een back-up als je ze wilt bewaren.",
+      "cancel": "Annuleren",
+      "action": "Vervangen en herstellen"
+    }
+  },
+  "opml": {
+    "import": "OPML importeren",
+    "export": "OPML exporteren",
+    "toast": {
+      "noFeeds": "Je volgt nog geen feeds",
+      "exported_one": "{{count}} feed geëxporteerd",
+      "exported_other": "{{count}} feeds geëxporteerd",
+      "tooLarge": "Dat bestand is te groot voor een OPML-bestand",
+      "reading": "Abonnementen lezen…",
+      "fetching": "Feeds ophalen… {{done}} van {{total}}",
+      "failed": "Importeren mislukt"
+    },
+    "summary": {
+      "allFollowed": "Je volgt al alle feeds in dat bestand",
+      "nothing": "Niets om te importeren",
+      "imported_one": "{{count}} feed geïmporteerd",
+      "imported_other": "{{count}} feeds geïmporteerd",
+      "alreadyFollowed": "{{count}} al gevolgd",
+      "failed": "{{count}} nu niet te laden"
+    },
+    "duplicateNote": "Overgeslagen, al gevolgd: {{shown}}",
+    "duplicateNoteMore": "Overgeslagen, al gevolgd: {{shown}} en {{count}} meer"
+  },
+  "deleteData": {
+    "button": "Alle gegevens wissen",
+    "summary": "Verwijdert je feeds, berichten, leesstatus, instellingen en filters uit deze browser.",
+    "toast": {
+      "failed": "Kon niet alles wissen",
+      "failedHint": "Sluit andere Driftpost-tabbladen en probeer het opnieuw."
+    },
+    "confirm": {
+      "title": "Alle gegevens wissen?",
+      "description": "Alles wat Driftpost in deze browser bewaart wordt gewist: je feeds, berichten, leesstatus, instellingen en filters. Dit kan niet ongedaan worden gemaakt, dus download eerst een back-up als je ze misschien terug wilt.",
+      "cancel": "Annuleren",
+      "action": "Alles wissen"
+    }
+  },
+  "backupReminder": {
+    "title": "Tijd voor een back-up",
+    "descriptionSince_one": "Je laatste back-up was {{count}} dag geleden. Download je feeds, leesstatus en instellingen in één bestand, voor het geval de gegevens van deze browser worden gewist.",
+    "descriptionSince_other": "Je laatste back-up was {{count}} dagen geleden. Download je feeds, leesstatus en instellingen in één bestand, voor het geval de gegevens van deze browser worden gewist.",
+    "descriptionFirst": "Driftpost bewaart alles alleen in deze browser. Download je feeds, leesstatus en instellingen in één bestand, voor het geval de gegevens worden gewist.",
+    "download": "Downloaden",
+    "later": "Later"
+  },
+  "errors": {
+    "offline": "Je lijkt offline te zijn",
+    "requestFailed": "Verzoek mislukt ({{status}})",
+    "notFound": "Niets gevonden op dat adres. Controleer of het klopt ({{status}})",
+    "noSuchSite": "Kon geen site vinden op dat adres. Controleer of het klopt",
+    "siteBlocked": "Deze site blokkeert feedlezers zoals Driftpost, dus hij kan hier niet worden gelezen ({{status}})",
+    "siteBusy": "De site weigert te veel verzoeken. Probeer het later opnieuw ({{status}})",
+    "siteDown": "De site werkt op dit moment niet goed. Probeer het later opnieuw ({{status}})",
+    "siteError": "De site antwoordde met een fout ({{status}})",
+    "enterAddress": "Voer een website- of feedadres in",
+    "badAddress": "Dat lijkt niet op een webadres",
+    "noFeedFound": "Kon op die site geen feed vinden",
+    "alreadyFollowing": "Je volgt {{title}} al",
+    "feedNeedsName": "Geef de feed een naam",
+    "noFeedsInFile": "Geen feeds gevonden in dat bestand",
+    "refreshFailed": "Vernieuwen mislukt",
+    "loadFailed": "Kon deze feed niet laden",
+    "notAFeed": "Dit lijkt niet op een feed",
+    "notABackup": "Dat bestand is geen Driftpost-back-up",
+    "backupNewer": "Deze back-up komt van een nieuwere versie van Driftpost. Laad de pagina opnieuw en probeer het nog eens.",
+    "backupFeedsDamaged": "De feeds in de back-up zijn beschadigd",
+    "backupPostsDamaged": "De berichten in de back-up zijn beschadigd",
+    "notOpml": "Dat bestand is geen geldig OPML-bestand",
+    "opmlEmpty": "Dat OPML-bestand bevat geen abonnementen"
+  },
+  "time": {
+    "nowShort": "nu",
+    "justNow": "zojuist",
+    "minutesShort_one": "{{count}} min.",
+    "minutesShort_other": "{{count}} min.",
+    "hoursShort_one": "{{count}} u",
+    "hoursShort_other": "{{count}} u",
+    "daysShort_one": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "vandaag",
+    "daysAgo_one": "{{count}} dag geleden",
+    "daysAgo_other": "{{count}} dagen geleden"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politiek",
+    "business": "Zakelijk",
+    "entertainment": "Entertainment",
+    "technology": "Technologie",
+    "science": "Wetenschap en gezondheid"
+  },
+  "sizes": {
+    "s": "Klein",
+    "m": "Standaard",
+    "l": "Groot",
+    "xl": "Extra groot",
+    "xxl": "Extra extra groot",
+    "xxxl": "Grootst"
+  },
+  "lineHeights": {
+    "compact": "Compact",
+    "default": "Standaard",
+    "relaxed": "Ruim"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Afbeelding",
+      "hint": "De afbeelding van het bericht als die er is, anders het icoon van de feed."
+    },
+    "icon": {
+      "label": "Feedicoon",
+      "hint": "Het icoon van de feed op een tegel in zijn kleur, bij elk bericht."
+    },
+    "none": {
+      "label": "Geen",
+      "hint": "Alleen tekst: titels gebruiken de volle breedte."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "In de app",
+      "hint": "De tekst van het artikel, in de eigen opmaak van Driftpost."
+    },
+    "tab": {
+      "label": "Nieuw tabblad",
+      "hint": "De website van het artikel in een nieuw browsertabblad."
+    }
+  },
+  "fonts": {
+    "system": "Systeem",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Nieuws",
+      "tech": "Technologie",
+      "security": "Beveiliging",
+      "programming": "Programmeren",
+      "ai": "AI",
+      "science": "Wetenschap",
+      "business": "Zakelijk",
+      "sport": "Sport",
+      "gaming": "Gaming",
+      "design": "Design",
+      "culture": "Cultuur",
+      "food": "Eten",
+      "comics": "Strips"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Het belangrijkste nieuws van de BBC",
+        "bBCNewsWorld": "Wereldnieuws van de BBC",
+        "theGuardianWorld": "Wereldnieuws van The Guardian",
+        "aBCTopStories": "Het belangrijkste nieuws van de Australische ABC",
+        "aBCWorld": "Wereldnieuws van de ABC",
+        "theConversationAU": "Australische academici leggen het nieuws uit, in hun eigen woorden",
+        "theConversationUK": "Britse academici leggen het nieuws uit, in hun eigen woorden",
+        "theConversationUS": "Amerikaanse academici leggen het nieuws uit, in hun eigen woorden",
+        "nPRNews": "Nieuws van de Amerikaanse publieke radio",
+        "theNewYorkTimes": "Verhalen van de voorpagina",
+        "nYTWorld": "Wereldnieuws van de Times",
+        "washingtonPostWorld": "Wereldnieuws van de Post",
+        "axios": "Korte duiding van het nieuws van de dag",
+        "proPublica": "Onderzoeksjournalistiek",
+        "theAtlantic": "Ideeën, politiek en cultuur",
+        "theNewYorker": "Reportages, essays en fictie",
+        "vox": "Nieuws uitgelegd",
+        "deutscheWelle": "De internationale omroep van Duitsland",
+        "leMonde": "Frans nieuws, in het Frans",
+        "timesOfIndia": "Het belangrijkste nieuws uit India"
+      },
+      "tech": {
+        "theVerge": "Tech, wetenschap en cultuur",
+        "arsTechnica": "Diepgaand technieuws",
+        "techCrunch": "Startups en tech-business",
+        "wired": "Hoe technologie de wereld verandert",
+        "techmeme": "De belangrijkste techverhalen van de dag",
+        "404Media": "Onafhankelijke techjournalistiek",
+        "mITTechnologyReview": "Opkomende technologie",
+        "daringFireball": "Commentaar op Apple en tech",
+        "engadget": "Gadgets en consumententech",
+        "9to5Mac": "Apple-nieuws",
+        "9to5Google": "Nieuws over Google en Android",
+        "macRumors": "Nieuws en geruchten over Mac en iPhone",
+        "lifehacker": "Tips om dingen gedaan te krijgen",
+        "hackerNews": "Links die lezers van Hacker News omhoog hebben gestemd",
+        "slashdot": "Nieuws voor nerds",
+        "productHunt": "Elke dag nieuwe producten"
+      },
+      "security": {
+        "krebsOnSecurity": "Onderzoeken naar cybercriminaliteit",
+        "schneierOnSecurity": "Essays over beveiliging en privacy",
+        "theHackerNews": "Nieuws over cyberbeveiliging",
+        "darkReading": "Beveiliging voor professionals"
+      },
+      "programming": {
+        "theGitHubBlog": "Nieuws van GitHub",
+        "thePragmaticEngineer": "Software-engineering en tech-carrières",
+        "martinFowler": "Softwareontwerp en architectuur",
+        "simonWillison": "Python, data en AI-tools",
+        "codingHorror": "Programmeren en mensen",
+        "smashingMagazine": "Webdesign en webontwikkeling",
+        "cSSTricks": "Tips en trucs voor front-end",
+        "realPython": "Python-tutorials",
+        "dEVCommunity": "Berichten van ontwikkelaars",
+        "theCloudflareBlog": "Netwerken, beveiliging en het web",
+        "kubernetes": "Nieuws van het Kubernetes-project"
+      },
+      "ai": {
+        "openAINews": "Aankondigingen van OpenAI",
+        "googleDeepMind": "Onderzoek van Google DeepMind",
+        "huggingFaceBlog": "Open modellen en tools",
+        "oneUsefulThing": "Ethan Mollick over het gebruik van AI",
+        "importAI": "Wekelijkse nieuwsbrief over AI-onderzoek"
+      },
+      "science": {
+        "nASA": "Nieuws van NASA",
+        "nature": "Onderzoek en nieuws van Nature",
+        "scientificAmerican": "Wetenschap voor iedereen",
+        "scienceDaily": "Het nieuwste onderzoeksnieuws",
+        "newScientist": "Nieuws over wetenschap en technologie",
+        "scienceNews": "Onafhankelijke wetenschapsjournalistiek",
+        "physOrg": "Natuurkunde, ruimte en meer",
+        "nautilus": "Wetenschap, verbonden met cultuur",
+        "pewResearchCenter": "Data over samenleving en trends"
+      },
+      "business": {
+        "wSJMarkets": "Marktnieuws van de Journal",
+        "theEconomistWorldThisWeek": "Het nieuws van de week in het kort",
+        "theEconomistFinance": "Financiën en economie",
+        "financialTimes": "Internationaal zakennieuws",
+        "cNBC": "Topnieuws en analyse",
+        "fastCompany": "Zaken, design en innovatie",
+        "fortune": "Zakennieuws",
+        "sethSBlog": "Korte dagelijkse berichten over marketing en werk",
+        "aBCBusiness": "Zakennieuws van de ABC"
+      },
+      "sport": {
+        "bBCSport": "Sport van de BBC",
+        "theGuardianFootball": "Voetbalnieuws en verslagen",
+        "theAthletic": "Sportjournalistiek",
+        "formula1": "Het laatste F1-nieuws",
+        "yahooSports": "Sportkoppen",
+        "aBCSport": "Sport van de ABC"
+      },
+      "gaming": {
+        "polygon": "Games en entertainment",
+        "pCGamer": "Nieuws over pc-gaming",
+        "iGN": "Gamenieuws en reviews",
+        "rockPaperShotgun": "Pc-games",
+        "eurogamer": "Gamenieuws en reviews"
+      },
+      "design": {
+        "designMilk": "Modern design",
+        "colossal": "Kunst en beeldcultuur",
+        "itSNiceThat": "Creatief werk",
+        "uXCollective": "Teksten over UX-design",
+        "dezeen": "Architectuur, interieur en design",
+        "designboom": "Architectuur, design en kunst",
+        "creativeBloq": "Kunst, design en creatieve tools",
+        "creativeBoom": "Grafisch ontwerp, illustratie en creatieve carrières",
+        "nielsenNormanGroup": "Op onderzoek gebaseerd UX-advies",
+        "sidebar": "Vijf designlinks per dag",
+        "codrops": "Webdesign en creatief programmeren",
+        "core77": "Industrieel ontwerp",
+        "abduzeedo": "Designinspiratie",
+        "yankoDesign": "Productontwerp",
+        "pRINT": "Grafisch ontwerp en beeldcultuur",
+        "typewolf": "Lettertypen en typografie in de praktijk",
+        "aListApart": "Webdesign en content, af en toe"
+      },
+      "culture": {
+        "atlasObscura": "Bijzondere plekken en verhalen",
+        "openCulture": "Gratis cultuur en educatie",
+        "variety": "De film-, tv- en muziekindustrie",
+        "pitchfork": "Muzieknieuws",
+        "aBCCulture": "Entertainment en cultuur van de ABC"
+      },
+      "food": {
+        "bonAppTit": "Recepten en verhalen over eten",
+        "smittenKitchen": "Thuis koken",
+        "budgetBytes": "Goedkope, lekkere recepten",
+        "minimalistBaker": "Eenvoudige plantaardige recepten"
+      },
+      "comics": {
+        "xkcd": "Romantiek, sarcasme, wiskunde en taal",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurde kleine strips",
+        "existentialComics": "Grappen over filosofie",
+        "pennyArcade": "Strips over games",
+        "gunnerkriggCourt": "Al lang lopend fantasieverhaal",
+        "orderOfTheStick": "Fantasysaga met stokfiguurtjes"
+      }
+    }
+  },
+  "views": {
+    "all": "Alle berichten",
+    "today": "Vandaag",
+    "yesterday": "Gisteren"
+  },
+  "calm": {
+    "0": "Adem in. Adem uit.",
+    "1": "Het tij kan wachten.",
+    "2": "Tijd om uit het raam te kijken.",
+    "3": "Ga je benen strekken.",
+    "4": "Het internet is er later ook nog.",
+    "5": "Zet misschien een kop thee.",
+    "6": "Niets om achteraan te jagen.",
+    "7": "Geef je ogen rust.",
+    "8": "Neem een glas water.",
+    "9": "Genoeg voor nu.",
+    "10": "Stap even naar buiten.",
+    "11": "Rust is prima.",
+    "12": "Zet je voeten omhoog.",
+    "13": "Stilte is ook goed.",
+    "14": "Laat je gedachten dwalen."
+  }
+}

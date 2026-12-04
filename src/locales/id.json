@@ -1,0 +1,632 @@
+{
+  "app": {
+    "markedRead_other": "{{count}} postingan ditandai sudah dibaca",
+    "undo": "Urungkan",
+    "newPosts_other": "{{count}} postingan baru",
+    "allCaughtUp": "Kamu sudah membaca semuanya",
+    "configure": "Pengaturan",
+    "discover": "Jelajahi",
+    "allPosts": "Semua postingan",
+    "goToAllPosts": "Driftpost, buka Semua postingan",
+    "close": "Tutup",
+    "followSite": "Ikuti situs",
+    "importOpml": "Impor OPML",
+    "menu": "Menu",
+    "menuDescription": "Feed kamu, Jelajahi, dan Pengaturan",
+    "openMenu": "Buka menu",
+    "updated": "Diperbarui {{time}}",
+    "markAllRead": "Tandai semua sudah dibaca",
+    "refreshFeeds": "Muat ulang feed",
+    "refresh": "Muat ulang"
+  },
+  "sidebar": {
+    "feeds": "Feed",
+    "allPosts": "Semua postingan",
+    "yesterday": "Kemarin",
+    "today": "Hari ini",
+    "hideReadFeeds": "Sembunyikan feed yang sudah dibaca",
+    "readFeeds_other": "{{count}} feed sudah dibaca",
+    "empty": "Tambahkan situs di atas untuk mulai membaca.",
+    "refreshFailed": "Pemuatan ulang terakhir gagal",
+    "drag": {
+      "start": "Memindahkan {{title}}",
+      "end": "Sudah memindahkan {{title}}",
+      "cancel": "{{title}} tetap di tempatnya"
+    }
+  },
+  "feedMenu": {
+    "options": "Opsi untuk {{title}}",
+    "rename": "Ganti nama…",
+    "moveUp": "Pindah ke atas",
+    "moveDown": "Pindah ke bawah",
+    "unfollowMenu": "Berhenti mengikuti…",
+    "cancel": "Batal",
+    "unfollow": {
+      "title": "Berhenti mengikuti {{title}}?",
+      "description": "Postingannya dihapus dari Driftpost. Kamu bisa mengikutinya lagi nanti.",
+      "done": "Berhenti mengikuti {{title}}",
+      "confirm": "Berhenti mengikuti"
+    },
+    "renameDialog": {
+      "title": "Ganti nama feed",
+      "description": "Hanya mengubah nama di Driftpost. Pemuatan ulang tidak mengubah nama yang kamu berikan.",
+      "label": "Nama feed",
+      "save": "Simpan"
+    }
+  },
+  "addFeed": {
+    "following": "Mengikuti {{title}}",
+    "show": "Lihat",
+    "error": "Tidak dapat mengikuti situs itu",
+    "placeholder": "Alamat situs atau feed",
+    "follow": "Ikuti"
+  },
+  "welcome": {
+    "heading": "Selamat datang di Driftpost",
+    "tagline": "Pembaca yang tenang untuk blog dan situs berita.",
+    "points": {
+      "noAccount": {
+        "title": "Tanpa akun, tanpa login",
+        "text": "Tidak ada yang perlu didaftarkan. Buka Driftpost dan mulai membaca."
+      },
+      "noServer": {
+        "title": "Tidak ada yang disimpan di server",
+        "text": "Feed, status baca, dan pengaturan kamu hanya tersimpan di browser ini. Tidak ada orang lain yang bisa melihatnya."
+      },
+      "noAds": {
+        "title": "Tanpa iklan, tanpa pelacakan",
+        "text": "Tidak ada yang memantau apa yang kamu baca, dan tidak ada yang di halaman ini berusaha menjual sesuatu kepadamu."
+      },
+      "noAlgorithm": {
+        "title": "Tanpa algoritma",
+        "text": "Hanya postingan dari situs yang kamu pilih, yang terbaru lebih dulu. Tidak ada yang diurutkan, didorong, atau dipromosikan."
+      },
+      "noAi": {
+        "title": "Tanpa AI yang belajar dari kamu",
+        "text": "Tanpa agen AI, dan tidak ada yang belajar dari apa yang kamu baca atau membuat profil tentangmu."
+      },
+      "calm": {
+        "title": "Membaca dengan tenang",
+        "text": "Artikel lengkap dalam pembaca yang bersih, serta filter untuk topik dan kata yang ingin kamu lewati."
+      }
+    },
+    "discover": "Temukan feed untuk diikuti",
+    "importOpml": "Impor OPML",
+    "restoreBackup": "Pulihkan cadangan Driftpost",
+    "openMenu": "Atau <menu>buka menu</menu> dan tempel alamat situs mana pun."
+  },
+  "discover": {
+    "intro": "Feed populer untuk memulai. Ikuti beberapa, lalu kembali kapan saja.",
+    "search": "Cari feed",
+    "categories": "Kategori",
+    "all": "Semua",
+    "noMatch": "Tidak ada feed yang cocok dengan “{{query}}”. Kamu tetap bisa mengikuti situs apa pun: tekan + di sebelah logo Driftpost lalu tempel alamatnya.",
+    "following": "Mengikuti {{title}}",
+    "show": "Lihat",
+    "alreadyFollow": "Kamu sudah mengikuti {{title}}",
+    "followError": "Tidak dapat mengikuti {{title}}",
+    "showFeed": "Lihat {{title}}",
+    "followFeed": "Ikuti {{title}}",
+    "followingBtn": "Mengikuti",
+    "follow": "Ikuti"
+  },
+  "kofi": {
+    "heading": "Menikmati Driftpost?",
+    "body": "Gratis, tanpa iklan atau pelacakan. Jika ingin mendukungnya, kamu bisa membelikan saya es kopi.",
+    "buttonAlt": "Dukung saya di Ko-fi"
+  },
+  "endCard": {
+    "heading": "Itu postingan terakhir",
+    "in": "di {{name}}",
+    "unreadHere_other": "{{count}} postingan yang belum dibaca masih ada di atas daftar.",
+    "caughtUpHere": "Kamu sudah membaca semuanya di sini.",
+    "nextTitle": "Berikutnya: {{title}} (→)",
+    "next": "Berikutnya: {{title}}",
+    "back": "Kembali ke daftar"
+  },
+  "list": {
+    "empty": {
+      "today": "Belum ada yang baru hari ini. Postingan hari ini akan datang seiring feed kamu diperbarui.",
+      "yesterday": "Tidak ada yang dari kemarin.",
+      "default": "Belum ada apa-apa di sini. Postingan baru akan datang seiring feed kamu diperbarui."
+    },
+    "previewLabel": "Pratinjau postingan di daftar kamu",
+    "unread": "Belum dibaca",
+    "caughtUp": "Kamu sudah membaca semuanya.",
+    "sample": {
+      "title": "Yang ditinggalkan air pasang",
+      "summary": "Tanpa terburu-buru dan tanpa harus mengejar apa pun. Buat kopi, cari tempat yang tenang, dan baca sesuai irama ombak."
+    }
+  },
+  "reader": {
+    "article": "Artikel",
+    "backToList": "Kembali ke daftar",
+    "previous": "Artikel sebelumnya",
+    "next": "Artikel berikutnya",
+    "openOriginal": "Buka asli",
+    "close": "Tutup artikel",
+    "closeTooltip": "Tutup (Esc)",
+    "loadingFull": "Memuat artikel lengkap…",
+    "fullFailed": "Feed ini hanya membagikan pratinjau, dan artikel lengkapnya tidak dapat dimuat.",
+    "readOnSite": "Baca di situsnya",
+    "youtube": {
+      "watch": "Tonton di YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "“{{word}}” sudah ada di filter kamu",
+    "hiding": "Menyembunyikan postingan dengan “{{word}}” di judul",
+    "undo": "Urungkan",
+    "toolbar": "Tambah filter",
+    "add": "Tambahkan filter “{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Tag",
+    "topicDescription": "Topik, ditentukan dari tag dan tautan",
+    "hideOptions": "{{label}}: opsi sembunyikan",
+    "topic": "Topik",
+    "feedTag": "Tag dari feed",
+    "hideTopic": "Sembunyikan semua postingan {{label}}",
+    "hideTag": "Sembunyikan postingan bertag “{{label}}”",
+    "hidingTopic": "Menyembunyikan postingan {{label}}",
+    "changeAnytime": "Ubah ini kapan saja di Pengaturan → Filter.",
+    "undo": "Urungkan",
+    "alreadyHidden": "Postingan bertag “{{tag}}” sudah disembunyikan",
+    "hidingTag": "Menyembunyikan postingan bertag “{{tag}}”"
+  },
+  "settings": {
+    "nav": "Pengaturan",
+    "preview": "Pratinjau",
+    "custom": "Kustom",
+    "appearance": {
+      "title": "Tampilan",
+      "theme": "Tema",
+      "light": "Terang",
+      "dark": "Gelap",
+      "system": "Sistem",
+      "textSize": {
+        "label": "Ukuran teks",
+        "hint": "Untuk semua teks di Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Daftar artikel",
+      "hideRead": {
+        "label": "Sembunyikan postingan yang sudah dibaca",
+        "hint": "Postingan yang kamu buka tetap terlihat sampai kamu beralih ke daftar lain."
+      },
+      "readOnScroll": {
+        "label": "Tandai sudah dibaca saat digulir lewat",
+        "hint": "Postingan yang belum dibaca dianggap sudah dibaca setelah bergulir keluar dari layar ke atas."
+      },
+      "colorDots": {
+        "label": "Warnai titik belum dibaca",
+        "hint": "Titik di samping postingan yang belum dibaca mengambil warna utama ikon feed."
+      },
+      "descriptions": {
+        "label": "Tampilkan deskripsi",
+        "hint": "Teks singkat di bawah setiap judul dalam daftar kamu."
+      },
+      "thumbnails": "Gambar kecil"
+    },
+    "reading": {
+      "title": "Membaca",
+      "openInApp": "Buka artikel di aplikasi",
+      "hideSidebar": {
+        "label": "Sembunyikan bilah sisi saat membaca",
+        "hint": "Saat artikel terbuka, daftar dan artikel memakai seluruh layar. Feed kamu ada di menu."
+      },
+      "loadPictures": {
+        "label": "Muat gambar",
+        "hint": "Gambar dalam artikel dimuat dari situs yang menerbitkannya, sehingga situs tersebut dapat melihat alamat IP kamu."
+      },
+      "lineHeight": {
+        "label": "Tinggi baris",
+        "hint": "Jarak antarbaris pada teks artikel.",
+        "custom": "Tinggi baris kustom"
+      },
+      "previewLabel": "Pratinjau teks artikel",
+      "sample": "Air surut perlahan di sore hari, meninggalkan pasir yang halus dan gelap. Camar berjalan di tepi air tanpa terburu-buru, dan cahayanya berubah dari putih menjadi keemasan. Tidak ada yang perlu dikejar di sini, hanya ombak berikutnya, dan yang sesudahnya."
+    },
+    "filters": {
+      "title": "Filter",
+      "description": "Postingan yang disembunyikan tidak tampil di daftar mana pun dan tidak dihitung sebagai belum dibaca.",
+      "topics": {
+        "label": "Topik",
+        "hint": "Ditentukan dari tag yang diberikan feed pada postingannya serta kata dalam tautan, seperti /olahraga/. Postingan tanpa petunjuk tersebut belum dikelompokkan.",
+        "group": "Topik yang disembunyikan",
+        "hide": "Sembunyikan {{topic}}"
+      },
+      "tags": {
+        "label": "Tag",
+        "hint": "Postingan dengan tag ini dari feed-nya disembunyikan. Tambahkan lagi dengan mengklik tag pada artikel.",
+        "list": "Tag yang disembunyikan",
+        "show": "Tampilkan lagi postingan bertag {{tag}}"
+      },
+      "words": {
+        "label": "Kata dalam judul",
+        "hint": "Hanya kata utuh, huruf besar atau kecil tidak berpengaruh.",
+        "placeholder": "Tambahkan kata, mis. kripto",
+        "inputLabel": "Kata kunci untuk disaring",
+        "add": "Tambah",
+        "exists": "“{{word}}” sudah ada di filter kamu.",
+        "list": "Kata yang difilter",
+        "remove": "Hapus {{word}}",
+        "none": "Belum ada filter."
+      }
+    },
+    "importExport": {
+      "title": "Impor & ekspor feed",
+      "description": "Pindahkan langganan kamu antara Driftpost dan pembaca feed lain dengan berkas OPML. Hanya feed yang ikut, bukan postingan atau pengaturan."
+    },
+    "backup": {
+      "title": "Cadangan & pemulihan",
+      "description": "Semua dalam satu berkas: feed kamu, setiap postingan beserta status bacanya, pengaturan, dan filter. Driftpost hanya menyimpan data kamu di browser ini, jadi cadangan adalah cara untuk memindahkan atau mengamankannya.",
+      "reminder": {
+        "label": "Ingatkan saya untuk membuat cadangan",
+        "hint": "Setiap 30 hari, Driftpost akan meminta kamu mengunduh cadangan."
+      }
+    },
+    "privacy": {
+      "title": "Privasi",
+      "note": "Tidak ada akun, iklan, atau pelacakan. Feed, postingan, status baca, dan pengaturan kamu hanya disimpan di browser ini, dan tidak ada orang lain yang bisa melihatnya.",
+      "link": "Detail privasi"
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "Tempat feed kamu disimpan, apa yang terjadi jika data penjelajahan dihapus, cara memasang Driftpost sebagai aplikasi, dan lainnya.",
+      "link": "Baca FAQ"
+    },
+    "about": {
+      "title": "Tentang",
+      "intro": "Driftpost {{version}}. Gratis dan open source di bawah lisensi MIT. <repo>GitHub</repo>",
+      "contact": "Untuk pertanyaan atau masukan, silakan hubungi <mail>driftpost_app@pm.me</mail> atau <issues>kirim isu</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Font",
+    "hint": "Google Fonts dimuat dari Google, yang kemudian melihat alamat IP kamu. Font bawaan tidak menghubungi siapa pun.",
+    "builtIn": "Bawaan",
+    "anotherGoogleFont": "Font Google lainnya…",
+    "placeholder": "Nama font, mis. Lora",
+    "familyLabel": "Nama keluarga Google Fonts",
+    "useFont": "Gunakan font",
+    "cancel": "Batal",
+    "try": "Coba:",
+    "browse": "atau jelajahi <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Font diatur ke {{font}}",
+      "notFound": "“{{font}}” tidak ditemukan di Google Fonts. Periksa ejaannya di fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Unduh cadangan",
+    "restore": "Pulihkan dari cadangan",
+    "lastBackup": "Cadangan terakhir: <time>{{when}}</time>",
+    "lastBackupNever": "Cadangan terakhir: belum pernah",
+    "toast": {
+      "downloaded": "Cadangan diunduh",
+      "downloadFailed": "Cadangan tidak dapat dibuat",
+      "readFailed": "Berkas itu tidak dapat dibaca",
+      "restored": "Cadangan dipulihkan",
+      "restoreFailed": "Cadangan tidak dapat dipulihkan. Tidak ada yang diubah."
+    },
+    "confirm": {
+      "title": "Ganti semuanya dengan cadangan ini?",
+      "description": "{{summary}}. Feed, postingan, status baca, dan pengaturan kamu di browser ini saat ini akan diganti dengan milik cadangan. Unduh cadangan dulu jika ingin menyimpannya.",
+      "cancel": "Batal",
+      "action": "Ganti dan pulihkan"
+    }
+  },
+  "opml": {
+    "import": "Impor OPML",
+    "export": "Ekspor OPML",
+    "toast": {
+      "noFeeds": "Kamu belum mengikuti feed apa pun",
+      "exported_other": "{{count}} feed diekspor",
+      "tooLarge": "Berkas itu terlalu besar untuk menjadi berkas OPML",
+      "reading": "Membaca langganan…",
+      "fetching": "Mengambil feed… {{done}} dari {{total}}",
+      "failed": "Impor gagal"
+    },
+    "summary": {
+      "allFollowed": "Kamu sudah mengikuti semua feed dalam berkas itu",
+      "nothing": "Tidak ada yang bisa diimpor",
+      "imported_other": "{{count}} feed diimpor",
+      "alreadyFollowed": "{{count}} sudah diikuti",
+      "failed": "{{count}} tidak dapat dimuat saat ini"
+    },
+    "duplicateNote": "Dilewati, sudah diikuti: {{shown}}",
+    "duplicateNoteMore": "Dilewati, sudah diikuti: {{shown}} dan {{count}} lainnya"
+  },
+  "deleteData": {
+    "button": "Hapus semua data",
+    "summary": "Menghapus feed, postingan, status baca, pengaturan, dan filter kamu dari browser ini.",
+    "toast": {
+      "failed": "Tidak dapat menghapus semuanya",
+      "failedHint": "Tutup tab Driftpost lain dan coba lagi."
+    },
+    "confirm": {
+      "title": "Hapus semua data?",
+      "description": "Semua yang disimpan Driftpost di browser ini akan dihapus: feed, postingan, status baca, pengaturan, dan filter kamu. Ini tidak dapat dibatalkan, jadi unduh cadangan dulu jika kamu mungkin ingin mengembalikannya.",
+      "cancel": "Batal",
+      "action": "Hapus semuanya"
+    }
+  },
+  "backupReminder": {
+    "title": "Saatnya membuat cadangan",
+    "descriptionSince_other": "Cadangan terakhir kamu dibuat {{count}} hari lalu. Unduh feed, status baca, dan pengaturan kamu dalam satu berkas, untuk berjaga-jaga jika data browser ini terhapus.",
+    "descriptionFirst": "Driftpost hanya menyimpan semuanya di browser ini. Unduh feed, status baca, dan pengaturan kamu dalam satu berkas, untuk berjaga-jaga jika datanya terhapus.",
+    "download": "Unduh",
+    "later": "Nanti"
+  },
+  "errors": {
+    "offline": "Kamu tampaknya tidak tersambung internet",
+    "requestFailed": "Permintaan gagal ({{status}})",
+    "notFound": "Tidak ada yang ditemukan di alamat itu. Periksa lagi ({{status}})",
+    "noSuchSite": "Tidak dapat menemukan situs di alamat itu. Periksa lagi",
+    "siteBlocked": "Situs ini memblokir pembaca feed seperti Driftpost, jadi tidak dapat dibaca di sini ({{status}})",
+    "siteBusy": "Situs ini menolak terlalu banyak permintaan. Coba lagi nanti ({{status}})",
+    "siteDown": "Situs sedang tidak berfungsi dengan baik. Coba lagi nanti ({{status}})",
+    "siteError": "Situs membalas dengan galat ({{status}})",
+    "enterAddress": "Masukkan alamat situs atau feed",
+    "badAddress": "Itu tidak terlihat seperti alamat web",
+    "noFeedFound": "Tidak dapat menemukan feed di situs itu",
+    "alreadyFollowing": "Kamu sudah mengikuti {{title}}",
+    "feedNeedsName": "Beri nama untuk feed",
+    "noFeedsInFile": "Tidak ada feed dalam berkas itu",
+    "refreshFailed": "Pemuatan ulang gagal",
+    "loadFailed": "Tidak dapat memuat feed ini",
+    "notAFeed": "Ini tidak terlihat seperti feed",
+    "notABackup": "Berkas itu bukan cadangan Driftpost",
+    "backupNewer": "Cadangan ini berasal dari versi Driftpost yang lebih baru. Muat ulang halaman lalu coba lagi.",
+    "backupFeedsDamaged": "Feed dalam cadangan rusak",
+    "backupPostsDamaged": "Postingan dalam cadangan rusak",
+    "notOpml": "Berkas itu bukan berkas OPML yang valid",
+    "opmlEmpty": "Berkas OPML itu tidak memiliki langganan"
+  },
+  "time": {
+    "nowShort": "sekarang",
+    "justNow": "baru saja",
+    "minutesShort_other": "{{count}} mnt",
+    "hoursShort_other": "{{count}} j",
+    "daysShort_other": "{{count}} h",
+    "today": "hari ini",
+    "daysAgo_other": "{{count}} hari lalu"
+  },
+  "topics": {
+    "sport": "Olahraga",
+    "politics": "Politik",
+    "business": "Bisnis",
+    "entertainment": "Hiburan",
+    "technology": "Teknologi",
+    "science": "Sains & kesehatan"
+  },
+  "sizes": {
+    "s": "Kecil",
+    "m": "Standar",
+    "l": "Besar",
+    "xl": "Sangat besar",
+    "xxl": "Sangat besar sekali",
+    "xxxl": "Terbesar"
+  },
+  "lineHeights": {
+    "compact": "Rapat",
+    "default": "Standar",
+    "relaxed": "Lega"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Gambar",
+      "hint": "Gambar postingan jika ada, jika tidak ikon feed."
+    },
+    "icon": {
+      "label": "Ikon feed",
+      "hint": "Ikon feed dalam kotak berwarna, untuk setiap postingan."
+    },
+    "none": {
+      "label": "Tidak ada",
+      "hint": "Hanya teks: judul memakai seluruh lebar."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Di aplikasi",
+      "hint": "Teks artikel, dengan tata letak Driftpost sendiri."
+    },
+    "tab": {
+      "label": "Tab baru",
+      "hint": "Situs artikel di tab browser baru."
+    }
+  },
+  "fonts": {
+    "system": "Sistem",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Berita",
+      "tech": "Teknologi",
+      "security": "Keamanan",
+      "programming": "Pemrograman",
+      "ai": "AI",
+      "science": "Sains",
+      "business": "Bisnis",
+      "sport": "Olahraga",
+      "gaming": "Gim",
+      "design": "Desain",
+      "culture": "Budaya",
+      "food": "Makanan",
+      "comics": "Komik"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Berita utama dari BBC",
+        "bBCNewsWorld": "Berita dunia dari BBC",
+        "theGuardianWorld": "Berita dunia dari The Guardian",
+        "aBCTopStories": "Berita utama dari ABC Australia",
+        "aBCWorld": "Berita dunia dari ABC",
+        "theConversationAU": "Akademisi Australia menjelaskan berita dengan kata-kata mereka sendiri",
+        "theConversationUK": "Akademisi Inggris menjelaskan berita dengan kata-kata mereka sendiri",
+        "theConversationUS": "Akademisi AS menjelaskan berita dengan kata-kata mereka sendiri",
+        "nPRNews": "Berita radio publik AS",
+        "theNewYorkTimes": "Berita dari halaman utama",
+        "nYTWorld": "Berita dunia dari Times",
+        "washingtonPostWorld": "Berita dunia dari Post",
+        "axios": "Ulasan singkat berita hari ini",
+        "proPublica": "Jurnalisme investigatif",
+        "theAtlantic": "Gagasan, politik, dan budaya",
+        "theNewYorker": "Liputan, esai, dan fiksi",
+        "vox": "Berita yang dijelaskan",
+        "deutscheWelle": "Penyiar internasional Jerman",
+        "leMonde": "Berita Prancis, dalam bahasa Prancis",
+        "timesOfIndia": "Berita utama dari India"
+      },
+      "tech": {
+        "theVerge": "Teknologi, sains, dan budaya",
+        "arsTechnica": "Berita teknologi mendalam",
+        "techCrunch": "Startup dan bisnis teknologi",
+        "wired": "Cara teknologi mengubah dunia",
+        "techmeme": "Berita teknologi terpenting hari ini",
+        "404Media": "Jurnalisme teknologi independen",
+        "mITTechnologyReview": "Teknologi yang sedang berkembang",
+        "daringFireball": "Opini tentang Apple dan teknologi",
+        "engadget": "Gawai dan teknologi konsumen",
+        "9to5Mac": "Berita Apple",
+        "9to5Google": "Berita Google dan Android",
+        "macRumors": "Berita dan rumor Mac serta iPhone",
+        "lifehacker": "Tips agar pekerjaan beres",
+        "hackerNews": "Tautan yang divoting oleh pembaca Hacker News",
+        "slashdot": "Berita untuk para geek",
+        "productHunt": "Produk baru, setiap hari"
+      },
+      "security": {
+        "krebsOnSecurity": "Investigasi kejahatan siber",
+        "schneierOnSecurity": "Esai keamanan dan privasi",
+        "theHackerNews": "Berita keamanan siber",
+        "darkReading": "Keamanan untuk profesional"
+      },
+      "programming": {
+        "theGitHubBlog": "Berita dari GitHub",
+        "thePragmaticEngineer": "Rekayasa perangkat lunak dan karier teknologi",
+        "martinFowler": "Desain dan arsitektur perangkat lunak",
+        "simonWillison": "Python, data, dan alat AI",
+        "codingHorror": "Pemrograman dan manusia",
+        "smashingMagazine": "Desain dan pengembangan web",
+        "cSSTricks": "Tips dan trik front-end",
+        "realPython": "Tutorial Python",
+        "dEVCommunity": "Postingan dari developer",
+        "theCloudflareBlog": "Jaringan, keamanan, dan web",
+        "kubernetes": "Berita dari proyek Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Pengumuman dari OpenAI",
+        "googleDeepMind": "Riset dari Google DeepMind",
+        "huggingFaceBlog": "Model dan alat terbuka",
+        "oneUsefulThing": "Ethan Mollick tentang menggunakan AI",
+        "importAI": "Buletin riset AI mingguan"
+      },
+      "science": {
+        "nASA": "Berita dari NASA",
+        "nature": "Riset dan berita dari Nature",
+        "scientificAmerican": "Sains untuk semua orang",
+        "scienceDaily": "Berita riset terbaru",
+        "newScientist": "Berita sains dan teknologi",
+        "scienceNews": "Jurnalisme sains independen",
+        "physOrg": "Fisika, antariksa, dan lainnya",
+        "nautilus": "Sains yang terhubung dengan budaya",
+        "pewResearchCenter": "Data tentang masyarakat dan tren"
+      },
+      "business": {
+        "wSJMarkets": "Berita pasar dari Journal",
+        "theEconomistWorldThisWeek": "Berita pekan ini secara ringkas",
+        "theEconomistFinance": "Keuangan dan ekonomi",
+        "financialTimes": "Berita bisnis internasional",
+        "cNBC": "Berita utama dan analisis",
+        "fastCompany": "Bisnis, desain, dan inovasi",
+        "fortune": "Berita bisnis",
+        "sethSBlog": "Tulisan harian singkat tentang pemasaran dan pekerjaan",
+        "aBCBusiness": "Berita bisnis dari ABC"
+      },
+      "sport": {
+        "bBCSport": "Olahraga dari BBC",
+        "theGuardianFootball": "Berita dan laporan sepak bola",
+        "theAthletic": "Jurnalisme olahraga",
+        "formula1": "Berita F1 terbaru",
+        "yahooSports": "Berita utama olahraga",
+        "aBCSport": "Olahraga dari ABC"
+      },
+      "gaming": {
+        "polygon": "Gim dan hiburan",
+        "pCGamer": "Berita gim PC",
+        "iGN": "Berita dan ulasan gim",
+        "rockPaperShotgun": "Gim PC",
+        "eurogamer": "Berita dan ulasan gim"
+      },
+      "design": {
+        "designMilk": "Desain modern",
+        "colossal": "Seni dan budaya visual",
+        "itSNiceThat": "Karya kreatif",
+        "uXCollective": "Tulisan tentang desain UX",
+        "dezeen": "Arsitektur, interior, dan desain",
+        "designboom": "Arsitektur, desain, dan seni",
+        "creativeBloq": "Seni, desain, dan alat kreatif",
+        "creativeBoom": "Desain grafis, ilustrasi, dan karier kreatif",
+        "nielsenNormanGroup": "Saran UX berbasis riset",
+        "sidebar": "Lima tautan desain setiap hari",
+        "codrops": "Desain web dan kode kreatif",
+        "core77": "Desain industri",
+        "abduzeedo": "Inspirasi desain",
+        "yankoDesign": "Desain produk",
+        "pRINT": "Desain grafis dan budaya visual",
+        "typewolf": "Font dan tipografi dalam penggunaan",
+        "aListApart": "Desain dan konten web, dulu dan sekarang"
+      },
+      "culture": {
+        "atlasObscura": "Tempat dan cerita yang menarik",
+        "openCulture": "Budaya dan pendidikan gratis",
+        "variety": "Industri film, TV, dan musik",
+        "pitchfork": "Berita musik",
+        "aBCCulture": "Hiburan dan budaya dari ABC"
+      },
+      "food": {
+        "bonAppTit": "Resep dan cerita makanan",
+        "smittenKitchen": "Masakan rumahan",
+        "budgetBytes": "Resep murah dan enak",
+        "minimalistBaker": "Resep nabati yang sederhana"
+      },
+      "comics": {
+        "xkcd": "Romansa, sindiran, matematika, dan bahasa",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Komik kecil yang absurd",
+        "existentialComics": "Lelucon filsafat",
+        "pennyArcade": "Komik tentang gim",
+        "gunnerkriggCourt": "Cerita fantasi yang sudah lama berjalan",
+        "orderOfTheStick": "Saga fantasi tokoh stik"
+      }
+    }
+  },
+  "views": {
+    "all": "Semua postingan",
+    "today": "Hari ini",
+    "yesterday": "Kemarin"
+  },
+  "calm": {
+    "0": "Tarik napas. Hembuskan.",
+    "1": "Pasang surut bisa menunggu.",
+    "2": "Saatnya melihat ke luar jendela.",
+    "3": "Ayo regangkan kaki.",
+    "4": "Internet akan tetap ada nanti.",
+    "5": "Mungkin buat secangkir teh.",
+    "6": "Tidak ada yang perlu dikejar.",
+    "7": "Istirahatkan matamu.",
+    "8": "Minum segelas air.",
+    "9": "Cukup untuk sekarang.",
+    "10": "Keluarlah sebentar.",
+    "11": "Tenang itu baik.",
+    "12": "Luruskan kakimu.",
+    "13": "Hening juga bagus.",
+    "14": "Biarkan pikiranmu mengalir."
+  }
+}

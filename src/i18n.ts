@@ -10,12 +10,19 @@ const resources = Object.fromEntries(
   Object.entries(files).map(([path, file]) => [path.match(/([\w-]+)\.json$/)![1], { translation: file.default }]),
 );
 
+// Browsers that say plain Norwegian mean Bokmål in practice.
+const ALIASES: Record<string, string> = { no: "nb" };
+
 function preferredLanguage(): string {
   const available = Object.keys(resources);
   for (const tag of navigator.languages ?? [navigator.language]) {
-    if (available.includes(tag)) return tag;
-    const base = tag.split("-")[0];
-    if (available.includes(base)) return base;
+    // Try the full tag, then shorter ones: "sr-Latn-RS" → "sr-Latn" → "sr".
+    const parts = tag.split("-");
+    for (let n = parts.length; n > 0; n--) {
+      const candidate = parts.slice(0, n).join("-");
+      const code = ALIASES[candidate] ?? candidate;
+      if (available.includes(code)) return code;
+    }
   }
   return "en";
 }

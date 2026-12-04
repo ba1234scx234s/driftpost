@@ -1,0 +1,687 @@
+{
+  "app": {
+    "markedRead_zero": "Wedi marcio dim post fel wedi'i ddarllen",
+    "markedRead_one": "Wedi marcio {{count}} post fel wedi'i ddarllen",
+    "markedRead_two": "Wedi marcio {{count}} post fel wedi'i ddarllen",
+    "markedRead_few": "Wedi marcio {{count}} post fel wedi'i ddarllen",
+    "markedRead_many": "Wedi marcio {{count}} post fel wedi'i ddarllen",
+    "markedRead_other": "Wedi marcio {{count}} post fel wedi'i ddarllen",
+    "undo": "Dadwneud",
+    "newPosts_zero": "Dim post newydd",
+    "newPosts_one": "{{count}} post newydd",
+    "newPosts_two": "{{count}} post newydd",
+    "newPosts_few": "{{count}} post newydd",
+    "newPosts_many": "{{count}} post newydd",
+    "newPosts_other": "{{count}} post newydd",
+    "allCaughtUp": "Rwyt ti'n gyfoes â phopeth",
+    "configure": "Gosodiadau",
+    "discover": "Darganfod",
+    "allPosts": "Pob post",
+    "goToAllPosts": "Driftpost, i bob post",
+    "close": "Cau",
+    "followSite": "Dilyn gwefan",
+    "importOpml": "Mewnforio OPML",
+    "menu": "Dewislen",
+    "menuDescription": "Dy borthiannau, Darganfod a Gosodiadau",
+    "openMenu": "Agor y ddewislen",
+    "updated": "Wedi'i ddiweddaru {{time}}",
+    "markAllRead": "Marcio popeth fel wedi'i ddarllen",
+    "refreshFeeds": "Adnewyddu porthiannau",
+    "refresh": "Adnewyddu"
+  },
+  "sidebar": {
+    "feeds": "Porthiannau",
+    "allPosts": "Pob post",
+    "yesterday": "Ddoe",
+    "today": "Heddiw",
+    "hideReadFeeds": "Cuddio porthiannau wedi'u darllen",
+    "readFeeds_zero": "Dim porthiant wedi'i ddarllen",
+    "readFeeds_one": "{{count}} porthiant wedi'i ddarllen",
+    "readFeeds_two": "{{count}} porthiant wedi'i ddarllen",
+    "readFeeds_few": "{{count}} porthiant wedi'i ddarllen",
+    "readFeeds_many": "{{count}} porthiant wedi'i ddarllen",
+    "readFeeds_other": "{{count}} porthiant wedi'i ddarllen",
+    "empty": "Ychwanega wefan uchod i ddechrau darllen.",
+    "refreshFailed": "Methodd yr adnewyddu diwethaf",
+    "drag": {
+      "start": "Yn symud {{title}}",
+      "end": "Wedi symud {{title}}",
+      "cancel": "Mae {{title}} yn aros lle'r oedd"
+    }
+  },
+  "feedMenu": {
+    "options": "Dewisiadau ar gyfer {{title}}",
+    "rename": "Ailenwi…",
+    "moveUp": "Symud i fyny",
+    "moveDown": "Symud i lawr",
+    "unfollowMenu": "Dad-ddilyn…",
+    "cancel": "Canslo",
+    "unfollow": {
+      "title": "Dad-ddilyn {{title}}?",
+      "description": "Mae ei bostiau'n cael eu tynnu o Driftpost. Gelli di ei ddilyn eto yn nes ymlaen.",
+      "done": "Wedi dad-ddilyn {{title}}",
+      "confirm": "Dad-ddilyn"
+    },
+    "renameDialog": {
+      "title": "Ailenwi porthiant",
+      "description": "Dim ond yr enw yn Driftpost sy'n newid. Mae adnewyddiadau'n cadw dy enw di.",
+      "label": "Enw'r porthiant",
+      "save": "Cadw"
+    }
+  },
+  "addFeed": {
+    "following": "Yn dilyn {{title}}",
+    "show": "Dangos",
+    "error": "Methu dilyn y wefan honno",
+    "placeholder": "Gwefan neu borthiant",
+    "follow": "Dilyn"
+  },
+  "welcome": {
+    "heading": "Croeso i Driftpost",
+    "tagline": "Darllenydd tawel ar gyfer blogiau a gwefannau newyddion.",
+    "points": {
+      "noAccount": {
+        "title": "Dim cyfrif, dim mewngofnodi",
+        "text": "Does dim i'w gofrestru ar ei gyfer. Agora Driftpost a dechrau darllen."
+      },
+      "noServer": {
+        "title": "Dim byd wedi'i gadw ar weinydd",
+        "text": "Mae dy borthiannau, statws darllen a gosodiadau yn aros yn y porwr hwn yn unig. Does neb arall yn gallu eu gweld."
+      },
+      "noAds": {
+        "title": "Dim hysbysebion, dim olrhain",
+        "text": "Does neb yn gwylio beth rwyt ti'n ei ddarllen, ac nid yw dim ar y dudalen yn ceisio dy berswadio i brynu rhywbeth."
+      },
+      "noAlgorithm": {
+        "title": "Dim algorithm",
+        "text": "Dim ond y postiau o'r gwefannau rwyt ti'n eu dewis, y rhai mwyaf newydd yn gyntaf. Does dim yn cael ei raddio, ei hybu na'i hyrwyddo."
+      },
+      "noAi": {
+        "title": "Dim AI sy'n dysgu amdanat ti",
+        "text": "Dim asiantau AI, a dim byd sy'n dysgu o'r hyn rwyt ti'n ei ddarllen nac yn llunio proffil ohonot ti."
+      },
+      "calm": {
+        "title": "Darllen tawel",
+        "text": "Erthyglau llawn mewn darllenydd glân, a hidlyddion ar gyfer pynciau a geiriau y byddai'n well gen ti eu hosgoi."
+      }
+    },
+    "discover": "Darganfod porthiannau i'w dilyn",
+    "importOpml": "Mewnforio OPML",
+    "restoreBackup": "Adfer copi wrth gefn Driftpost",
+    "openMenu": "Neu <menu>agor y ddewislen</menu> a gludo cyfeiriad unrhyw wefan."
+  },
+  "discover": {
+    "intro": "Porthiannau poblogaidd i ddechrau arni. Dilyn ychydig, yna dod yn ôl unrhyw bryd.",
+    "search": "Chwilio porthiannau",
+    "categories": "Categorïau",
+    "all": "Pob un",
+    "noMatch": "Does dim porthiant yn cyfateb i “{{query}}”. Gelli di ddilyn unrhyw wefan o hyd: pwyso + wrth ymyl logo Driftpost a gludo ei chyfeiriad.",
+    "following": "Yn dilyn {{title}}",
+    "show": "Dangos",
+    "alreadyFollow": "Rwyt ti eisoes yn dilyn {{title}}",
+    "followError": "Methu dilyn {{title}}",
+    "showFeed": "Dangos {{title}}",
+    "followFeed": "Dilyn {{title}}",
+    "followingBtn": "Yn dilyn",
+    "follow": "Dilyn"
+  },
+  "kofi": {
+    "heading": "Yn mwynhau Driftpost?",
+    "body": "Mae'n rhad ac am ddim, heb hysbysebion na olrhain. Os hoffet ei gefnogi, gelli di brynu coffi rhew i mi.",
+    "buttonAlt": "Cefnogi fi ar Ko-fi"
+  },
+  "endCard": {
+    "heading": "Dyna'r post olaf",
+    "in": "yn {{name}}",
+    "unreadHere_zero": "Does dim post heb ei ddarllen yn uwch yn y rhestr.",
+    "unreadHere_one": "Mae {{count}} post heb ei ddarllen yn dal yn uwch yn y rhestr.",
+    "unreadHere_two": "Mae {{count}} post heb ei ddarllen yn dal yn uwch yn y rhestr.",
+    "unreadHere_few": "Mae {{count}} post heb ei ddarllen yn dal yn uwch yn y rhestr.",
+    "unreadHere_many": "Mae {{count}} post heb ei ddarllen yn dal yn uwch yn y rhestr.",
+    "unreadHere_other": "Mae {{count}} post heb ei ddarllen yn dal yn uwch yn y rhestr.",
+    "caughtUpHere": "Rwyt ti'n gyfoes yma.",
+    "nextTitle": "Nesaf: {{title}} (→)",
+    "next": "Nesaf: {{title}}",
+    "back": "Yn ôl at y rhestr"
+  },
+  "list": {
+    "empty": {
+      "today": "Dim byd newydd heddiw eto. Mae postiau heddiw'n cyrraedd wrth i'r porthiannau ddiweddaru.",
+      "yesterday": "Dim byd o ddoe.",
+      "default": "Dim byd yma eto. Mae postiau newydd yn cyrraedd wrth i'r porthiannau ddiweddaru."
+    },
+    "previewLabel": "Rhagolwg o bost yn dy restrau",
+    "unread": "Heb ei ddarllen",
+    "caughtUp": "Rwyt ti'n gyfoes.",
+    "sample": {
+      "title": "Beth adawodd y llanw ar ôl",
+      "summary": "Dim brys a dim byd i'w ddal i fyny ag ef. Gwna goffi, cael hyd i le tawel a darllen ar gyflymder y tonnau."
+    }
+  },
+  "reader": {
+    "article": "Erthygl",
+    "backToList": "Yn ôl i'r rhestr",
+    "previous": "Erthygl flaenorol",
+    "next": "Erthygl nesaf",
+    "openOriginal": "Agor y gwreiddiol",
+    "close": "Cau'r erthygl",
+    "closeTooltip": "Cau (Esc)",
+    "loadingFull": "Wrthi'n llwytho'r erthygl lawn…",
+    "fullFailed": "Dim ond rhagolwg mae'r porthiant hwn yn ei rannu, ac nid oedd modd llwytho'r erthygl lawn.",
+    "readOnSite": "Darllen ar y wefan",
+    "youtube": {
+      "watch": "Gwylio ar YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "Mae “{{word}}” eisoes yn dy hidlyddion",
+    "hiding": "Yn cuddio postiau gyda “{{word}}” yn y teitl",
+    "undo": "Dadwneud",
+    "toolbar": "Ychwanega hidlydd",
+    "add": "Ychwanegu hidlydd “{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Tagiau",
+    "topicDescription": "Pwnc, wedi'i benderfynu o'r tagiau a'r ddolen",
+    "hideOptions": "{{label}}: opsiynau cuddio",
+    "topic": "Pwnc",
+    "feedTag": "Tag o'r porthiant",
+    "hideTopic": "Cuddio pob post {{label}}",
+    "hideTag": "Cuddio postiau wedi'u tagio “{{label}}”",
+    "hidingTopic": "Yn cuddio postiau {{label}}",
+    "changeAnytime": "Newid hyn unrhyw bryd yn Gosodiadau → Hidlyddion.",
+    "undo": "Dadwneud",
+    "alreadyHidden": "Mae postiau wedi'u tagio “{{tag}}” eisoes wedi'u cuddio",
+    "hidingTag": "Yn cuddio postiau wedi'u tagio “{{tag}}”"
+  },
+  "settings": {
+    "nav": "Gosodiadau",
+    "preview": "Rhagolwg",
+    "custom": "Personol",
+    "appearance": {
+      "title": "Golwg",
+      "theme": "Thema",
+      "light": "Golau",
+      "dark": "Tywyll",
+      "system": "System",
+      "textSize": {
+        "label": "Maint y testun",
+        "hint": "Ar gyfer yr holl destun yn Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Rhestr erthyglau",
+      "hideRead": {
+        "label": "Cuddio postiau wedi'u darllen",
+        "hint": "Mae postiau rwyt ti'n eu hagor yn aros yn weladwy nes i ti newid i restr arall."
+      },
+      "readOnScroll": {
+        "label": "Marcio fel wedi'i ddarllen wrth sgrolio heibio",
+        "hint": "Mae postiau heb eu darllen yn cyfrif fel wedi'u darllen unwaith y byddant yn sgrolio i fyny allan o'r golwg."
+      },
+      "colorDots": {
+        "label": "Lliwio dotiau heb eu darllen",
+        "hint": "Mae'r dot wrth ymyl postiau heb eu darllen yn cymryd prif liw eicon y porthiant."
+      },
+      "descriptions": {
+        "label": "Dangos disgrifiadau",
+        "hint": "Y testun byr o dan bob teitl yn dy restrau."
+      },
+      "thumbnails": "Bawdlunau"
+    },
+    "reading": {
+      "title": "Darllen",
+      "openInApp": "Agor erthyglau yn yr ap",
+      "hideSidebar": {
+        "label": "Cuddio'r bar ochr wrth ddarllen",
+        "hint": "Gydag erthygl ar agor, mae'r rhestr a'r erthygl yn cymryd yr holl sgrin. Mae dy borthiannau yn y ddewislen."
+      },
+      "loadPictures": {
+        "label": "Llwytho lluniau",
+        "hint": "Mae lluniau mewn erthyglau yn llwytho o'r gwefannau sy'n eu cyhoeddi, felly mae'r gwefannau hynny'n gweld dy gyfeiriad IP."
+      },
+      "lineHeight": {
+        "label": "Uchder llinell",
+        "hint": "Y bwlch rhwng llinellau testun erthygl.",
+        "custom": "Uchder llinell wedi'i deilwra"
+      },
+      "previewLabel": "Rhagolwg o destun erthygl",
+      "sample": "Mae'r llanw'n mynd allan yn araf yn hwyr y prynhawn, gan adael y tywod yn llyfn ac yn dywyll. Mae gwylanod yn cerdded ar ymyl y dŵr heb unrhyw frys, ac mae'r golau'n troi o wyn i aur. Does dim byd i'w ddal i fyny arno yma, dim ond y don nesaf, a'r un ar ei hôl."
+    },
+    "filters": {
+      "title": "Hidlyddion",
+      "description": "Nid yw postiau cudd yn ymddangos mewn unrhyw restr ac nid ydynt yn cyfrif fel heb eu darllen.",
+      "topics": {
+        "label": "Pynciau",
+        "hint": "Wedi'u penderfynu o'r tagiau y mae porthiannau'n eu rhoi i'w postiau, a geiriau yn y ddolen, fel /chwaraeon/. Nid yw postiau heb yr arwyddion hynny wedi'u didoli eto.",
+        "group": "Pynciau i'w cuddio",
+        "hide": "Cuddio {{topic}}"
+      },
+      "tags": {
+        "label": "Tagiau",
+        "hint": "Mae postiau gyda'r tagiau hyn o'u porthiant yn cael eu cuddio. Ychwanega ragor drwy glicio tag ar erthygl.",
+        "list": "Tagiau cudd",
+        "show": "Dangos postiau wedi'u tagio {{tag}} eto"
+      },
+      "words": {
+        "label": "Geiriau yn y teitl",
+        "hint": "Geiriau cyfan yn unig, does dim ots am briflythrennau na llythrennau bach.",
+        "placeholder": "Ychwanega air, e.e. crypto",
+        "inputLabel": "Allweddair i'w hidlo",
+        "add": "Ychwanegu",
+        "exists": "Mae “{{word}}” eisoes yn dy hidlyddion.",
+        "list": "Geiriau wedi'u hidlo",
+        "remove": "Tynnu {{word}}",
+        "none": "Dim hidlyddion eto."
+      }
+    },
+    "importExport": {
+      "title": "Mewnforio ac allforio porthiannau",
+      "description": "Symuda dy danysgrifiadau rhwng Driftpost a darllenwyr porthiant eraill gyda ffeil OPML. Dim ond y porthiannau sy'n dod gyda, nid postiau na gosodiadau."
+    },
+    "backup": {
+      "title": "Copi wrth gefn ac adfer",
+      "description": "Popeth mewn un ffeil: dy borthiannau, pob post gyda'i statws darllen, dy osodiadau a'th hidlyddion. Dim ond yn y porwr hwn y mae Driftpost yn cadw dy ddata, felly copi wrth gefn yw'r ffordd i'w symud neu'i gadw'n ddiogel.",
+      "reminder": {
+        "label": "Atgoffa fi i wneud copi wrth gefn",
+        "hint": "Bob 30 diwrnod, mae Driftpost yn gofyn i ti lawrlwytho copi wrth gefn."
+      }
+    },
+    "privacy": {
+      "title": "Preifatrwydd",
+      "note": "Does dim cyfrifon, hysbysebion nac olrhain. Mae dy borthiannau, postiau, statws darllen a gosodiadau yn cael eu cadw yn y porwr hwn yn unig, ac ni all neb arall eu gweld.",
+      "link": "Manylion preifatrwydd"
+    },
+    "faq": {
+      "title": "Cwestiynau Cyffredin",
+      "description": "Ble mae dy borthiannau'n cael eu cadw, beth sy'n digwydd os wyt yn clirio dy ddata pori, sut i osod Driftpost fel ap, a mwy.",
+      "link": "Darllen y Cwestiynau Cyffredin"
+    },
+    "about": {
+      "title": "Ynglŷn â",
+      "intro": "Driftpost {{version}}. Am ddim ac yn ffynhonnell agored o dan drwydded MIT. <repo>GitHub</repo>",
+      "contact": "Ar gyfer cwestiynau neu adborth, cysyllta â <mail>driftpost_app@pm.me</mail> neu <issues>cyflwyna broblem</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Ffont",
+    "hint": "Mae ffontiau Google yn cael eu llwytho o Google, sy'n gweld dy gyfeiriad IP wedyn. Nid yw ffontiau adeiledig yn cysylltu ag unrhyw un.",
+    "builtIn": "Adeiledig",
+    "anotherGoogleFont": "Ffont Google arall…",
+    "placeholder": "Enw ffont, e.e. Lora",
+    "familyLabel": "Enw teulu ffontiau Google",
+    "useFont": "Defnyddio'r ffont",
+    "cancel": "Canslo",
+    "try": "Rhowch gynnig ar:",
+    "browse": "neu pori <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Ffont wedi'i osod i {{font}}",
+      "notFound": "Methu dod o hyd i “{{font}}” ar Google Fonts. Gwiria’r sillafu ar fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Lawrlwytho copi wrth gefn",
+    "restore": "Adfer o gopi wrth gefn",
+    "lastBackup": "Copi wrth gefn diwethaf: <time>{{when}}</time>",
+    "lastBackupNever": "Copi wrth gefn diwethaf: byth",
+    "toast": {
+      "downloaded": "Lawrlwythwyd y copi wrth gefn",
+      "downloadFailed": "Methu creu'r copi wrth gefn",
+      "readFailed": "Methu darllen y ffeil honno",
+      "restored": "Adferwyd y copi wrth gefn",
+      "restoreFailed": "Methu adfer y copi wrth gefn. Ni newidiwyd dim."
+    },
+    "confirm": {
+      "title": "Disodli popeth gyda'r copi wrth gefn hwn?",
+      "description": "{{summary}}. Mae dy borthiannau, postiau, statws darllen a gosodiadau presennol yn y porwr hwn yn cael eu disodli gan rai'r copi wrth gefn. Lawrlwytha gopi wrth gefn yn gyntaf os wyt eisiau eu cadw.",
+      "cancel": "Canslo",
+      "action": "Disodli ac adfer"
+    }
+  },
+  "opml": {
+    "import": "Mewnforio OPML",
+    "export": "Allforio OPML",
+    "toast": {
+      "noFeeds": "Dwyt ti ddim yn dilyn unrhyw borthiant eto",
+      "exported_zero": "Wedi allforio {{count}} porthiant",
+      "exported_one": "Wedi allforio {{count}} porthiant",
+      "exported_two": "Wedi allforio {{count}} porthiant",
+      "exported_few": "Wedi allforio {{count}} porthiant",
+      "exported_many": "Wedi allforio {{count}} porthiant",
+      "exported_other": "Wedi allforio {{count}} porthiant",
+      "tooLarge": "Mae'r ffeil honno'n rhy fawr i fod yn ffeil OPML",
+      "reading": "Wrthi'n darllen tanysgrifiadau…",
+      "fetching": "Wrthi'n nôl porthiannau… {{done}} o {{total}}",
+      "failed": "Methodd y mewnforio"
+    },
+    "summary": {
+      "allFollowed": "Rwyt ti eisoes yn dilyn pob porthiant yn y ffeil honno",
+      "nothing": "Dim byd i'w fewnforio",
+      "imported_zero": "Wedi mewnforio {{count}} porthiant",
+      "imported_one": "Wedi mewnforio {{count}} porthiant",
+      "imported_two": "Wedi mewnforio {{count}} porthiant",
+      "imported_few": "Wedi mewnforio {{count}} porthiant",
+      "imported_many": "Wedi mewnforio {{count}} porthiant",
+      "imported_other": "Wedi mewnforio {{count}} porthiant",
+      "alreadyFollowed": "{{count}} eisoes yn cael eu dilyn",
+      "failed": "Methu llwytho {{count}} ar hyn o bryd"
+    },
+    "duplicateNote": "Wedi'u hepgor, eisoes yn cael eu dilyn: {{shown}}",
+    "duplicateNoteMore": "Wedi'u hepgor, eisoes yn cael eu dilyn: {{shown}} a {{count}} yn rhagor"
+  },
+  "deleteData": {
+    "button": "Dileu pob data",
+    "summary": "Yn tynnu dy borthiannau, postiau, statws darllen, gosodiadau a hidlyddion o'r porwr hwn.",
+    "toast": {
+      "failed": "Methu dileu popeth",
+      "failedHint": "Cau tabiau eraill Driftpost a rhoi cynnig arall arni."
+    },
+    "confirm": {
+      "title": "Dileu pob data?",
+      "description": "Caiff popeth y mae Driftpost yn ei gadw yn y porwr hwn ei ddileu: dy borthiannau, postiau, statws darllen, gosodiadau a hidlyddion. Ni ellir dadwneud hyn, felly lawrlwytha gopi wrth gefn yn gyntaf os wyt efallai eisiau nhw'n ôl.",
+      "cancel": "Canslo",
+      "action": "Dileu popeth"
+    }
+  },
+  "backupReminder": {
+    "title": "Amser copi wrth gefn",
+    "descriptionSince_zero": "Dy gopi wrth gefn diwethaf oedd heddiw. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionSince_one": "Dy gopi wrth gefn diwethaf oedd {{count}} diwrnod yn ôl. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionSince_two": "Dy gopi wrth gefn diwethaf oedd {{count}} diwrnod yn ôl. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionSince_few": "Dy gopi wrth gefn diwethaf oedd {{count}} diwrnod yn ôl. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionSince_many": "Dy gopi wrth gefn diwethaf oedd {{count}} diwrnod yn ôl. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionSince_other": "Dy gopi wrth gefn diwethaf oedd {{count}} diwrnod yn ôl. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i ddata'r porwr hwn gael ei glirio.",
+    "descriptionFirst": "Mae Driftpost yn cadw popeth yn y porwr hwn yn unig. Lawrlwytha dy borthiannau, statws darllen a gosodiadau mewn un ffeil, rhag ofn i'w ddata gael ei glirio.",
+    "download": "Lawrlwytho",
+    "later": "Yn nes ymlaen"
+  },
+  "errors": {
+    "offline": "Mae'n ymddangos dy fod all-lein",
+    "requestFailed": "Methodd y cais ({{status}})",
+    "notFound": "Dim byd wedi'i ganfod yn y cyfeiriad hwnnw. Gwirio ei fod yn gywir ({{status}})",
+    "noSuchSite": "Methu dod o hyd i wefan yn y cyfeiriad hwnnw. Gwirio ei fod yn gywir",
+    "siteBlocked": "Mae'r wefan hon yn rhwystro darllenwyr porthiant fel Driftpost, felly ni ellir ei darllen yma ({{status}})",
+    "siteBusy": "Mae'r wefan yn gwrthod gormod o geisiadau. Rhoi cynnig arall arni yn nes ymlaen ({{status}})",
+    "siteDown": "Nid yw'r wefan yn gweithio'n iawn ar hyn o bryd. Rhoi cynnig arall arni yn nes ymlaen ({{status}})",
+    "siteError": "Atebodd y wefan gyda gwall ({{status}})",
+    "enterAddress": "Rho gyfeiriad gwefan neu borthiant",
+    "badAddress": "Nid yw hynny'n edrych fel cyfeiriad gwe",
+    "noFeedFound": "Methu dod o hyd i borthiant ar y wefan honno",
+    "alreadyFollowing": "Rwyt ti eisoes yn dilyn {{title}}",
+    "feedNeedsName": "Rho enw i'r porthiant",
+    "noFeedsInFile": "Dim porthiannau wedi'u canfod yn y ffeil honno",
+    "refreshFailed": "Methodd yr adnewyddu",
+    "loadFailed": "Methu llwytho'r porthiant hwn",
+    "notAFeed": "Nid yw hyn yn edrych fel porthiant",
+    "notABackup": "Nid copi wrth gefn Driftpost yw'r ffeil honno",
+    "backupNewer": "Mae'r copi wrth gefn hwn o fersiwn newydd o Driftpost. Ail-lwytha'r dudalen a rhoi cynnig arall arni.",
+    "backupFeedsDamaged": "Mae porthiannau'r copi wrth gefn wedi'u difrodi",
+    "backupPostsDamaged": "Mae postiau'r copi wrth gefn wedi'u difrodi",
+    "notOpml": "Nid yw'r ffeil honno'n ffeil OPML ddilys",
+    "opmlEmpty": "Does dim tanysgrifiadau yn y ffeil OPML honno"
+  },
+  "time": {
+    "nowShort": "nawr",
+    "justNow": "newydd",
+    "minutesShort_zero": "{{count}}m",
+    "minutesShort_one": "{{count}}m",
+    "minutesShort_two": "{{count}}m",
+    "minutesShort_few": "{{count}}m",
+    "minutesShort_many": "{{count}}m",
+    "minutesShort_other": "{{count}}m",
+    "hoursShort_zero": "{{count}}h",
+    "hoursShort_one": "{{count}}h",
+    "hoursShort_two": "{{count}}h",
+    "hoursShort_few": "{{count}}h",
+    "hoursShort_many": "{{count}}h",
+    "hoursShort_other": "{{count}}h",
+    "daysShort_zero": "{{count}}d",
+    "daysShort_one": "{{count}}d",
+    "daysShort_two": "{{count}}d",
+    "daysShort_few": "{{count}}d",
+    "daysShort_many": "{{count}}d",
+    "daysShort_other": "{{count}}d",
+    "today": "heddiw",
+    "daysAgo_zero": "{{count}} diwrnod yn ôl",
+    "daysAgo_one": "{{count}} diwrnod yn ôl",
+    "daysAgo_two": "{{count}} diwrnod yn ôl",
+    "daysAgo_few": "{{count}} diwrnod yn ôl",
+    "daysAgo_many": "{{count}} diwrnod yn ôl",
+    "daysAgo_other": "{{count}} diwrnod yn ôl"
+  },
+  "topics": {
+    "sport": "Chwaraeon",
+    "politics": "Gwleidyddiaeth",
+    "business": "Busnes",
+    "entertainment": "Adloniant",
+    "technology": "Technoleg",
+    "science": "Gwyddoniaeth ac iechyd"
+  },
+  "sizes": {
+    "s": "Bach",
+    "m": "Arferol",
+    "l": "Mawr",
+    "xl": "Mawr iawn",
+    "xxl": "Enfawr",
+    "xxxl": "Mwyaf"
+  },
+  "lineHeights": {
+    "compact": "Cryno",
+    "default": "Arferol",
+    "relaxed": "Hamddenol"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Llun",
+      "hint": "Llun y post pan fydd un, fel arall eicon y porthiant."
+    },
+    "icon": {
+      "label": "Eicon porthiant",
+      "hint": "Eicon y porthiant ar deilsen yn ei liw ar gyfer pob post."
+    },
+    "none": {
+      "label": "Dim",
+      "hint": "Dim ond y testun: mae teitlau'n defnyddio'r lled llawn."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Yn yr ap",
+      "hint": "Testun yr erthygl, yng nghynllun Driftpost ei hun."
+    },
+    "tab": {
+      "label": "Tab newydd",
+      "hint": "Gwefan yr erthygl mewn tab porwr newydd."
+    }
+  },
+  "fonts": {
+    "system": "System",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Newyddion",
+      "tech": "Technoleg",
+      "security": "Diogelwch",
+      "programming": "Rhaglennu",
+      "ai": "AI",
+      "science": "Gwyddoniaeth",
+      "business": "Busnes",
+      "sport": "Chwaraeon",
+      "gaming": "Gemau",
+      "design": "Dylunio",
+      "culture": "Diwylliant",
+      "food": "Bwyd",
+      "comics": "Cartwnau"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Prif straeon gan y BBC",
+        "bBCNewsWorld": "Newyddion byd-eang gan y BBC",
+        "theGuardianWorld": "Newyddion byd-eang gan The Guardian",
+        "aBCTopStories": "Prif straeon ABC Awstralia",
+        "aBCWorld": "Newyddion byd-eang gan yr ABC",
+        "theConversationAU": "Academyddion o Awstralia yn esbonio'r newyddion, yn eu geiriau eu hunain",
+        "theConversationUK": "Academyddion o'r DU yn esbonio'r newyddion, yn eu geiriau eu hunain",
+        "theConversationUS": "Academyddion o'r UDA yn esbonio'r newyddion, yn eu geiriau eu hunain",
+        "nPRNews": "Newyddion radio cyhoeddus yr UDA",
+        "theNewYorkTimes": "Straeon y dudalen gartref",
+        "nYTWorld": "Newyddion byd-eang gan y Times",
+        "washingtonPostWorld": "Newyddion byd-eang gan y Post",
+        "axios": "Crynodebau byr o newyddion y dydd",
+        "proPublica": "Newyddiaduraeth ymchwiliol",
+        "theAtlantic": "Syniadau, gwleidyddiaeth a diwylliant",
+        "theNewYorker": "Adroddiadau, traethodau a ffuglen",
+        "vox": "Newyddion wedi'i egluro",
+        "deutscheWelle": "Darlledwr rhyngwladol yr Almaen",
+        "leMonde": "Newyddion Ffrainc, yn Ffrangeg",
+        "timesOfIndia": "Prif straeon o India"
+      },
+      "tech": {
+        "theVerge": "Technoleg, gwyddoniaeth a diwylliant",
+        "arsTechnica": "Newyddion technoleg manwl",
+        "techCrunch": "Busnes technoleg a busnesau newydd",
+        "wired": "Sut mae technoleg yn newid y byd",
+        "techmeme": "Prif straeon technoleg y dydd",
+        "404Media": "Newyddiaduraeth dechnoleg annibynnol",
+        "mITTechnologyReview": "Technoleg sy'n dod i'r amlwg",
+        "daringFireball": "Sylwebaeth am Apple a thechnoleg",
+        "engadget": "Gêr a thechnoleg defnyddwyr",
+        "9to5Mac": "Newyddion Apple",
+        "9to5Google": "Newyddion Google ac Android",
+        "macRumors": "Newyddion a sibrydion am Mac ac iPhone",
+        "lifehacker": "Awgrymiadau i gael pethau wedi'u gwneud",
+        "hackerNews": "Dolenni a bleidleisiwyd gan ddarllenwyr Hacker News",
+        "slashdot": "Newyddion i'r rhai sy'n hoff o dechnoleg",
+        "productHunt": "Cynhyrchion newydd, bob dydd"
+      },
+      "security": {
+        "krebsOnSecurity": "Ymchwiliadau i seiberdrosedd",
+        "schneierOnSecurity": "Traethodau am ddiogelwch a phreifatrwydd",
+        "theHackerNews": "Newyddion seiberddiogelwch",
+        "darkReading": "Diogelwch i weithwyr proffesiynol"
+      },
+      "programming": {
+        "theGitHubBlog": "Newyddion o GitHub",
+        "thePragmaticEngineer": "Peirianneg meddalwedd a gyrfaoedd technoleg",
+        "martinFowler": "Dylunio a phensaernïaeth meddalwedd",
+        "simonWillison": "Python, data ac offer AI",
+        "codingHorror": "Rhaglennu a phobl",
+        "smashingMagazine": "Dylunio a datblygu gwe",
+        "cSSTricks": "Awgrymiadau a thriciau blaen-ddiwedd",
+        "realPython": "Tiwtorialau Python",
+        "dEVCommunity": "Postiadau gan ddatblygwyr",
+        "theCloudflareBlog": "Rhwydweithio, diogelwch a'r we",
+        "kubernetes": "Newyddion gan brosiect Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Cyhoeddiadau gan OpenAI",
+        "googleDeepMind": "Ymchwil gan Google DeepMind",
+        "huggingFaceBlog": "Modelau ac offer agored",
+        "oneUsefulThing": "Ethan Mollick ar ddefnyddio AI",
+        "importAI": "Cylchlythyr ymchwil AI wythnosol"
+      },
+      "science": {
+        "nASA": "Newyddion gan NASA",
+        "nature": "Ymchwil a newyddion gan Nature",
+        "scientificAmerican": "Gwyddoniaeth i bawb",
+        "scienceDaily": "Newyddion ymchwil diweddaraf",
+        "newScientist": "Newyddion gwyddoniaeth a thechnoleg",
+        "scienceNews": "Newyddiaduraeth wyddonol annibynnol",
+        "physOrg": "Ffiseg, gofod a mwy",
+        "nautilus": "Gwyddoniaeth, wedi'i chysylltu â diwylliant",
+        "pewResearchCenter": "Data am gymdeithas a thueddiadau"
+      },
+      "business": {
+        "wSJMarkets": "Newyddion marchnadoedd gan y Journal",
+        "theEconomistWorldThisWeek": "Newyddion yr wythnos yn fyr",
+        "theEconomistFinance": "Cyllid ac economeg",
+        "financialTimes": "Newyddion busnes rhyngwladol",
+        "cNBC": "Prif newyddion a dadansoddiad",
+        "fastCompany": "Busnes, dylunio ac arloesi",
+        "fortune": "Newyddion busnes",
+        "sethSBlog": "Postiadau dyddiol byr am farchnata a gwaith",
+        "aBCBusiness": "Newyddion busnes gan yr ABC"
+      },
+      "sport": {
+        "bBCSport": "Chwaraeon gan y BBC",
+        "theGuardianFootball": "Newyddion ac adroddiadau pêl-droed",
+        "theAthletic": "Newyddiaduraeth chwaraeon",
+        "formula1": "Y newyddion F1 diweddaraf",
+        "yahooSports": "Penawdau chwaraeon",
+        "aBCSport": "Chwaraeon gan yr ABC"
+      },
+      "gaming": {
+        "polygon": "Gemau ac adloniant",
+        "pCGamer": "Newyddion gemau PC",
+        "iGN": "Newyddion ac adolygiadau gemau",
+        "rockPaperShotgun": "Gemau PC",
+        "eurogamer": "Newyddion ac adolygiadau gemau"
+      },
+      "design": {
+        "designMilk": "Dylunio modern",
+        "colossal": "Celf a diwylliant gweledol",
+        "itSNiceThat": "Gwaith creadigol",
+        "uXCollective": "Ysgrifennu am ddylunio UX",
+        "dezeen": "Pensaernïaeth, mewnol a dylunio",
+        "designboom": "Pensaernïaeth, dylunio a chelf",
+        "creativeBloq": "Celf, dylunio ac offer creadigol",
+        "creativeBoom": "Dylunio graffeg, darlunio a gyrfaoedd creadigol",
+        "nielsenNormanGroup": "Cyngor UX yn seiliedig ar ymchwil",
+        "sidebar": "Pum dolen ddylunio y dydd",
+        "codrops": "Dylunio gwe a chodio creadigol",
+        "core77": "Dylunio diwydiannol",
+        "abduzeedo": "Ysbrydoliaeth ddylunio",
+        "yankoDesign": "Dylunio cynnyrch",
+        "pRINT": "Dylunio graffeg a diwylliant gweledol",
+        "typewolf": "Ffontiau a theip ar waith",
+        "aListApart": "Dylunio gwe a chynnwys, yn awr ac yn y man"
+      },
+      "culture": {
+        "atlasObscura": "Lleoedd a straeon rhyfedd",
+        "openCulture": "Diwylliant ac addysg am ddim",
+        "variety": "Diwydiant ffilm, teledu a cherddoriaeth",
+        "pitchfork": "Newyddion cerddoriaeth",
+        "aBCCulture": "Adloniant a diwylliant gan yr ABC"
+      },
+      "food": {
+        "bonAppTit": "Ryseitiau a straeon bwyd",
+        "smittenKitchen": "Coginio cartref",
+        "budgetBytes": "Ryseitiau rhad a da",
+        "minimalistBaker": "Ryseitiau syml sy'n seiliedig ar blanhigion"
+      },
+      "comics": {
+        "xkcd": "Rhamant, sarhad, mathemateg ac iaith",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Cartwnau bach abswrd",
+        "existentialComics": "Jôcs athronyddol",
+        "pennyArcade": "Cartwnau gemau",
+        "gunnerkriggCourt": "Stori ffantasi hirdymor",
+        "orderOfTheStick": "Saga ffantasi ffon-ddyn"
+      }
+    }
+  },
+  "views": {
+    "all": "Pob post",
+    "today": "Heddiw",
+    "yesterday": "Ddoe"
+  },
+  "calm": {
+    "0": "Anadla i mewn. Anadla allan.",
+    "1": "Gall y llanw aros.",
+    "2": "Amser i edrych drwy'r ffenestr.",
+    "3": "Dos i ymestyn dy goesau.",
+    "4": "Bydd y rhyngrwyd yma o hyd yn nes ymlaen.",
+    "5": "Efallai gwna baned o de.",
+    "6": "Dim byd i fynd ar ei ôl.",
+    "7": "Gorffwysa dy lygaid.",
+    "8": "Yfa wydraid o ddŵr.",
+    "9": "Digon am y tro.",
+    "10": "Dos allan.",
+    "11": "Mae tawelwch yn iawn.",
+    "12": "Rho dy draed i fyny.",
+    "13": "Mae distawrwydd yn dda hefyd.",
+    "14": "Gad i'th feddyliau grwydro."
+  }
+}

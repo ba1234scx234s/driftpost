@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} gönderi okundu olarak işaretlendi",
+    "markedRead_other": "{{count}} gönderi okundu olarak işaretlendi",
+    "undo": "Geri al",
+    "newPosts_one": "{{count}} yeni gönderi",
+    "newPosts_other": "{{count}} yeni gönderi",
+    "allCaughtUp": "Her şeyi okudun",
+    "configure": "Ayarlar",
+    "discover": "Keşfet",
+    "allPosts": "Tüm gönderiler",
+    "goToAllPosts": "Driftpost, Tüm gönderilere git",
+    "close": "Kapat",
+    "followSite": "Bir siteyi takip et",
+    "importOpml": "OPML içe aktar",
+    "menu": "Menü",
+    "menuDescription": "Akışların, Keşfet ve Ayarlar",
+    "openMenu": "Menüyü aç",
+    "updated": "{{time}} güncellendi",
+    "markAllRead": "Hepsini okundu olarak işaretle",
+    "refreshFeeds": "Akışları yenile",
+    "refresh": "Yenile"
+  },
+  "sidebar": {
+    "feeds": "Akışlar",
+    "allPosts": "Tüm gönderiler",
+    "yesterday": "Dün",
+    "today": "Bugün",
+    "hideReadFeeds": "Okunmuş akışları gizle",
+    "readFeeds_one": "{{count}} akış okundu",
+    "readFeeds_other": "{{count}} akış okundu",
+    "empty": "Okumaya başlamak için yukarıya bir site ekle.",
+    "refreshFailed": "Son yenileme başarısız oldu",
+    "drag": {
+      "start": "{{title}} taşınıyor",
+      "end": "{{title}} taşındı",
+      "cancel": "{{title}} eski yerinde kaldı"
+    }
+  },
+  "feedMenu": {
+    "options": "{{title}} seçenekleri",
+    "rename": "Yeniden adlandır…",
+    "moveUp": "Yukarı taşı",
+    "moveDown": "Aşağı taşı",
+    "unfollowMenu": "Takibi bırak…",
+    "cancel": "İptal",
+    "unfollow": {
+      "title": "{{title}} takibi bırakılsın mı?",
+      "description": "Gönderileri Driftpost'tan kaldırılır. İstediğin zaman yeniden takip edebilirsin.",
+      "done": "{{title}} takibi bırakıldı",
+      "confirm": "Takibi bırak"
+    },
+    "renameDialog": {
+      "title": "Akışı yeniden adlandır",
+      "description": "Yalnızca Driftpost'taki adı değiştirir. Yenilemelerde adın korunur.",
+      "label": "Akış adı",
+      "save": "Kaydet"
+    }
+  },
+  "addFeed": {
+    "following": "{{title}} takip ediliyor",
+    "show": "Göster",
+    "error": "Bu siteyi takip edemedik",
+    "placeholder": "Site veya akış adresi",
+    "follow": "Takip et"
+  },
+  "welcome": {
+    "heading": "Driftpost'a hoş geldin",
+    "tagline": "Blog ve haber siteleri için sakin bir okuyucu.",
+    "points": {
+      "noAccount": {
+        "title": "Hesap yok, giriş yok",
+        "text": "Kaydolacak bir şey yok. Driftpost'u aç ve okumaya başla."
+      },
+      "noServer": {
+        "title": "Sunucuda hiçbir şey saklanmaz",
+        "text": "Akışların, okunma durumun ve ayarların yalnızca bu tarayıcıda kalır. Başkası bunları göremez."
+      },
+      "noAds": {
+        "title": "Reklam yok, izleme yok",
+        "text": "Ne okuduğunu kimse izlemez ve sayfadaki hiçbir şey sana bir şey satmaya çalışmaz."
+      },
+      "noAlgorithm": {
+        "title": "Algoritma yok",
+        "text": "Yalnızca seçtiğin sitelerin gönderileri, en yenisi önce. Hiçbir şey sıralanmaz, öne çıkarılmaz ya da tanıtılmaz."
+      },
+      "noAi": {
+        "title": "Senden öğrenen yapay zeka yok",
+        "text": "Yapay zeka ajanı yok, okuduklarından öğrenen ya da hakkında profil oluşturan hiçbir şey yok."
+      },
+      "calm": {
+        "title": "Sakin okuma",
+        "text": "Temiz bir okuyucuda tam makaleler, bir de atlamak istediğin konu ve kelimeler için filtreler."
+      }
+    },
+    "discover": "Takip edilecek akışları keşfet",
+    "importOpml": "OPML içe aktar",
+    "restoreBackup": "Driftpost yedeğini geri yükle",
+    "openMenu": "Ya da <menu>menüyü aç</menu> ve herhangi bir sitenin adresini yapıştır."
+  },
+  "discover": {
+    "intro": "Başlaman için popüler akışlar. Birkaçını takip et, istediğin zaman geri gelebilirsin.",
+    "search": "Akışlarda ara",
+    "categories": "Kategoriler",
+    "all": "Tümü",
+    "noMatch": "“{{query}}” ile eşleşen akış yok. Yine de herhangi bir siteyi takip edebilirsin: Driftpost logosunun yanındaki + tuşuna bas ve adresini yapıştır.",
+    "following": "{{title}} takip ediliyor",
+    "show": "Göster",
+    "alreadyFollow": "Zaten {{title}} takip ediyorsun",
+    "followError": "{{title}} takip edilemedi",
+    "showFeed": "{{title}} göster",
+    "followFeed": "{{title}} takip et",
+    "followingBtn": "Takip ediliyor",
+    "follow": "Takip et"
+  },
+  "kofi": {
+    "heading": "Driftpost'tan memnun musun?",
+    "body": "Ücretsiz, reklam ve izleme yok. Desteklemek istersen bana bir buzlu kahve ısmarlayabilirsin.",
+    "buttonAlt": "Ko-fi'de destek ol"
+  },
+  "endCard": {
+    "heading": "Bu son gönderiydi",
+    "in": "{{name}} içinde",
+    "unreadHere_one": "{{count}} okunmamış gönderi listede hâlâ daha yukarıda.",
+    "unreadHere_other": "{{count}} okunmamış gönderi listede hâlâ daha yukarıda.",
+    "caughtUpHere": "Burada her şeyi okudun.",
+    "nextTitle": "Sonraki: {{title}} (→)",
+    "next": "Sonraki: {{title}}",
+    "back": "Listeye dön"
+  },
+  "list": {
+    "empty": {
+      "today": "Bugün için henüz yeni bir şey yok. Akışların güncellendikçe bugünkü gönderiler buraya süzülür.",
+      "yesterday": "Dünden hiçbir şey yok.",
+      "default": "Burada henüz bir şey yok. Akışların güncellendikçe yeni gönderiler buraya süzülür."
+    },
+    "previewLabel": "Listelerindeki bir gönderinin önizlemesi",
+    "unread": "Okunmamış",
+    "caughtUp": "Her şeyi okudun.",
+    "sample": {
+      "title": "Gelgitin geride bıraktıkları",
+      "summary": "Acele yok, yetişilecek bir şey de yok. Bir kahve yap, sakin bir yer bul ve dalgaların temposunda oku."
+    }
+  },
+  "reader": {
+    "article": "Makale",
+    "backToList": "Listeye dön",
+    "previous": "Önceki makale",
+    "next": "Sonraki makale",
+    "openOriginal": "Orijinalini aç",
+    "close": "Makaleyi kapat",
+    "closeTooltip": "Kapat (Esc)",
+    "loadingFull": "Tam makale yükleniyor…",
+    "fullFailed": "Bu akış yalnızca bir önizleme paylaşıyor ve tam makale yüklenemedi.",
+    "readOnSite": "Siteden oku",
+    "youtube": {
+      "watch": "YouTube'da izle"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "“{{word}}” zaten filtrelerinde",
+    "hiding": "Başlığında “{{word}}” geçen gönderiler gizleniyor",
+    "undo": "Geri al",
+    "toolbar": "Filtre ekle",
+    "add": "“{{word}}” filtresi eklensin mi?"
+  },
+  "postTags": {
+    "tags": "Etiketler",
+    "topicDescription": "Konu, etiketlerden ve bağlantıdan çıkarıldı",
+    "hideOptions": "{{label}}: gizleme seçenekleri",
+    "topic": "Konu",
+    "feedTag": "Akıştan etiket",
+    "hideTopic": "Tüm {{label}} gönderileri gizle",
+    "hideTag": "“{{label}}” etiketli gönderileri gizle",
+    "hidingTopic": "{{label}} gönderileri gizleniyor",
+    "changeAnytime": "Bunu istediğin zaman Ayarlar → Filtreler bölümünden değiştirebilirsin.",
+    "undo": "Geri al",
+    "alreadyHidden": "“{{tag}}” etiketli gönderiler zaten gizli",
+    "hidingTag": "“{{tag}}” etiketli gönderiler gizleniyor"
+  },
+  "settings": {
+    "nav": "Ayarlar",
+    "preview": "Önizleme",
+    "custom": "Özel",
+    "appearance": {
+      "title": "Görünüm",
+      "theme": "Tema",
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem",
+      "textSize": {
+        "label": "Metin boyutu",
+        "hint": "Driftpost'taki tüm metinler için."
+      }
+    },
+    "articleList": {
+      "title": "Makale listesi",
+      "hideRead": {
+        "label": "Okunmuş gönderileri gizle",
+        "hint": "Açtığın gönderiler başka bir listeye geçene kadar görünür kalır."
+      },
+      "readOnScroll": {
+        "label": "Kaydırılınca okundu olarak işaretle",
+        "hint": "Okunmamış gönderiler görünümden yukarı çıkınca okunmuş sayılır."
+      },
+      "colorDots": {
+        "label": "Okunmamış noktaları renklendir",
+        "hint": "Okunmamış gönderinin yanındaki nokta, akışın simgesinin ana rengini alır."
+      },
+      "descriptions": {
+        "label": "Açıklamaları göster",
+        "hint": "Listelerindeki her başlığın altındaki kısa metin."
+      },
+      "thumbnails": "Küçük resimler"
+    },
+    "reading": {
+      "title": "Okuma",
+      "openInApp": "Makaleleri uygulama içinde aç",
+      "hideSidebar": {
+        "label": "Okurken kenar çubuğunu gizle",
+        "hint": "Bir makale açıkken liste ve makale tüm ekranı kullanır. Akışların menüde."
+      },
+      "loadPictures": {
+        "label": "Resimleri yükle",
+        "hint": "Makalelerdeki resimler, bunları yayımlayan sitelerden yüklenir, bu yüzden o siteler IP adresini görür."
+      },
+      "lineHeight": {
+        "label": "Satır aralığı",
+        "hint": "Bir makalenin metnindeki satırlar arasındaki boşluk.",
+        "custom": "Özel satır aralığı"
+      },
+      "previewLabel": "Bir makale metninin önizlemesi",
+      "sample": "Gelgit öğleden sonra yavaşça çekilir, kumu pürüzsüz ve koyu bırakır. Martılar suyun kenarında acele etmeden yürür, ışık beyazdan altına döner. Burada yetişilecek bir şey yok, yalnızca bir sonraki dalga var ve ondan sonraki."
+    },
+    "filters": {
+      "title": "Filtreler",
+      "description": "Gizlenen gönderiler hiçbir listede görünmez ve okunmamış sayılmaz.",
+      "topics": {
+        "label": "Konular",
+        "hint": "Akışların gönderilere verdiği etiketlerden ve /spor/ gibi bağlantıdaki kelimelerden çıkarılır. Bu ipuçları olmayan gönderiler henüz sınıflandırılmadı.",
+        "group": "Gizlenecek konular",
+        "hide": "{{topic}} gizle"
+      },
+      "tags": {
+        "label": "Etiketler",
+        "hint": "Akışından gelen bu etiketlere sahip gönderiler gizlenir. Bir makaledeki etikete tıklayarak daha fazlasını ekleyebilirsin.",
+        "list": "Gizli etiketler",
+        "show": "{{tag}} etiketli gönderileri yeniden göster"
+      },
+      "words": {
+        "label": "Başlıktaki kelimeler",
+        "hint": "Yalnızca tam kelimeler, büyük-küçük harf fark etmez.",
+        "placeholder": "Bir kelime ekle, ör. kripto",
+        "inputLabel": "Filtrelenecek anahtar kelime",
+        "add": "Ekle",
+        "exists": "“{{word}}” zaten filtrelerinde.",
+        "list": "Filtrelenen kelimeler",
+        "remove": "{{word}} kaldır",
+        "none": "Henüz filtre yok."
+      }
+    },
+    "importExport": {
+      "title": "Akışları içe ve dışa aktar",
+      "description": "Aboneliklerini bir OPML dosyasıyla Driftpost ile diğer akış okuyucuları arasında taşı. Yalnızca akışlar taşınır, gönderiler ya da ayarlar değil."
+    },
+    "backup": {
+      "title": "Yedekleme ve geri yükleme",
+      "description": "Her şey tek bir dosyada: akışların, her gönderi ve okunma durumu, ayarların ve filtrelerin. Driftpost verilerini yalnızca bu tarayıcıda tutar, bu yüzden yedek, verilerini taşımanın ya da güvende tutmanın yoludur.",
+      "reminder": {
+        "label": "Yedeklemem için hatırlat",
+        "hint": "Driftpost her 30 günde bir yedek indirmeni ister."
+      }
+    },
+    "privacy": {
+      "title": "Gizlilik",
+      "note": "Hesap, reklam ya da izleme yok. Akışların, gönderilerin, okunma durumun ve ayarların yalnızca bu tarayıcıda saklanır, başkası bunları göremez.",
+      "link": "Gizlilik ayrıntıları"
+    },
+    "faq": {
+      "title": "SSS",
+      "description": "Akışlarının nerede tutulduğu, tarayıcı verilerini temizlersen ne olacağı, Driftpost'u uygulama olarak nasıl yükleyeceğin ve daha fazlası.",
+      "link": "SSS'yi oku"
+    },
+    "about": {
+      "title": "Hakkında",
+      "intro": "Driftpost {{version}}. MIT lisansı altında ücretsiz ve açık kaynak. <repo>GitHub</repo>",
+      "contact": "Sorular ya da geri bildirim için <mail>driftpost_app@pm.me</mail> adresine ya da <issues>bir sorun bildir</issues> bağlantısına ulaşabilirsin."
+    }
+  },
+  "fontPicker": {
+    "label": "Yazı tipi",
+    "hint": "Google Fonts, Google'dan yüklenir ve bu sırada IP adresini Google görür. Yerleşik yazı tipleri kimseyle iletişime geçmez.",
+    "builtIn": "Yerleşik",
+    "anotherGoogleFont": "Başka bir Google yazı tipi…",
+    "placeholder": "Yazı tipi adı, ör. Lora",
+    "familyLabel": "Google Fonts yazı ailesi adı",
+    "useFont": "Yazı tipini kullan",
+    "cancel": "İptal",
+    "try": "Dene:",
+    "browse": "ya da <site>fonts.google.com</site> adresine göz at",
+    "toast": {
+      "set": "Yazı tipi {{font}} olarak ayarlandı",
+      "notFound": "Google Fonts'ta “{{font}}” bulunamadı. Yazımını fonts.google.com üzerinden kontrol et."
+    }
+  },
+  "backup": {
+    "download": "Yedeği indir",
+    "restore": "Yedekten geri yükle",
+    "lastBackup": "Son yedek: <time>{{when}}</time>",
+    "lastBackupNever": "Son yedek: hiç",
+    "toast": {
+      "downloaded": "Yedek indirildi",
+      "downloadFailed": "Yedek oluşturulamadı",
+      "readFailed": "Bu dosya okunamadı",
+      "restored": "Yedek geri yüklendi",
+      "restoreFailed": "Yedek geri yüklenemedi. Hiçbir şey değiştirilmedi."
+    },
+    "confirm": {
+      "title": "Her şey bu yedekle değiştirilsin mi?",
+      "description": "{{summary}}. Bu tarayıcıdaki mevcut akışların, gönderilerin, okunma durumun ve ayarların yedekteki olanlarla değiştirilir. Bunları tutmak istersen önce bir yedek indir.",
+      "cancel": "İptal",
+      "action": "Değiştir ve geri yükle"
+    }
+  },
+  "opml": {
+    "import": "OPML içe aktar",
+    "export": "OPML dışa aktar",
+    "toast": {
+      "noFeeds": "Henüz hiçbir akışı takip etmiyorsun",
+      "exported_one": "{{count}} akış dışa aktarıldı",
+      "exported_other": "{{count}} akış dışa aktarıldı",
+      "tooLarge": "Bu dosya bir OPML dosyası olamayacak kadar büyük",
+      "reading": "Abonelikler okunuyor…",
+      "fetching": "Akışlar getiriliyor… {{done}} / {{total}}",
+      "failed": "İçe aktarma başarısız"
+    },
+    "summary": {
+      "allFollowed": "Bu dosyadaki her akışı zaten takip ediyorsun",
+      "nothing": "İçe aktarılacak bir şey yok",
+      "imported_one": "{{count}} akış içe aktarıldı",
+      "imported_other": "{{count}} akış içe aktarıldı",
+      "alreadyFollowed": "{{count}} zaten takip ediliyor",
+      "failed": "{{count}} şu anda yüklenemedi"
+    },
+    "duplicateNote": "Atlandı, zaten takip ediliyor: {{shown}}",
+    "duplicateNoteMore": "Atlandı, zaten takip ediliyor: {{shown}} ve {{count}} tane daha"
+  },
+  "deleteData": {
+    "button": "Tüm verileri sil",
+    "summary": "Akışlarını, gönderilerini, okunma durumunu, ayarlarını ve filtrelerini bu tarayıcıdan kaldırır.",
+    "toast": {
+      "failed": "Her şey silinemedi",
+      "failedHint": "Diğer Driftpost sekmelerini kapat ve yeniden dene."
+    },
+    "confirm": {
+      "title": "Tüm veriler silinsin mi?",
+      "description": "Driftpost'un bu tarayıcıda tuttuğu her şey silinir: akışların, gönderilerin, okunma durumun, ayarların ve filtrelerin. Bu geri alınamaz, bu yüzden geri istemen ihtimaline karşı önce bir yedek indir.",
+      "cancel": "İptal",
+      "action": "Her şeyi sil"
+    }
+  },
+  "backupReminder": {
+    "title": "Yedekleme zamanı",
+    "descriptionSince_one": "Son yedeğin {{count}} gün önceydi. Tarayıcının verileri silinirse diye akışlarını, okunma durumunu ve ayarlarını tek bir dosyada indir.",
+    "descriptionSince_other": "Son yedeğin {{count}} gün önceydi. Tarayıcının verileri silinirse diye akışlarını, okunma durumunu ve ayarlarını tek bir dosyada indir.",
+    "descriptionFirst": "Driftpost her şeyi yalnızca bu tarayıcıda tutar. Verileri silinirse diye akışlarını, okunma durumunu ve ayarlarını tek bir dosyada indir.",
+    "download": "İndir",
+    "later": "Daha sonra"
+  },
+  "errors": {
+    "offline": "Çevrimdışı görünüyorsun",
+    "requestFailed": "İstek başarısız oldu ({{status}})",
+    "notFound": "Bu adreste bir şey bulunamadı. Doğru olduğundan emin ol ({{status}})",
+    "noSuchSite": "Bu adreste bir site bulunamadı. Doğru olduğundan emin ol",
+    "siteBlocked": "Bu site Driftpost gibi akış okuyucularını engelliyor, bu yüzden burada okunamıyor ({{status}})",
+    "siteBusy": "Site çok fazla isteği geri çeviriyor. Daha sonra tekrar dene ({{status}})",
+    "siteDown": "Site şu anda düzgün çalışmıyor. Daha sonra tekrar dene ({{status}})",
+    "siteError": "Site bir hatayla yanıt verdi ({{status}})",
+    "enterAddress": "Bir web sitesi ya da akış adresi gir",
+    "badAddress": "Bu bir web adresine benzemiyor",
+    "noFeedFound": "Bu sitede bir akış bulunamadı",
+    "alreadyFollowing": "Zaten {{title}} takip ediyorsun",
+    "feedNeedsName": "Akışa bir ad ver",
+    "noFeedsInFile": "Bu dosyada hiçbir akış bulunamadı",
+    "refreshFailed": "Yenileme başarısız oldu",
+    "loadFailed": "Bu akış yüklenemedi",
+    "notAFeed": "Bu bir akışa benzemiyor",
+    "notABackup": "Bu dosya bir Driftpost yedeği değil",
+    "backupNewer": "Bu yedek Driftpost'un daha yeni bir sürümünden. Sayfayı yenileyip tekrar dene.",
+    "backupFeedsDamaged": "Yedekteki akışlar bozuk",
+    "backupPostsDamaged": "Yedekteki gönderiler bozuk",
+    "notOpml": "Bu dosya geçerli bir OPML dosyası değil",
+    "opmlEmpty": "Bu OPML dosyasında hiçbir abonelik yok"
+  },
+  "time": {
+    "nowShort": "şimdi",
+    "justNow": "az önce",
+    "minutesShort_one": "{{count}} dk",
+    "minutesShort_other": "{{count}} dk",
+    "hoursShort_one": "{{count}} sa",
+    "hoursShort_other": "{{count}} sa",
+    "daysShort_one": "{{count}} g",
+    "daysShort_other": "{{count}} g",
+    "today": "bugün",
+    "daysAgo_one": "{{count}} gün önce",
+    "daysAgo_other": "{{count}} gün önce"
+  },
+  "topics": {
+    "sport": "Spor",
+    "politics": "Siyaset",
+    "business": "İş dünyası",
+    "entertainment": "Eğlence",
+    "technology": "Teknoloji",
+    "science": "Bilim ve sağlık"
+  },
+  "sizes": {
+    "s": "Küçük",
+    "m": "Varsayılan",
+    "l": "Büyük",
+    "xl": "Çok büyük",
+    "xxl": "Çok çok büyük",
+    "xxxl": "En büyük"
+  },
+  "lineHeights": {
+    "compact": "Sıkı",
+    "default": "Varsayılan",
+    "relaxed": "Geniş"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Resim",
+      "hint": "Gönderinin resmi varsa o, yoksa akışın simgesi."
+    },
+    "icon": {
+      "label": "Akış simgesi",
+      "hint": "Her gönderi için akışın simgesi, rengiyle bir karo üzerinde."
+    },
+    "none": {
+      "label": "Yok",
+      "hint": "Yalnızca metin: başlıklar tüm genişliği kullanır."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Uygulama içinde",
+      "hint": "Makalenin metni, Driftpost'un kendi düzeninde."
+    },
+    "tab": {
+      "label": "Yeni sekme",
+      "hint": "Makalenin sitesi yeni bir tarayıcı sekmesinde."
+    }
+  },
+  "fonts": {
+    "system": "Sistem",
+    "serif": "Serifli",
+    "mono": "Sabit aralıklı"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Haber",
+      "tech": "Teknoloji",
+      "security": "Güvenlik",
+      "programming": "Programlama",
+      "ai": "Yapay zeka",
+      "science": "Bilim",
+      "business": "İş dünyası",
+      "sport": "Spor",
+      "gaming": "Oyun",
+      "design": "Tasarım",
+      "culture": "Kültür",
+      "food": "Yemek",
+      "comics": "Çizgi romanlar"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC'den öne çıkan haberler",
+        "bBCNewsWorld": "BBC'den dünya haberleri",
+        "theGuardianWorld": "The Guardian'dan dünya haberleri",
+        "aBCTopStories": "Avustralya ABC'sinden öne çıkan haberler",
+        "aBCWorld": "ABC'den dünya haberleri",
+        "theConversationAU": "Avustralyalı akademisyenler haberleri kendi sözleriyle açıklıyor",
+        "theConversationUK": "İngiliz akademisyenler haberleri kendi sözleriyle açıklıyor",
+        "theConversationUS": "ABD'li akademisyenler haberleri kendi sözleriyle açıklıyor",
+        "nPRNews": "ABD kamu radyosu haberleri",
+        "theNewYorkTimes": "Ana sayfa haberleri",
+        "nYTWorld": "Times'tan dünya haberleri",
+        "washingtonPostWorld": "Post'tan dünya haberleri",
+        "axios": "Günün haberlerine kısa bakışlar",
+        "proPublica": "Araştırmacı gazetecilik",
+        "theAtlantic": "Fikirler, siyaset ve kültür",
+        "theNewYorker": "Haberler, denemeler ve kurgu",
+        "vox": "Haberler açıklanıyor",
+        "deutscheWelle": "Almanya'nın uluslararası yayıncısı",
+        "leMonde": "Fransa'dan haberler, Fransızca olarak",
+        "timesOfIndia": "Hindistan'dan öne çıkan haberler"
+      },
+      "tech": {
+        "theVerge": "Teknoloji, bilim ve kültür",
+        "arsTechnica": "Derinlemesine teknoloji haberleri",
+        "techCrunch": "Girişimler ve teknoloji iş dünyası",
+        "wired": "Teknolojinin dünyayı nasıl değiştirdiği",
+        "techmeme": "Günün en önemli teknoloji haberleri",
+        "404Media": "Bağımsız teknoloji gazeteciliği",
+        "mITTechnologyReview": "Gelişen teknolojiler",
+        "daringFireball": "Apple ve teknoloji yorumları",
+        "engadget": "Gadget'lar ve tüketici teknolojisi",
+        "9to5Mac": "Apple haberleri",
+        "9to5Google": "Google ve Android haberleri",
+        "macRumors": "Mac ve iPhone haber ve söylentileri",
+        "lifehacker": "İşleri halletmek için ipuçları",
+        "hackerNews": "Hacker News okurlarının oy verdiği bağlantılar",
+        "slashdot": "Meraklılar için haberler",
+        "productHunt": "Her gün yeni ürünler"
+      },
+      "security": {
+        "krebsOnSecurity": "Siber suçla ilgili araştırmalar",
+        "schneierOnSecurity": "Güvenlik ve gizlilik denemeleri",
+        "theHackerNews": "Siber güvenlik haberleri",
+        "darkReading": "Profesyoneller için güvenlik"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHub'dan haberler",
+        "thePragmaticEngineer": "Yazılım mühendisliği ve teknoloji kariyerleri",
+        "martinFowler": "Yazılım tasarımı ve mimarisi",
+        "simonWillison": "Python, veri ve yapay zeka araçları",
+        "codingHorror": "Programlama ve insanlar",
+        "smashingMagazine": "Web tasarımı ve geliştirme",
+        "cSSTricks": "Ön yüz ipuçları ve püf noktaları",
+        "realPython": "Python eğitimleri",
+        "dEVCommunity": "Geliştiricilerden yazılar",
+        "theCloudflareBlog": "Ağ, güvenlik ve web",
+        "kubernetes": "Kubernetes projesinden haberler"
+      },
+      "ai": {
+        "openAINews": "OpenAI'dan duyurular",
+        "googleDeepMind": "Google DeepMind'dan araştırmalar",
+        "huggingFaceBlog": "Açık modeller ve araçlar",
+        "oneUsefulThing": "Ethan Mollick, yapay zekayı kullanmak üzerine",
+        "importAI": "Haftalık yapay zeka araştırma bülteni"
+      },
+      "science": {
+        "nASA": "NASA'dan haberler",
+        "nature": "Nature'dan araştırmalar ve haberler",
+        "scientificAmerican": "Herkes için bilim",
+        "scienceDaily": "Son araştırma haberleri",
+        "newScientist": "Bilim ve teknoloji haberleri",
+        "scienceNews": "Bağımsız bilim gazeteciliği",
+        "physOrg": "Fizik, uzay ve daha fazlası",
+        "nautilus": "Kültürle bağlantılı bilim",
+        "pewResearchCenter": "Topluma ve eğilimlere dair veriler"
+      },
+      "business": {
+        "wSJMarkets": "Journal'dan piyasa haberleri",
+        "theEconomistWorldThisWeek": "Haftanın haberleri kısaca",
+        "theEconomistFinance": "Finans ve ekonomi",
+        "financialTimes": "Uluslararası iş haberleri",
+        "cNBC": "Öne çıkan haberler ve analizler",
+        "fastCompany": "İş dünyası, tasarım ve inovasyon",
+        "fortune": "İş haberleri",
+        "sethSBlog": "Pazarlama ve iş üzerine kısa günlük yazılar",
+        "aBCBusiness": "ABC'den iş haberleri"
+      },
+      "sport": {
+        "bBCSport": "BBC'den spor",
+        "theGuardianFootball": "Futbol haberleri ve röportajlar",
+        "theAthletic": "Spor gazeteciliği",
+        "formula1": "Son F1 haberleri",
+        "yahooSports": "Spor manşetleri",
+        "aBCSport": "ABC'den spor"
+      },
+      "gaming": {
+        "polygon": "Oyunlar ve eğlence",
+        "pCGamer": "PC oyun haberleri",
+        "iGN": "Oyun haberleri ve incelemeleri",
+        "rockPaperShotgun": "PC oyunları",
+        "eurogamer": "Oyun haberleri ve incelemeleri"
+      },
+      "design": {
+        "designMilk": "Modern tasarım",
+        "colossal": "Sanat ve görsel kültür",
+        "itSNiceThat": "Yaratıcı işler",
+        "uXCollective": "UX tasarım yazıları",
+        "dezeen": "Mimari, iç mekân ve tasarım",
+        "designboom": "Mimari, tasarım ve sanat",
+        "creativeBloq": "Sanat, tasarım ve yaratıcı araçlar",
+        "creativeBoom": "Grafik tasarım, illüstrasyon ve yaratıcı kariyerler",
+        "nielsenNormanGroup": "Araştırmaya dayalı UX önerileri",
+        "sidebar": "Günde beş tasarım bağlantısı",
+        "codrops": "Web tasarımı ve yaratıcı kodlama",
+        "core77": "Endüstriyel tasarım",
+        "abduzeedo": "Tasarım ilhamı",
+        "yankoDesign": "Ürün tasarımı",
+        "pRINT": "Grafik tasarım ve görsel kültür",
+        "typewolf": "Kullanımdaki yazı tipleri ve tipografi",
+        "aListApart": "Web tasarımı ve içerik, bugün ve geçmişte"
+      },
+      "culture": {
+        "atlasObscura": "Meraklı yerler ve hikâyeler",
+        "openCulture": "Ücretsiz kültür ve eğitim",
+        "variety": "Sinema, TV ve müzik endüstrisi",
+        "pitchfork": "Müzik haberleri",
+        "aBCCulture": "ABC'den eğlence ve kültür"
+      },
+      "food": {
+        "bonAppTit": "Tarifler ve yemek hikâyeleri",
+        "smittenKitchen": "Ev yemekleri",
+        "budgetBytes": "Ucuz, iyi tarifler",
+        "minimalistBaker": "Basit bitki bazlı tarifler"
+      },
+      "comics": {
+        "xkcd": "Romantizm, iğneleme, matematik ve dil",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Saçma küçük çizgi romanlar",
+        "existentialComics": "Felsefe şakaları",
+        "pennyArcade": "Oyun çizgi romanları",
+        "gunnerkriggCourt": "Uzun soluklu fantezi hikâyesi",
+        "orderOfTheStick": "Fantezi çöp adam destanı"
+      }
+    }
+  },
+  "views": {
+    "all": "Tüm gönderiler",
+    "today": "Bugün",
+    "yesterday": "Dün"
+  },
+  "calm": {
+    "0": "Nefes al. Nefes ver.",
+    "1": "Gelgit bekleyebilir.",
+    "2": "Pencereden dışarı bakma zamanı.",
+    "3": "Git bacaklarını esnet.",
+    "4": "İnternet daha sonra da orada olacak.",
+    "5": "Belki bir fincan çay demlesen.",
+    "6": "Peşinden koşacak bir şey yok.",
+    "7": "Gözlerini dinlendir.",
+    "8": "Bir bardak su iç.",
+    "9": "Şimdilik yeter.",
+    "10": "Biraz dışarı çık.",
+    "11": "Sakin olmak iyi.",
+    "12": "Ayaklarını uzat.",
+    "13": "Sessizlik de iyi.",
+    "14": "Düşüncelerinin sürüklenmesine izin ver."
+  }
+}

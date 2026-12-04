@@ -1,0 +1,654 @@
+{
+  "app": {
+    "markedRead_one": "Označen {{count}} příspěvek jako přečtený",
+    "markedRead_few": "Označeny {{count}} příspěvky jako přečtené",
+    "markedRead_other": "Označeno {{count}} příspěvků jako přečtených",
+    "undo": "Zpět",
+    "newPosts_one": "{{count}} nový příspěvek",
+    "newPosts_few": "{{count}} nové příspěvky",
+    "newPosts_other": "{{count}} nových příspěvků",
+    "allCaughtUp": "Máš přečteno",
+    "configure": "Nastavení",
+    "discover": "Objevit",
+    "allPosts": "Všechny příspěvky",
+    "goToAllPosts": "Driftpost, přejít na Všechny příspěvky",
+    "close": "Zavřít",
+    "followSite": "Sledovat web",
+    "importOpml": "Importovat OPML",
+    "menu": "Nabídka",
+    "menuDescription": "Tvoje kanály, Objevit a Nastavení",
+    "openMenu": "Otevřít nabídku",
+    "updated": "Aktualizováno {{time}}",
+    "markAllRead": "Označit vše jako přečtené",
+    "refreshFeeds": "Obnovit kanály",
+    "refresh": "Obnovit"
+  },
+  "sidebar": {
+    "feeds": "Kanály",
+    "allPosts": "Všechny příspěvky",
+    "yesterday": "Včera",
+    "today": "Dnes",
+    "hideReadFeeds": "Skrýt přečtené kanály",
+    "readFeeds_one": "{{count}} přečtený kanál",
+    "readFeeds_few": "{{count}} přečtené kanály",
+    "readFeeds_other": "{{count}} přečtených kanálů",
+    "empty": "Přidej nahoře web a začni číst.",
+    "refreshFailed": "Poslední obnovení se nezdařilo",
+    "drag": {
+      "start": "Přesouvání: {{title}}",
+      "end": "Přesunuto: {{title}}",
+      "cancel": "{{title}}: zůstává na místě"
+    }
+  },
+  "feedMenu": {
+    "options": "Možnosti: {{title}}",
+    "rename": "Přejmenovat…",
+    "moveUp": "Posunout nahoru",
+    "moveDown": "Posunout dolů",
+    "unfollowMenu": "Přestat sledovat…",
+    "cancel": "Zrušit",
+    "unfollow": {
+      "title": "Přestat sledovat {{title}}?",
+      "description": "Jeho příspěvky se z Driftpostu odstraní. Později ho můžeš začít sledovat znovu.",
+      "done": "Sledování ukončeno: {{title}}",
+      "confirm": "Přestat sledovat"
+    },
+    "renameDialog": {
+      "title": "Přejmenovat kanál",
+      "description": "Změní jen název v Driftpostu. Při obnovení se tvůj název zachová.",
+      "label": "Název kanálu",
+      "save": "Uložit"
+    }
+  },
+  "addFeed": {
+    "following": "Sleduješ: {{title}}",
+    "show": "Zobrazit",
+    "error": "Tento web se nepodařilo začít sledovat",
+    "placeholder": "Web nebo adresa kanálu",
+    "follow": "Sledovat"
+  },
+  "welcome": {
+    "heading": "Vítej v aplikaci Driftpost",
+    "tagline": "Klidná čtečka blogů a zpravodajských webů.",
+    "points": {
+      "noAccount": {
+        "title": "Žádný účet, žádné přihlášení",
+        "text": "Nemusíš se nikam registrovat. Otevři Driftpost a začni číst."
+      },
+      "noServer": {
+        "title": "Nic se neukládá na server",
+        "text": "Tvoje kanály, stav přečtení a nastavení zůstávají jen v tomto prohlížeči. Nikdo jiný je nevidí."
+      },
+      "noAds": {
+        "title": "Žádné reklamy, žádné sledování",
+        "text": "Nikdo nesleduje, co čteš, a nic na stránce se ti nesnaží něco prodat."
+      },
+      "noAlgorithm": {
+        "title": "Žádný algoritmus",
+        "text": "Jen příspěvky z webů podle tvého výběru, od nejnovějších. Nic se neřadí, nezvýrazňuje ani nepropaguje."
+      },
+      "noAi": {
+        "title": "Žádná AI, která se z tebe učí",
+        "text": "Žádní AI agenti a nic, co by se učilo z toho, co čteš, nebo si o tobě vytvářelo profil."
+      },
+      "calm": {
+        "title": "Klidné čtení",
+        "text": "Celé články v přehledné čtečce a filtry pro témata a slova, kterým se raději vyhneš."
+      }
+    },
+    "discover": "Objevit kanály ke sledování",
+    "importOpml": "Importovat OPML",
+    "restoreBackup": "Obnovit zálohu Driftpostu",
+    "openMenu": "Nebo <menu>otevři nabídku</menu> a vlož adresu libovolného webu."
+  },
+  "discover": {
+    "intro": "Oblíbené kanály na začátek. Začni sledovat pár z nich a kdykoli se vrať.",
+    "search": "Hledat kanály",
+    "categories": "Kategorie",
+    "all": "Vše",
+    "noMatch": "Žádné kanály neodpovídají hledání „{{query}}“. Sledovat můžeš i jakýkoli jiný web: stiskni + vedle loga Driftpostu a vlož jeho adresu.",
+    "following": "Sleduješ: {{title}}",
+    "show": "Zobrazit",
+    "alreadyFollow": "{{title}} už sleduješ",
+    "followError": "Nepodařilo se začít sledovat: {{title}}",
+    "showFeed": "Zobrazit: {{title}}",
+    "followFeed": "Sledovat: {{title}}",
+    "followingBtn": "Sleduješ",
+    "follow": "Sledovat"
+  },
+  "kofi": {
+    "heading": "Líbí se ti Driftpost?",
+    "body": "Je zdarma, bez reklam a sledování. Pokud ho chceš podpořit, můžeš mi koupit ledovou kávu.",
+    "buttonAlt": "Podpoř mě na Ko-fi"
+  },
+  "endCard": {
+    "heading": "To byl poslední příspěvek",
+    "in": "Kanál: {{name}}",
+    "unreadHere_one": "Výše v seznamu je ještě {{count}} nepřečtený příspěvek.",
+    "unreadHere_few": "Výše v seznamu jsou ještě {{count}} nepřečtené příspěvky.",
+    "unreadHere_other": "Výše v seznamu je ještě {{count}} nepřečtených příspěvků.",
+    "caughtUpHere": "Tady máš přečteno.",
+    "nextTitle": "Další: {{title}} (→)",
+    "next": "Další: {{title}}",
+    "back": "Zpět na seznam"
+  },
+  "list": {
+    "empty": {
+      "today": "Dnes zatím nic nového. Dnešní příspěvky připlují, jakmile se kanály aktualizují.",
+      "yesterday": "Ze včerejška nic.",
+      "default": "Zatím tu nic není. Nové příspěvky připlují, jakmile se kanály aktualizují."
+    },
+    "previewLabel": "Náhled příspěvku v tvých seznamech",
+    "unread": "Nepřečtené",
+    "caughtUp": "Máš přečteno.",
+    "sample": {
+      "title": "Co po sobě nechal příliv",
+      "summary": "Nikam nespěchej a není co dohánět. Udělej si kávu, najdi klidné místo a čti v tempu vln."
+    }
+  },
+  "reader": {
+    "article": "Článek",
+    "backToList": "Zpět na seznam",
+    "previous": "Předchozí článek",
+    "next": "Další článek",
+    "openOriginal": "Otevřít originál",
+    "close": "Zavřít článek",
+    "closeTooltip": "Zavřít (Esc)",
+    "loadingFull": "Načítá se celý článek…",
+    "fullFailed": "Tento kanál sdílí jen náhled a celý článek se nepodařilo načíst.",
+    "readOnSite": "Přečíst na webu",
+    "youtube": {
+      "watch": "Sledovat na YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}“ už ve filtrech máš",
+    "hiding": "Příspěvky se slovem „{{word}}“ v názvu se skrývají",
+    "undo": "Zpět",
+    "toolbar": "Přidat filtr",
+    "add": "Přidat filtr „{{word}}“?"
+  },
+  "postTags": {
+    "tags": "Štítky",
+    "topicDescription": "Téma určené ze štítků a odkazu",
+    "hideOptions": "{{label}}: možnosti skrytí",
+    "topic": "Téma",
+    "feedTag": "Štítek z kanálu",
+    "hideTopic": "Skrýt všechny příspěvky: {{label}}",
+    "hideTag": "Skrýt příspěvky se štítkem „{{label}}“",
+    "hidingTopic": "Příspěvky se skrývají: {{label}}",
+    "changeAnytime": "Kdykoli to změníš v Nastavení → Filtry.",
+    "undo": "Zpět",
+    "alreadyHidden": "Příspěvky se štítkem „{{tag}}“ jsou už skryté",
+    "hidingTag": "Příspěvky se štítkem „{{tag}}“ se skrývají"
+  },
+  "settings": {
+    "nav": "Nastavení",
+    "preview": "Náhled",
+    "custom": "Vlastní",
+    "appearance": {
+      "title": "Vzhled",
+      "theme": "Motiv",
+      "light": "Světlý",
+      "dark": "Tmavý",
+      "system": "Podle systému",
+      "textSize": {
+        "label": "Velikost textu",
+        "hint": "Pro veškerý text v Driftpostu."
+      }
+    },
+    "articleList": {
+      "title": "Seznam článků",
+      "hideRead": {
+        "label": "Skrýt přečtené příspěvky",
+        "hint": "Příspěvky, které otevřeš, zůstanou viditelné, dokud nepřepneš na jiný seznam."
+      },
+      "readOnScroll": {
+        "label": "Označit jako přečtené po odrolování",
+        "hint": "Nepřečtené příspěvky se počítají jako přečtené, jakmile odrolují z dohledu."
+      },
+      "colorDots": {
+        "label": "Barevné tečky u nepřečtených",
+        "hint": "Tečka u nepřečtených příspěvků má hlavní barvu ikony kanálu."
+      },
+      "descriptions": {
+        "label": "Zobrazit popisky",
+        "hint": "Krátký text pod každým názvem v seznamech."
+      },
+      "thumbnails": "Miniatury"
+    },
+    "reading": {
+      "title": "Čtení",
+      "openInApp": "Otevírat články v aplikaci",
+      "hideSidebar": {
+        "label": "Skrýt postranní panel při čtení",
+        "hint": "Při otevřeném článku dostane seznam a článek celou obrazovku. Tvoje kanály najdeš v nabídce."
+      },
+      "loadPictures": {
+        "label": "Načítat obrázky",
+        "hint": "Obrázky v článcích se načítají z webů, které je publikují, takže tyto weby vidí tvou IP adresu."
+      },
+      "lineHeight": {
+        "label": "Řádkování",
+        "hint": "Mezera mezi řádky v textu článku.",
+        "custom": "Vlastní řádkování"
+      },
+      "previewLabel": "Náhled textu článku",
+      "sample": "Odpoledne příliv pomalu odchází a zanechává písek hladký a tmavý. Racci se bez spěchu procházejí po okraji vody a světlo se mění z bílého na zlaté. Není tu co dohánět, jen další vlna a po ní další."
+    },
+    "filters": {
+      "title": "Filtry",
+      "description": "Skryté příspěvky se nezobrazují v žádném seznamu a nepočítají se jako nepřečtené.",
+      "topics": {
+        "label": "Témata",
+        "hint": "Určují se ze štítků, které kanály přidávají k příspěvkům, a ze slov v odkazu, třeba /sport/. Příspěvky bez těchto vodítek zatím nejsou roztříděné.",
+        "group": "Témata ke skrytí",
+        "hide": "Skrýt téma: {{topic}}"
+      },
+      "tags": {
+        "label": "Štítky",
+        "hint": "Příspěvky s těmito štítky z kanálu se skryjí. Další přidáš kliknutím na štítek u článku.",
+        "list": "Skryté štítky",
+        "show": "Znovu zobrazit příspěvky se štítkem {{tag}}"
+      },
+      "words": {
+        "label": "Slova v názvu",
+        "hint": "Jen celá slova, na velikosti písmen nezáleží.",
+        "placeholder": "Přidej slovo, např. krypto",
+        "inputLabel": "Klíčové slovo k odfiltrování",
+        "add": "Přidat",
+        "exists": "„{{word}}“ už ve filtrech máš.",
+        "list": "Filtrovaná slova",
+        "remove": "Odebrat {{word}}",
+        "none": "Zatím žádné filtry."
+      }
+    },
+    "importExport": {
+      "title": "Import a export kanálů",
+      "description": "Přenášej své odběry mezi Driftpostem a jinými čtečkami pomocí souboru OPML. Přenesou se jen kanály, ne příspěvky ani nastavení."
+    },
+    "backup": {
+      "title": "Záloha a obnovení",
+      "description": "Vše v jednom souboru: tvoje kanály, všechny příspěvky se stavem přečtení, nastavení a filtry. Driftpost uchovává tvoje data jen v tomto prohlížeči, takže záloha je způsob, jak je přenést nebo uchovat v bezpečí.",
+      "reminder": {
+        "label": "Připomínat zálohování",
+        "hint": "Každých 30 dní tě Driftpost vyzve ke stažení zálohy."
+      }
+    },
+    "privacy": {
+      "title": "Soukromí",
+      "note": "Žádné účty, reklamy ani sledování. Tvoje kanály, příspěvky, stav přečtení a nastavení jsou uložené jen v tomto prohlížeči a nikdo jiný je nevidí.",
+      "link": "Podrobnosti o soukromí"
+    },
+    "faq": {
+      "title": "Časté dotazy",
+      "description": "Kde jsou uložené tvoje kanály, co se stane po vymazání dat prohlížeče, jak nainstalovat Driftpost jako aplikaci a další.",
+      "link": "Číst časté dotazy"
+    },
+    "about": {
+      "title": "O aplikaci",
+      "intro": "Driftpost {{version}}. Zdarma a s otevřeným zdrojovým kódem pod licencí MIT. <repo>GitHub</repo>",
+      "contact": "S dotazy nebo zpětnou vazbou se obrať na <mail>driftpost_app@pm.me</mail> nebo <issues>založ issue</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Písmo",
+    "hint": "Google Fonts se načítají od Googlu, který pak vidí tvou IP adresu. Vestavěná písma nikoho nekontaktují.",
+    "builtIn": "Vestavěná",
+    "anotherGoogleFont": "Jiné písmo z Googlu…",
+    "placeholder": "Název písma, např. Lora",
+    "familyLabel": "Název rodiny písem z Google Fonts",
+    "useFont": "Použít písmo",
+    "cancel": "Zrušit",
+    "try": "Zkus:",
+    "browse": "nebo procházej <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Písmo nastaveno: {{font}}",
+      "notFound": "„{{font}}“ se v Google Fonts nenašlo. Zkontroluj pravopis na fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Stáhnout zálohu",
+    "restore": "Obnovit ze zálohy",
+    "lastBackup": "Poslední záloha: <time>{{when}}</time>",
+    "lastBackupNever": "Poslední záloha: nikdy",
+    "toast": {
+      "downloaded": "Záloha stažena",
+      "downloadFailed": "Zálohu se nepodařilo vytvořit",
+      "readFailed": "Soubor se nepodařilo přečíst",
+      "restored": "Záloha obnovena",
+      "restoreFailed": "Zálohu se nepodařilo obnovit. Nic se nezměnilo."
+    },
+    "confirm": {
+      "title": "Nahradit vše touto zálohou?",
+      "description": "{{summary}}. Tvoje stávající kanály, příspěvky, stav přečtení a nastavení v tomto prohlížeči se nahradí těmi ze zálohy. Pokud je chceš zachovat, nejdřív si stáhni zálohu.",
+      "cancel": "Zrušit",
+      "action": "Nahradit a obnovit"
+    }
+  },
+  "opml": {
+    "import": "Importovat OPML",
+    "export": "Exportovat OPML",
+    "toast": {
+      "noFeeds": "Zatím nesleduješ žádné kanály",
+      "exported_one": "Exportován {{count}} kanál",
+      "exported_few": "Exportovány {{count}} kanály",
+      "exported_other": "Exportováno {{count}} kanálů",
+      "tooLarge": "Soubor je příliš velký na to, aby to byl soubor OPML",
+      "reading": "Čtou se odběry…",
+      "fetching": "Stahují se kanály… {{done}} z {{total}}",
+      "failed": "Import se nezdařil"
+    },
+    "summary": {
+      "allFollowed": "Všechny kanály v tom souboru už sleduješ",
+      "nothing": "Není co importovat",
+      "imported_one": "Importován {{count}} kanál",
+      "imported_few": "Importovány {{count}} kanály",
+      "imported_other": "Importováno {{count}} kanálů",
+      "alreadyFollowed": "{{count}} už sledováno",
+      "failed": "{{count}} se teď nepodařilo načíst"
+    },
+    "duplicateNote": "Přeskočeno, už sleduješ: {{shown}}",
+    "duplicateNoteMore": "Přeskočeno, už sleduješ: {{shown}} a dalších {{count}}"
+  },
+  "deleteData": {
+    "button": "Smazat všechna data",
+    "summary": "Odstraní z tohoto prohlížeče tvoje kanály, příspěvky, stav přečtení, nastavení a filtry.",
+    "toast": {
+      "failed": "Nepodařilo se smazat vše",
+      "failedHint": "Zavři ostatní karty s Driftpostem a zkus to znovu."
+    },
+    "confirm": {
+      "title": "Smazat všechna data?",
+      "description": "Smaže se vše, co Driftpost v tomto prohlížeči uchovává: tvoje kanály, příspěvky, stav přečtení, nastavení a filtry. Nelze to vrátit zpět, takže si nejdřív stáhni zálohu, pokud je možná budeš chtít zpátky.",
+      "cancel": "Zrušit",
+      "action": "Smazat vše"
+    }
+  },
+  "backupReminder": {
+    "title": "Čas na zálohu",
+    "descriptionSince_one": "Poslední záloha je z doby před {{count}} dnem. Stáhni si kanály, stav přečtení a nastavení do jednoho souboru pro případ, že se data tohoto prohlížeče vymažou.",
+    "descriptionSince_few": "Poslední záloha je z doby před {{count}} dny. Stáhni si kanály, stav přečtení a nastavení do jednoho souboru pro případ, že se data tohoto prohlížeče vymažou.",
+    "descriptionSince_other": "Poslední záloha je z doby před {{count}} dny. Stáhni si kanály, stav přečtení a nastavení do jednoho souboru pro případ, že se data tohoto prohlížeče vymažou.",
+    "descriptionFirst": "Driftpost uchovává vše jen v tomto prohlížeči. Stáhni si kanály, stav přečtení a nastavení do jednoho souboru pro případ, že se jeho data vymažou.",
+    "download": "Stáhnout",
+    "later": "Později"
+  },
+  "errors": {
+    "offline": "Vypadá to, že jsi offline",
+    "requestFailed": "Požadavek se nezdařil ({{status}})",
+    "notFound": "Na té adrese nic není. Zkontroluj, jestli je správná ({{status}})",
+    "noSuchSite": "Na té adrese se web nenašel. Zkontroluj, jestli je správná",
+    "siteBlocked": "Tento web blokuje čtečky kanálů jako Driftpost, takže ho tady nejde číst ({{status}})",
+    "siteBusy": "Web odmítá příliš mnoho požadavků. Zkus to později ({{status}})",
+    "siteDown": "Web teď nefunguje správně. Zkus to později ({{status}})",
+    "siteError": "Web odpověděl chybou ({{status}})",
+    "enterAddress": "Zadej web nebo adresu kanálu",
+    "badAddress": "Tohle nevypadá jako webová adresa",
+    "noFeedFound": "Na tomto webu se kanál nenašel",
+    "alreadyFollowing": "{{title}} už sleduješ",
+    "feedNeedsName": "Dej kanálu název",
+    "noFeedsInFile": "V tom souboru nejsou žádné kanály",
+    "refreshFailed": "Obnovení se nezdařilo",
+    "loadFailed": "Tento kanál se nepodařilo načíst",
+    "notAFeed": "Tohle nevypadá jako kanál",
+    "notABackup": "Ten soubor není záloha Driftpostu",
+    "backupNewer": "Tato záloha pochází z novější verze Driftpostu. Načti stránku znovu a zkus to znovu.",
+    "backupFeedsDamaged": "Kanály v záloze jsou poškozené",
+    "backupPostsDamaged": "Příspěvky v záloze jsou poškozené",
+    "notOpml": "Ten soubor není platný soubor OPML",
+    "opmlEmpty": "Ten soubor OPML neobsahuje žádné odběry"
+  },
+  "time": {
+    "nowShort": "teď",
+    "justNow": "právě teď",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_few": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_few": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} d",
+    "daysShort_few": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "dnes",
+    "daysAgo_one": "před {{count}} dnem",
+    "daysAgo_few": "před {{count}} dny",
+    "daysAgo_other": "před {{count}} dny"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politika",
+    "business": "Byznys",
+    "entertainment": "Zábava",
+    "technology": "Technologie",
+    "science": "Věda a zdraví"
+  },
+  "sizes": {
+    "s": "Malé",
+    "m": "Výchozí",
+    "l": "Velké",
+    "xl": "Extra velké",
+    "xxl": "Obrovské",
+    "xxxl": "Největší"
+  },
+  "lineHeights": {
+    "compact": "Hustě",
+    "default": "Výchozí",
+    "relaxed": "Volně"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Obrázek",
+      "hint": "Obrázek příspěvku, pokud nějaký má, jinak ikona kanálu."
+    },
+    "icon": {
+      "label": "Ikona kanálu",
+      "hint": "Ikona kanálu na dlaždici v jeho barvě, u každého příspěvku."
+    },
+    "none": {
+      "label": "Žádné",
+      "hint": "Jen text: názvy využijí celou šířku."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "V aplikaci",
+      "hint": "Text článku ve vlastním rozvržení Driftpostu."
+    },
+    "tab": {
+      "label": "Nová karta",
+      "hint": "Web článku na nové kartě prohlížeče."
+    }
+  },
+  "fonts": {
+    "system": "Systémové",
+    "serif": "Patkové",
+    "mono": "Neproporcionální"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Zprávy",
+      "tech": "Technologie",
+      "security": "Bezpečnost",
+      "programming": "Programování",
+      "ai": "AI",
+      "science": "Věda",
+      "business": "Byznys",
+      "sport": "Sport",
+      "gaming": "Hry",
+      "design": "Design",
+      "culture": "Kultura",
+      "food": "Jídlo",
+      "comics": "Komiksy"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Hlavní zprávy z BBC",
+        "bBCNewsWorld": "Zprávy ze světa z BBC",
+        "theGuardianWorld": "Zprávy ze světa z The Guardian",
+        "aBCTopStories": "Hlavní zprávy z australské ABC",
+        "aBCWorld": "Zprávy ze světa z ABC",
+        "theConversationAU": "Australští akademici vysvětlují zprávy vlastními slovy",
+        "theConversationUK": "Britští akademici vysvětlují zprávy vlastními slovy",
+        "theConversationUS": "Američtí akademici vysvětlují zprávy vlastními slovy",
+        "nPRNews": "Zprávy amerického veřejnoprávního rádia",
+        "theNewYorkTimes": "Příspěvky z titulní strany",
+        "nYTWorld": "Zprávy ze světa z Times",
+        "washingtonPostWorld": "Zprávy ze světa z Post",
+        "axios": "Stručně o událostech dne",
+        "proPublica": "Investigativní žurnalistika",
+        "theAtlantic": "Myšlenky, politika a kultura",
+        "theNewYorker": "Reportáže, eseje a beletrie",
+        "vox": "Zprávy s vysvětlením",
+        "deutscheWelle": "Mezinárodní vysílatel z Německa",
+        "leMonde": "Francouzské zprávy ve francouzštině",
+        "timesOfIndia": "Hlavní zprávy z Indie"
+      },
+      "tech": {
+        "theVerge": "Technologie, věda a kultura",
+        "arsTechnica": "Podrobné technologické zprávy",
+        "techCrunch": "Startupy a technologický byznys",
+        "wired": "Jak technologie mění svět",
+        "techmeme": "Nejdůležitější technologické zprávy dne",
+        "404Media": "Nezávislá technologická žurnalistika",
+        "mITTechnologyReview": "Nově vznikající technologie",
+        "daringFireball": "Komentáře o Applu a technologiích",
+        "engadget": "Gadgety a spotřební technika",
+        "9to5Mac": "Novinky o Applu",
+        "9to5Google": "Novinky o Googlu a Androidu",
+        "macRumors": "Zprávy a spekulace o Macu a iPhonu",
+        "lifehacker": "Tipy, jak věci zvládat",
+        "hackerNews": "Odkazy, které čtenáři Hacker News hodnotí nejvíc",
+        "slashdot": "Zprávy pro nerdy",
+        "productHunt": "Nové produkty každý den"
+      },
+      "security": {
+        "krebsOnSecurity": "Vyšetřování kybernetické kriminality",
+        "schneierOnSecurity": "Eseje o bezpečnosti a soukromí",
+        "theHackerNews": "Zprávy o kybernetické bezpečnosti",
+        "darkReading": "Bezpečnost pro profesionály"
+      },
+      "programming": {
+        "theGitHubBlog": "Novinky z GitHubu",
+        "thePragmaticEngineer": "Softwarové inženýrství a kariéra v technologiích",
+        "martinFowler": "Návrh a architektura softwaru",
+        "simonWillison": "Python, data a nástroje AI",
+        "codingHorror": "Programování a lidé",
+        "smashingMagazine": "Webový design a vývoj",
+        "cSSTricks": "Tipy a triky pro front-end",
+        "realPython": "Návody na Python",
+        "dEVCommunity": "Příspěvky od vývojářů",
+        "theCloudflareBlog": "Sítě, bezpečnost a web",
+        "kubernetes": "Novinky z projektu Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Oznámení od OpenAI",
+        "googleDeepMind": "Výzkum z Google DeepMind",
+        "huggingFaceBlog": "Otevřené modely a nástroje",
+        "oneUsefulThing": "Ethan Mollick o používání AI",
+        "importAI": "Týdenní newsletter o výzkumu AI"
+      },
+      "science": {
+        "nASA": "Novinky z NASA",
+        "nature": "Výzkum a zprávy z Nature",
+        "scientificAmerican": "Věda pro každého",
+        "scienceDaily": "Nejnovější zprávy z výzkumu",
+        "newScientist": "Zprávy z vědy a techniky",
+        "scienceNews": "Nezávislá vědecká žurnalistika",
+        "physOrg": "Fyzika, vesmír a další",
+        "nautilus": "Věda ve spojení s kulturou",
+        "pewResearchCenter": "Data o společnosti a trendech"
+      },
+      "business": {
+        "wSJMarkets": "Zprávy z trhů z Journalu",
+        "theEconomistWorldThisWeek": "Zprávy týdne ve zkratce",
+        "theEconomistFinance": "Finance a ekonomika",
+        "financialTimes": "Mezinárodní obchodní zprávy",
+        "cNBC": "Hlavní zprávy a analýzy",
+        "fastCompany": "Byznys, design a inovace",
+        "fortune": "Obchodní zprávy",
+        "sethSBlog": "Krátké denní příspěvky o marketingu a práci",
+        "aBCBusiness": "Obchodní zprávy z ABC"
+      },
+      "sport": {
+        "bBCSport": "Sport z BBC",
+        "theGuardianFootball": "Fotbalové zprávy a reportáže",
+        "theAthletic": "Sportovní žurnalistika",
+        "formula1": "Nejnovější zprávy z F1",
+        "yahooSports": "Sportovní titulky",
+        "aBCSport": "Sport z ABC"
+      },
+      "gaming": {
+        "polygon": "Hry a zábava",
+        "pCGamer": "Zprávy ze světa PC her",
+        "iGN": "Herní zprávy a recenze",
+        "rockPaperShotgun": "PC hry",
+        "eurogamer": "Herní zprávy a recenze"
+      },
+      "design": {
+        "designMilk": "Moderní design",
+        "colossal": "Umění a vizuální kultura",
+        "itSNiceThat": "Kreativní tvorba",
+        "uXCollective": "Texty o UX designu",
+        "dezeen": "Architektura, interiéry a design",
+        "designboom": "Architektura, design a umění",
+        "creativeBloq": "Umění, design a kreativní nástroje",
+        "creativeBoom": "Grafický design, ilustrace a kreativní kariéra",
+        "nielsenNormanGroup": "Rady k UX podložené výzkumem",
+        "sidebar": "Pět designových odkazů denně",
+        "codrops": "Webový design a kreativní kódování",
+        "core77": "Průmyslový design",
+        "abduzeedo": "Designová inspirace",
+        "yankoDesign": "Produktový design",
+        "pRINT": "Grafický design a vizuální kultura",
+        "typewolf": "Písma a typografie v praxi",
+        "aListApart": "Webový design a obsah, tu a tam"
+      },
+      "culture": {
+        "atlasObscura": "Kuriózní místa a příběhy",
+        "openCulture": "Svobodná kultura a vzdělávání",
+        "variety": "Filmový, televizní a hudební průmysl",
+        "pitchfork": "Hudební zprávy",
+        "aBCCulture": "Zábava a kultura z ABC"
+      },
+      "food": {
+        "bonAppTit": "Recepty a příběhy o jídle",
+        "smittenKitchen": "Domácí vaření",
+        "budgetBytes": "Levné a dobré recepty",
+        "minimalistBaker": "Jednoduché rostlinné recepty"
+      },
+      "comics": {
+        "xkcd": "Romantika, sarkasmus, matematika a jazyk",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurdní malé komiksy",
+        "existentialComics": "Filozofické vtipy",
+        "pennyArcade": "Komiksy o hrách",
+        "gunnerkriggCourt": "Dlouho vycházející fantasy příběh",
+        "orderOfTheStick": "Fantasy sága o panáčcích"
+      }
+    }
+  },
+  "views": {
+    "all": "Všechny příspěvky",
+    "today": "Dnes",
+    "yesterday": "Včera"
+  },
+  "calm": {
+    "0": "Nadechni se. Vydechni.",
+    "1": "Příliv počká.",
+    "2": "Čas podívat se z okna.",
+    "3": "Jdi se protáhnout.",
+    "4": "Internet tu bude i později.",
+    "5": "Třeba si udělej šálek čaje.",
+    "6": "Nic, co by se dalo honit.",
+    "7": "Odpočiň si očima.",
+    "8": "Dej si sklenici vody.",
+    "9": "Pro teď stačí.",
+    "10": "Vyjdi ven.",
+    "11": "Klid je v pořádku.",
+    "12": "Dej nohy nahoru.",
+    "13": "Ticho je taky dobré.",
+    "14": "Nech myšlenky plynout."
+  }
+}

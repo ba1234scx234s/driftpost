@@ -2,6 +2,21 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.20.0 (4 December 2026)
+
+### Added
+
+- Driftpost in 19 more languages: Basque, Catalan, Czech, Danish, Dutch, Estonian, Finnish, Galician, Hungarian, Indonesian, Latvian, Norwegian Bokmål, Polish, Romanian, Serbian (Latin), Swedish, Turkish, Welsh and European Portuguese. Translations can be improved on Weblate.
+
+### Changed
+
+- Portuguese is now two languages: European Portuguese for Portugal, and Brazilian Portuguese for Brazil.
+- Driftpost matches regional browser languages better, for example Serbian in Latin script and Norwegian.
+
+### Fixed
+
+- The backup reminder said "1 days ago" for a single day.
+
 ## 1.19.0 (4 December 2026)
 
 ### Added

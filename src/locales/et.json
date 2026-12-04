@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} postitus märgitud loetuks",
+    "markedRead_other": "{{count}} postitust märgitud loetuks",
+    "undo": "Võta tagasi",
+    "newPosts_one": "{{count}} uus postitus",
+    "newPosts_other": "{{count}} uut postitust",
+    "allCaughtUp": "Kõik on loetud",
+    "configure": "Seaded",
+    "discover": "Avasta",
+    "allPosts": "Kõik postitused",
+    "goToAllPosts": "Driftpost, ava kõik postitused",
+    "close": "Sulge",
+    "followSite": "Jälgi saiti",
+    "importOpml": "Impordi OPML",
+    "menu": "Menüü",
+    "menuDescription": "Sinu voogud, Avasta ja Seaded",
+    "openMenu": "Ava menüü",
+    "updated": "Uuendatud {{time}}",
+    "markAllRead": "Märgi kõik loetuks",
+    "refreshFeeds": "Värskenda voogusid",
+    "refresh": "Värskenda"
+  },
+  "sidebar": {
+    "feeds": "Voogud",
+    "allPosts": "Kõik postitused",
+    "yesterday": "Eile",
+    "today": "Täna",
+    "hideReadFeeds": "Peida loetud voogud",
+    "readFeeds_one": "{{count}} voog loetud",
+    "readFeeds_other": "{{count}} voogu loetud",
+    "empty": "Lisa ülal sait, et hakata lugema.",
+    "refreshFailed": "Viimane värskendus ebaõnnestus",
+    "drag": {
+      "start": "Liigutad: {{title}}",
+      "end": "Liigutatud: {{title}}",
+      "cancel": "{{title}}: jääb endisele kohale"
+    }
+  },
+  "feedMenu": {
+    "options": "Valikud: {{title}}",
+    "rename": "Nimeta ümber…",
+    "moveUp": "Liiguta üles",
+    "moveDown": "Liiguta alla",
+    "unfollowMenu": "Lõpeta jälgimine…",
+    "cancel": "Tühista",
+    "unfollow": {
+      "title": "Lõpeta jälgimine: {{title}}?",
+      "description": "Selle postitused eemaldatakse Driftpostist. Saad seda hiljem uuesti jälgida.",
+      "done": "Jälgimine lõpetatud: {{title}}",
+      "confirm": "Lõpeta jälgimine"
+    },
+    "renameDialog": {
+      "title": "Nimeta voog ümber",
+      "description": "Muudab nime ainult Driftpostis. Värskendused jätavad sinu nime alles.",
+      "label": "Voo nimi",
+      "save": "Salvesta"
+    }
+  },
+  "addFeed": {
+    "following": "Jälgid nüüd: {{title}}",
+    "show": "Näita",
+    "error": "Seda saiti ei õnnestunud jälgida",
+    "placeholder": "Veebisaidi või voo aadress",
+    "follow": "Jälgi"
+  },
+  "welcome": {
+    "heading": "Tere tulemast Driftpostti",
+    "tagline": "Rahulik lugeja blogidele ja uudisteportaalidele.",
+    "points": {
+      "noAccount": {
+        "title": "Ei mingit kontot ega sisselogimist",
+        "text": "Millegi jaoks pole vaja registreeruda. Ava Driftpost ja hakka lugema."
+      },
+      "noServer": {
+        "title": "Serverisse ei salvestata midagi",
+        "text": "Sinu voogud, loetud märked ja seaded jäävad ainult sellesse brauserisse. Keegi teine neid ei näe."
+      },
+      "noAds": {
+        "title": "Ei mingeid reklaame ega jälgimist",
+        "text": "Keegi ei jälgi, mida sa loed, ja ükski lehe element ei püüa sulle midagi müüa."
+      },
+      "noAlgorithm": {
+        "title": "Ei mingit algoritmi",
+        "text": "Ainult sinu valitud saitide postitused, uuemad ees. Midagi ei järjestata, ei suurendata ega reklaamita."
+      },
+      "noAi": {
+        "title": "Ei mingit tehisaru, mis sinult õpib",
+        "text": "Ei mingeid tehisaru agente ega midagi, mis õpiks sinu lugemisest või koostaks sinust profiili."
+      },
+      "calm": {
+        "title": "Rahulik lugemine",
+        "text": "Täisartiklid puhtas lugejas ning filtrid teemadele ja sõnadele, mida pigem ei taha näha."
+      }
+    },
+    "discover": "Avasta jälgitavaid voogusid",
+    "importOpml": "Impordi OPML",
+    "restoreBackup": "Taasta Driftposti varukoopia",
+    "openMenu": "Või <menu>ava menüü</menu> ja kleebi mis tahes veebisaidi aadress."
+  },
+  "discover": {
+    "intro": "Populaarsed voogud alustamiseks. Jälgi mõnda ja tule siis millal tahes tagasi.",
+    "search": "Otsi voogusid",
+    "categories": "Kategooriad",
+    "all": "Kõik",
+    "noMatch": "Päringule „{{query}}“ ei vasta ükski voog. Saad ikkagi jälgida mis tahes saiti: vajuta Driftposti logo kõrval + ja kleebi selle aadress.",
+    "following": "Jälgid nüüd: {{title}}",
+    "show": "Näita",
+    "alreadyFollow": "Jälgid juba: {{title}}",
+    "followError": "Ei õnnestunud jälgida: {{title}}",
+    "showFeed": "Näita: {{title}}",
+    "followFeed": "Jälgi: {{title}}",
+    "followingBtn": "Jälgid",
+    "follow": "Jälgi"
+  },
+  "kofi": {
+    "heading": "Meeldib Driftpost?",
+    "body": "See on tasuta, ilma reklaamide ja jälgimiseta. Kui soovid seda toetada, võid mulle osta jääkohvi.",
+    "buttonAlt": "Toeta mind Ko-fis"
+  },
+  "endCard": {
+    "heading": "See oli viimane postitus",
+    "in": "Voog: {{name}}",
+    "unreadHere_one": "Loendis on ülalpool veel {{count}} lugemata postitus.",
+    "unreadHere_other": "Loendis on ülalpool veel {{count}} lugemata postitust.",
+    "caughtUpHere": "Siin on kõik loetud.",
+    "nextTitle": "Järgmine: {{title}} (→)",
+    "next": "Järgmine: {{title}}",
+    "back": "Tagasi loendisse"
+  },
+  "list": {
+    "empty": {
+      "today": "Täna pole veel midagi uut. Tänased postitused ilmuvad, kui sinu voogusid uuendatakse.",
+      "yesterday": "Eilsest pole midagi.",
+      "default": "Siin pole veel midagi. Uued postitused ilmuvad, kui sinu voogusid uuendatakse."
+    },
+    "previewLabel": "Postituse eelvaade sinu loendites",
+    "unread": "Lugemata",
+    "caughtUp": "Kõik on loetud.",
+    "sample": {
+      "title": "Mida mõõn maha jättis",
+      "summary": "Kuhugi pole kiiret ja midagi pole vaja jälgida. Keeda kohvi, leia rahulik nurk ja loe lainete tempos."
+    }
+  },
+  "reader": {
+    "article": "Artikkel",
+    "backToList": "Tagasi loendisse",
+    "previous": "Eelmine artikkel",
+    "next": "Järgmine artikkel",
+    "openOriginal": "Ava originaal",
+    "close": "Sulge artikkel",
+    "closeTooltip": "Sulge (Esc)",
+    "loadingFull": "Laen täisartiklit…",
+    "fullFailed": "See voog jagab ainult eelvaadet ja täisartiklit ei õnnestunud laadida.",
+    "readOnSite": "Loe seda saidil",
+    "youtube": {
+      "watch": "Vaata YouTube'is"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}“ on juba sinu filtrites",
+    "hiding": "Peidan postitused, mille pealkirjas on „{{word}}“",
+    "undo": "Võta tagasi",
+    "toolbar": "Lisa filter",
+    "add": "Lisa filter „{{word}}“?"
+  },
+  "postTags": {
+    "tags": "Sildid",
+    "topicDescription": "Teema, tuletatud siltidest ja lingist",
+    "hideOptions": "{{label}}: peitmise valikud",
+    "topic": "Teema",
+    "feedTag": "Voo silt",
+    "hideTopic": "Peida kõik postitused teemal {{label}}",
+    "hideTag": "Peida postitused sildiga „{{label}}“",
+    "hidingTopic": "Peidan postitused teemal {{label}}",
+    "changeAnytime": "Seda saad alati muuta: Seaded → Filtrid.",
+    "undo": "Võta tagasi",
+    "alreadyHidden": "Sildiga „{{tag}}“ postitused on juba peidetud",
+    "hidingTag": "Peidan postitused sildiga „{{tag}}“"
+  },
+  "settings": {
+    "nav": "Seaded",
+    "preview": "Eelvaade",
+    "custom": "Oma",
+    "appearance": {
+      "title": "Välimus",
+      "theme": "Teema",
+      "light": "Hele",
+      "dark": "Tume",
+      "system": "Süsteemi järgi",
+      "textSize": {
+        "label": "Teksti suurus",
+        "hint": "Kogu Driftposti tekstile."
+      }
+    },
+    "articleList": {
+      "title": "Artiklite loend",
+      "hideRead": {
+        "label": "Peida loetud postitused",
+        "hint": "Avatud postitused jäävad nähtavale, kuni lülitud teisele loendile."
+      },
+      "readOnScroll": {
+        "label": "Märgi loetuks, kui kerid mööda",
+        "hint": "Lugemata postitused loetakse loetuks, kui need üles vaatest välja kerivad."
+      },
+      "colorDots": {
+        "label": "Värvi lugemata punktid",
+        "hint": "Lugemata postituse kõrval olev punkt saab voo ikooni põhivärvi."
+      },
+      "descriptions": {
+        "label": "Näita kirjeldusi",
+        "hint": "Lühike tekst iga pealkirja all sinu loendites."
+      },
+      "thumbnails": "Pisipildid"
+    },
+    "reading": {
+      "title": "Lugemine",
+      "openInApp": "Ava artiklid rakenduses",
+      "hideSidebar": {
+        "label": "Peida külgriba lugemise ajal",
+        "hint": "Kui artikkel on avatud, saavad loend ja artikkel kogu ekraani. Sinu voogud on menüüs."
+      },
+      "loadPictures": {
+        "label": "Laadi pildid",
+        "hint": "Artiklite pildid laaditakse neid avaldavatelt saitidelt, seega need saidid näevad sinu IP-aadressi."
+      },
+      "lineHeight": {
+        "label": "Reakõrgus",
+        "hint": "Vahe artikli teksti ridade vahel.",
+        "custom": "Oma reakõrgus"
+      },
+      "previewLabel": "Artikli teksti eelvaade",
+      "sample": "Meri taandub hilisel pärastlõunal aeglaselt ning jätab liiva siledaks ja tumedaks. Kajakad kõnnivad veepiiril ilma kiirustamata ja valgus muutub valgest kuldseks. Siin pole midagi järele jõuda, on vaid järgmine laine ja see, mis tuleb pärast seda."
+    },
+    "filters": {
+      "title": "Filtrid",
+      "description": "Peidetud postitused ei ilmu ühtegi loendisse ega lähe lugemata postituste hulka.",
+      "topics": {
+        "label": "Teemad",
+        "hint": "Tuletatud siltidest, mille voogud oma postitustele annavad, ja sõnadest lingis, näiteks /sport/. Postitusi ilma nende vihjeteta ei ole veel sorditud.",
+        "group": "Peidetavad teemad",
+        "hide": "Peida teema: {{topic}}"
+      },
+      "tags": {
+        "label": "Sildid",
+        "hint": "Neid silte kandvad voo postitused peidetakse. Lisa neid, klõpsates artiklil sildil.",
+        "list": "Peidetud sildid",
+        "show": "Näita uuesti sildiga {{tag}} postitusi"
+      },
+      "words": {
+        "label": "Sõnad pealkirjas",
+        "hint": "Ainult terved sõnad, suur- ja väiketäht ei loe.",
+        "placeholder": "Lisa sõna, nt krüpto",
+        "inputLabel": "Välja filtreeritav märksõna",
+        "add": "Lisa",
+        "exists": "„{{word}}“ on juba sinu filtrites.",
+        "list": "Filtreeritud sõnad",
+        "remove": "Eemalda: {{word}}",
+        "none": "Filtreid veel pole."
+      }
+    },
+    "importExport": {
+      "title": "Voogude import ja eksport",
+      "description": "Liiguta oma tellimused Driftposti ja teiste voolugejate vahel OPML-faili abil. Kaasa tulevad ainult voogud, mitte postitused ega seaded."
+    },
+    "backup": {
+      "title": "Varundamine ja taastamine",
+      "description": "Kõik ühes failis: sinu voogud, iga postitus koos loetud märkega, seaded ja filtrid. Driftpost hoiab sinu andmeid ainult selles brauseris, seega varukoopia on viis neid liigutada või kindlas kohas hoida.",
+      "reminder": {
+        "label": "Tuleta varundamist meelde",
+        "hint": "Iga 30 päeva järel palub Driftpost sul varukoopia alla laadida."
+      }
+    },
+    "privacy": {
+      "title": "Privaatsus",
+      "note": "Kontosid, reklaame ega jälgimist ei ole. Sinu voogusid, postitusi, loetud märkeid ja seadeid hoitakse ainult selles brauseris ja keegi teine neid ei näe.",
+      "link": "Privaatsuse üksikasjad"
+    },
+    "faq": {
+      "title": "KKK",
+      "description": "Kus sinu voogusid hoitakse, mis juhtub brauseri andmete kustutamisel, kuidas Driftposti rakendusena installida ja palju muud.",
+      "link": "Loe KKK-d"
+    },
+    "about": {
+      "title": "Teave",
+      "intro": "Driftpost {{version}}. Tasuta ja avatud lähtekoodiga MIT-litsentsi all. <repo>GitHub</repo>",
+      "contact": "Küsimuste või tagasiside korral kirjuta aadressil <mail>driftpost_app@pm.me</mail> või <issues>esita probleemiteade</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Font",
+    "hint": "Google Fonts laaditakse Google'ilt, kes näeb siis sinu IP-aadressi. Sisseehitatud fondid ei võta kellegagi ühendust.",
+    "builtIn": "Sisseehitatud",
+    "anotherGoogleFont": "Muu Google'i font…",
+    "placeholder": "Fondi nimi, nt Lora",
+    "familyLabel": "Google Fontsi fondiperekonna nimi",
+    "useFont": "Kasuta fonti",
+    "cancel": "Tühista",
+    "try": "Proovi:",
+    "browse": "või sirvi <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Font määratud: {{font}}",
+      "notFound": "Google Fontsist ei leitud fonti „{{font}}“. Kontrolli õigekirja aadressil fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Laadi varukoopia alla",
+    "restore": "Taasta varukoopiast",
+    "lastBackup": "Viimane varukoopia: <time>{{when}}</time>",
+    "lastBackupNever": "Viimane varukoopia: mitte kunagi",
+    "toast": {
+      "downloaded": "Varukoopia alla laaditud",
+      "downloadFailed": "Varukoopiat ei õnnestunud teha",
+      "readFailed": "Seda faili ei õnnestunud lugeda",
+      "restored": "Varukoopia taastatud",
+      "restoreFailed": "Varukoopiat ei õnnestunud taastada. Midagi ei muudetud."
+    },
+    "confirm": {
+      "title": "Asenda kõik selle varukoopiaga?",
+      "description": "{{summary}}. Sinu praegused voogud, postitused, loetud märked ja seaded selles brauseris asendatakse varukoopia omadega. Kui tahad need alles hoida, laadi enne varukoopia alla.",
+      "cancel": "Tühista",
+      "action": "Asenda ja taasta"
+    }
+  },
+  "opml": {
+    "import": "Impordi OPML",
+    "export": "Ekspordi OPML",
+    "toast": {
+      "noFeeds": "Sa ei jälgi veel ühtegi voogu",
+      "exported_one": "{{count}} voog eksporditud",
+      "exported_other": "{{count}} voogu eksporditud",
+      "tooLarge": "See fail on OPML-failiks liiga suur",
+      "reading": "Loen tellimusi…",
+      "fetching": "Toon voogusid… {{done}} / {{total}}",
+      "failed": "Import ebaõnnestus"
+    },
+    "summary": {
+      "allFollowed": "Jälgid juba kõiki selle faili voogusid",
+      "nothing": "Pole midagi importida",
+      "imported_one": "{{count}} voog imporditud",
+      "imported_other": "{{count}} voogu imporditud",
+      "alreadyFollowed": "{{count}} juba jälgitakse",
+      "failed": "{{count}} ei õnnestunud praegu laadida"
+    },
+    "duplicateNote": "Vahele jäetud, juba jälgid: {{shown}}",
+    "duplicateNoteMore": "Vahele jäetud, juba jälgid: {{shown}} ja veel {{count}}"
+  },
+  "deleteData": {
+    "button": "Kustuta kõik andmed",
+    "summary": "Eemaldab sinu voogud, postitused, loetud märked, seaded ja filtrid sellest brauserist.",
+    "toast": {
+      "failed": "Kõike ei õnnestunud kustutada",
+      "failedHint": "Sulge teised Driftposti vahekaardid ja proovi uuesti."
+    },
+    "confirm": {
+      "title": "Kustuta kõik andmed?",
+      "description": "Kõik, mida Driftpost selles brauseris hoiab, kustutatakse: sinu voogud, postitused, loetud märked, seaded ja filtrid. Seda ei saa tagasi võtta, seega laadi enne varukoopia alla, kui võid neid tagasi tahta.",
+      "cancel": "Tühista",
+      "action": "Kustuta kõik"
+    }
+  },
+  "backupReminder": {
+    "title": "Aeg varukoopiaks",
+    "descriptionSince_one": "Sinu viimane varukoopia oli {{count}} päev tagasi. Laadi oma voogud, loetud märked ja seaded alla ühe failina, juhuks kui selle brauseri andmed kustuvad.",
+    "descriptionSince_other": "Sinu viimane varukoopia oli {{count}} päeva tagasi. Laadi oma voogud, loetud märked ja seaded alla ühe failina, juhuks kui selle brauseri andmed kustuvad.",
+    "descriptionFirst": "Driftpost hoiab kõike ainult selles brauseris. Laadi oma voogud, loetud märked ja seaded alla ühe failina, juhuks kui selle andmed kustuvad.",
+    "download": "Laadi alla",
+    "later": "Hiljem"
+  },
+  "errors": {
+    "offline": "Paistab, et oled võrguühenduseta",
+    "requestFailed": "Päring ebaõnnestus ({{status}})",
+    "notFound": "Sellel aadressil pole midagi. Kontrolli, et see on õige ({{status}})",
+    "noSuchSite": "Sellel aadressil ei leitud saiti. Kontrolli, et see on õige",
+    "siteBlocked": "See sait blokeerib voolugejad nagu Driftpost, seega seda ei saa siin lugeda ({{status}})",
+    "siteBusy": "Sait lükkab liiga palju päringuid tagasi. Proovi hiljem uuesti ({{status}})",
+    "siteDown": "Sait ei tööta praegu korralikult. Proovi hiljem uuesti ({{status}})",
+    "siteError": "Sait vastas veaga ({{status}})",
+    "enterAddress": "Sisesta veebisaidi või voo aadress",
+    "badAddress": "See ei näe välja nagu veebiaadress",
+    "noFeedFound": "Sellelt saidilt ei leitud voogu",
+    "alreadyFollowing": "Jälgid juba: {{title}}",
+    "feedNeedsName": "Anna voole nimi",
+    "noFeedsInFile": "Sellest failist ei leitud voogusid",
+    "refreshFailed": "Värskendamine ebaõnnestus",
+    "loadFailed": "Seda voogu ei õnnestunud laadida",
+    "notAFeed": "See ei näe välja nagu voog",
+    "notABackup": "See fail ei ole Driftposti varukoopia",
+    "backupNewer": "See varukoopia on Driftposti uuemast versioonist. Laadi leht uuesti ja proovi veel.",
+    "backupFeedsDamaged": "Varukoopia voogud on kahjustatud",
+    "backupPostsDamaged": "Varukoopia postitused on kahjustatud",
+    "notOpml": "See fail ei ole kehtiv OPML-fail",
+    "opmlEmpty": "Selles OPML-failis pole tellimusi"
+  },
+  "time": {
+    "nowShort": "praegu",
+    "justNow": "just praegu",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} p",
+    "daysShort_other": "{{count}} p",
+    "today": "täna",
+    "daysAgo_one": "{{count}} päev tagasi",
+    "daysAgo_other": "{{count}} päeva tagasi"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Poliitika",
+    "business": "Majandus",
+    "entertainment": "Meelelahutus",
+    "technology": "Tehnoloogia",
+    "science": "Teadus ja tervis"
+  },
+  "sizes": {
+    "s": "Väike",
+    "m": "Vaikimisi",
+    "l": "Suur",
+    "xl": "Eriti suur",
+    "xxl": "Väga suur",
+    "xxxl": "Suurim"
+  },
+  "lineHeights": {
+    "compact": "Tihe",
+    "default": "Vaikimisi",
+    "relaxed": "Hõre"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Pilt",
+      "hint": "Postituse pilt, kui see on olemas, muidu voo ikoon."
+    },
+    "icon": {
+      "label": "Voo ikoon",
+      "hint": "Voo ikoon oma värvi ruudul, iga postituse juures."
+    },
+    "none": {
+      "label": "Puudub",
+      "hint": "Ainult tekst: pealkirjad kasutavad kogu laiust."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Rakenduses",
+      "hint": "Artikli tekst Driftposti enda paigutuses."
+    },
+    "tab": {
+      "label": "Uus vahekaart",
+      "hint": "Artikli veebisait uuel brauseri vahekaardil."
+    }
+  },
+  "fonts": {
+    "system": "Süsteemi",
+    "serif": "Seriifidega",
+    "mono": "Püsisammuga"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Uudised",
+      "tech": "Tehnoloogia",
+      "security": "Turvalisus",
+      "programming": "Programmeerimine",
+      "ai": "Tehisaru",
+      "science": "Teadus",
+      "business": "Majandus",
+      "sport": "Sport",
+      "gaming": "Mängud",
+      "design": "Disain",
+      "culture": "Kultuur",
+      "food": "Toit",
+      "comics": "Koomiksid"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC peamised lood",
+        "bBCNewsWorld": "BBC maailmauudised",
+        "theGuardianWorld": "The Guardiani maailmauudised",
+        "aBCTopStories": "Austraalia ABC peamised lood",
+        "aBCWorld": "ABC maailmauudised",
+        "theConversationAU": "Austraalia akadeemikud selgitavad uudiseid oma sõnadega",
+        "theConversationUK": "Suurbritannia akadeemikud selgitavad uudiseid oma sõnadega",
+        "theConversationUS": "USA akadeemikud selgitavad uudiseid oma sõnadega",
+        "nPRNews": "USA avalik-õigusliku raadio uudised",
+        "theNewYorkTimes": "Esilehe lood",
+        "nYTWorld": "Timesi maailmauudised",
+        "washingtonPostWorld": "Posti maailmauudised",
+        "axios": "Lühiülevaated päeva uudistest",
+        "proPublica": "Uuriv ajakirjandus",
+        "theAtlantic": "Ideed, poliitika ja kultuur",
+        "theNewYorker": "Reportaažid, esseed ja ilukirjandus",
+        "vox": "Selgitatud uudised",
+        "deutscheWelle": "Saksamaa rahvusvaheline ringhääling",
+        "leMonde": "Prantsuse uudised prantsuse keeles",
+        "timesOfIndia": "India peamised lood"
+      },
+      "tech": {
+        "theVerge": "Tehnoloogia, teadus ja kultuur",
+        "arsTechnica": "Põhjalikud tehnoloogiauudised",
+        "techCrunch": "Idufirmad ja tehnoloogiaäri",
+        "wired": "Kuidas tehnoloogia maailma muudab",
+        "techmeme": "Päeva peamised tehnoloogialood",
+        "404Media": "Sõltumatu tehnoloogiaajakirjandus",
+        "mITTechnologyReview": "Esilekerkivad tehnoloogiad",
+        "daringFireball": "Apple'i ja tehnoloogia kommentaarid",
+        "engadget": "Vidinad ja tarbijatehnika",
+        "9to5Mac": "Apple'i uudised",
+        "9to5Google": "Google'i ja Androidi uudised",
+        "macRumors": "Maci ja iPhone'i uudised ja kuulujutud",
+        "lifehacker": "Nippe asjade tegemiseks",
+        "hackerNews": "Hacker Newsi lugejate esiletõstetud lingid",
+        "slashdot": "Uudised nohikutele",
+        "productHunt": "Uued tooted, iga päev"
+      },
+      "security": {
+        "krebsOnSecurity": "Küberkuritegude uurimised",
+        "schneierOnSecurity": "Esseed turvalisusest ja privaatsusest",
+        "theHackerNews": "Küberturvalisuse uudised",
+        "darkReading": "Turvalisus professionaalidele"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHubi uudised",
+        "thePragmaticEngineer": "Tarkvaratehnika ja tehnoloogiakarjäär",
+        "martinFowler": "Tarkvara disain ja arhitektuur",
+        "simonWillison": "Python, andmed ja tehisaru tööriistad",
+        "codingHorror": "Programmeerimine ja inimesed",
+        "smashingMagazine": "Veebidisain ja -arendus",
+        "cSSTricks": "Esiotsa nipid ja trikid",
+        "realPython": "Pythoni õpetused",
+        "dEVCommunity": "Arendajate postitused",
+        "theCloudflareBlog": "Võrgud, turvalisus ja veeb",
+        "kubernetes": "Kubernetese projekti uudised"
+      },
+      "ai": {
+        "openAINews": "OpenAI teadaanded",
+        "googleDeepMind": "Google DeepMindi uuringud",
+        "huggingFaceBlog": "Avatud mudelid ja tööriistad",
+        "oneUsefulThing": "Ethan Mollick tehisaru kasutamisest",
+        "importAI": "Iganädalane tehisaru uuringute infokiri"
+      },
+      "science": {
+        "nASA": "NASA uudised",
+        "nature": "Nature’i uuringud ja uudised",
+        "scientificAmerican": "Teadus kõigile",
+        "scienceDaily": "Värskeimad uuringuuudised",
+        "newScientist": "Teaduse ja tehnoloogia uudised",
+        "scienceNews": "Sõltumatu teadusajakirjandus",
+        "physOrg": "Füüsika, kosmos ja palju muud",
+        "nautilus": "Teadus, mis on seotud kultuuriga",
+        "pewResearchCenter": "Andmed ühiskonnast ja suundumustest"
+      },
+      "business": {
+        "wSJMarkets": "Journali turuuudised",
+        "theEconomistWorldThisWeek": "Nädala uudised lühidalt",
+        "theEconomistFinance": "Rahandus ja majandus",
+        "financialTimes": "Rahvusvahelised äriuudised",
+        "cNBC": "Peamised uudised ja analüüs",
+        "fastCompany": "Äri, disain ja innovatsioon",
+        "fortune": "Äriuudised",
+        "sethSBlog": "Lühikesed igapäevased postitused turundusest ja tööst",
+        "aBCBusiness": "ABC äriuudised"
+      },
+      "sport": {
+        "bBCSport": "BBC sport",
+        "theGuardianFootball": "Jalgpalliuudised ja -ülevaated",
+        "theAthletic": "Spordiajakirjandus",
+        "formula1": "Värskeimad F1 uudised",
+        "yahooSports": "Spordipealkirjad",
+        "aBCSport": "ABC sport"
+      },
+      "gaming": {
+        "polygon": "Mängud ja meelelahutus",
+        "pCGamer": "Arvutimängude uudised",
+        "iGN": "Mänguuudised ja arvustused",
+        "rockPaperShotgun": "Arvutimängud",
+        "eurogamer": "Mänguuudised ja arvustused"
+      },
+      "design": {
+        "designMilk": "Moodne disain",
+        "colossal": "Kunst ja visuaalkultuur",
+        "itSNiceThat": "Loometöö",
+        "uXCollective": "UX-disaini kirjutised",
+        "dezeen": "Arhitektuur, sisekujundus ja disain",
+        "designboom": "Arhitektuur, disain ja kunst",
+        "creativeBloq": "Kunst, disain ja loovtööriistad",
+        "creativeBoom": "Graafiline disain, illustratsioon ja loomekarjäär",
+        "nielsenNormanGroup": "Uuringutel põhinevad UX-nõuanded",
+        "sidebar": "Viis disainilinki päevas",
+        "codrops": "Veebidisain ja loov kodeerimine",
+        "core77": "Tööstusdisain",
+        "abduzeedo": "Disainiinspiratsioon",
+        "yankoDesign": "Tootedisain",
+        "pRINT": "Graafiline disain ja visuaalkultuur",
+        "typewolf": "Fondid ja kirjatüübid kasutuses",
+        "aListApart": "Veebidisain ja sisu, aeg-ajalt"
+      },
+      "culture": {
+        "atlasObscura": "Kummalised kohad ja lood",
+        "openCulture": "Vaba kultuur ja haridus",
+        "variety": "Filmi-, teleri- ja muusikatööstus",
+        "pitchfork": "Muusikauudised",
+        "aBCCulture": "ABC meelelahutus ja kultuur"
+      },
+      "food": {
+        "bonAppTit": "Retseptid ja toidulood",
+        "smittenKitchen": "Kodune toiduvalmistamine",
+        "budgetBytes": "Odavad ja head retseptid",
+        "minimalistBaker": "Lihtsad taimsed retseptid"
+      },
+      "comics": {
+        "xkcd": "Romantika, sarkasm, matemaatika ja keel",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurdsed väikesed koomiksid",
+        "existentialComics": "Filosoofiaalased naljad",
+        "pennyArcade": "Mängukoomiksid",
+        "gunnerkriggCourt": "Kaua kestnud fantaasialugu",
+        "orderOfTheStick": "Fantaasia-sauainimeste saaga"
+      }
+    }
+  },
+  "views": {
+    "all": "Kõik postitused",
+    "today": "Täna",
+    "yesterday": "Eile"
+  },
+  "calm": {
+    "0": "Hinga sisse. Hinga välja.",
+    "1": "Looded võivad oodata.",
+    "2": "Aeg vaadata aknast välja.",
+    "3": "Mine sirutama jalgu.",
+    "4": "Internet on ka hiljem alles.",
+    "5": "Keeda äkki tassike teed.",
+    "6": "Pole midagi taga ajada.",
+    "7": "Puhka silmi.",
+    "8": "Joo klaas vett.",
+    "9": "Praeguseks aitab.",
+    "10": "Astu õue.",
+    "11": "Rahulikult on hea.",
+    "12": "Pane jalad üles.",
+    "13": "Vaikus on samuti hea.",
+    "14": "Lase mõtetel hõljuda."
+  }
+}

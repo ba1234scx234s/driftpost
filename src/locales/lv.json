@@ -1,0 +1,654 @@
+{
+  "app": {
+    "markedRead_zero": "Atzīmēti {{count}} rakstu kā izlasīti",
+    "markedRead_one": "Atzīmēts {{count}} raksts kā izlasīts",
+    "markedRead_other": "Atzīmēti {{count}} raksti kā izlasīti",
+    "undo": "Atsaukt",
+    "newPosts_zero": "{{count}} jaunu rakstu",
+    "newPosts_one": "{{count}} jauns raksts",
+    "newPosts_other": "{{count}} jauni raksti",
+    "allCaughtUp": "Viss izlasīts",
+    "configure": "Iestatījumi",
+    "discover": "Atklāt",
+    "allPosts": "Visi raksti",
+    "goToAllPosts": "Driftpost, uz visiem rakstiem",
+    "close": "Aizvērt",
+    "followSite": "Sekot vietnei",
+    "importOpml": "Importēt OPML",
+    "menu": "Izvēlne",
+    "menuDescription": "Tavas plūsmas, Atklāt un Iestatījumi",
+    "openMenu": "Atvērt izvēlni",
+    "updated": "Atjaunināts {{time}}",
+    "markAllRead": "Atzīmēt visu kā izlasītu",
+    "refreshFeeds": "Atjaunināt plūsmas",
+    "refresh": "Atjaunināt"
+  },
+  "sidebar": {
+    "feeds": "Plūsmas",
+    "allPosts": "Visi raksti",
+    "yesterday": "Vakar",
+    "today": "Šodien",
+    "hideReadFeeds": "Paslēpt izlasītās plūsmas",
+    "readFeeds_zero": "{{count}} plūsmu izlasīts",
+    "readFeeds_one": "{{count}} plūsma izlasīta",
+    "readFeeds_other": "{{count}} plūsmas izlasītas",
+    "empty": "Pievieno vietni augstāk, lai sāktu lasīt.",
+    "refreshFailed": "Pēdējā atjaunināšana neizdevās",
+    "drag": {
+      "start": "Pārvieto {{title}}",
+      "end": "{{title}} pārvietots",
+      "cancel": "{{title}} paliek savā vietā"
+    }
+  },
+  "feedMenu": {
+    "options": "Opcijas: {{title}}",
+    "rename": "Pārdēvēt…",
+    "moveUp": "Pārvietot uz augšu",
+    "moveDown": "Pārvietot uz leju",
+    "unfollowMenu": "Pārtraukt sekot…",
+    "cancel": "Atcelt",
+    "unfollow": {
+      "title": "Pārtraukt sekot {{title}}?",
+      "description": "Tās raksti tiks noņemti no Driftpost. Vēlāk vari atkal sekot.",
+      "done": "Pārtraukta sekošana: {{title}}",
+      "confirm": "Pārtraukt sekot"
+    },
+    "renameDialog": {
+      "title": "Pārdēvēt plūsmu",
+      "description": "Maina nosaukumu tikai Driftpost. Atjaunināšana tavu nosaukumu nemaina.",
+      "label": "Plūsmas nosaukums",
+      "save": "Saglabāt"
+    }
+  },
+  "addFeed": {
+    "following": "Seko: {{title}}",
+    "show": "Rādīt",
+    "error": "Neizdevās sekot šai vietnei",
+    "placeholder": "Vietne vai plūsmas adrese",
+    "follow": "Sekot"
+  },
+  "welcome": {
+    "heading": "Laipni lūdzam Driftpost",
+    "tagline": "Mierīgs lasītājs blogiem un ziņu vietnēm.",
+    "points": {
+      "noAccount": {
+        "title": "Bez konta, bez pieteikšanās",
+        "text": "Nekur nav jāreģistrējas. Atver Driftpost un sāc lasīt."
+      },
+      "noServer": {
+        "title": "Nekas netiek glabāts serverī",
+        "text": "Tavas plūsmas, lasīšanas statuss un iestatījumi paliek tikai šajā pārlūkā. Neviens cits tos nevar redzēt."
+      },
+      "noAds": {
+        "title": "Bez reklāmām, bez izsekošanas",
+        "text": "Neviens neseko, ko tu lasi, un nekas lapā necenšas tev neko pārdot."
+      },
+      "noAlgorithm": {
+        "title": "Bez algoritma",
+        "text": "Tikai raksti no tevis izvēlētajām vietnēm, jaunākie pirmie. Nekas netiek ranžēts, pastiprināts vai reklamēts."
+      },
+      "noAi": {
+        "title": "Bez MI, kas mācās no tevis",
+        "text": "Nav MI aģentu un nekā, kas mācītos no tā, ko tu lasi, vai veidotu tavu profilu."
+      },
+      "calm": {
+        "title": "Mierīga lasīšana",
+        "text": "Pilni raksti tīrā lasītājā un filtri tēmām un vārdiem, ko labāk izlaist."
+      }
+    },
+    "discover": "Atklāt plūsmas, kurām sekot",
+    "importOpml": "Importēt OPML",
+    "restoreBackup": "Atjaunot Driftpost rezerves kopiju",
+    "openMenu": "Vai <menu>atver izvēlni</menu> un ielīmē jebkuras vietnes adresi."
+  },
+  "discover": {
+    "intro": "Populāras plūsmas, ar ko sākt. Seko dažām un atgriezies jebkurā laikā.",
+    "search": "Meklēt plūsmas",
+    "categories": "Kategorijas",
+    "all": "Visas",
+    "noMatch": "Nav plūsmu, kas atbilst „{{query}}“. Vari sekot jebkurai vietnei: nospied + blakus Driftpost logotipam un ielīmē tās adresi.",
+    "following": "Seko: {{title}}",
+    "show": "Rādīt",
+    "alreadyFollow": "Tu jau seko: {{title}}",
+    "followError": "Neizdevās sekot: {{title}}",
+    "showFeed": "Rādīt {{title}}",
+    "followFeed": "Sekot {{title}}",
+    "followingBtn": "Seko",
+    "follow": "Sekot"
+  },
+  "kofi": {
+    "heading": "Patīk Driftpost?",
+    "body": "Tas ir bezmaksas, bez reklāmām un izsekošanas. Ja vēlies atbalstīt, vari nopirkt man auksto kafiju.",
+    "buttonAlt": "Atbalsti mani vietnē Ko-fi"
+  },
+  "endCard": {
+    "heading": "Tas bija pēdējais raksts",
+    "in": "vietnē {{name}}",
+    "unreadHere_zero": "{{count}} nelasītu rakstu vēl ir augstāk sarakstā.",
+    "unreadHere_one": "{{count}} nelasīts raksts vēl ir augstāk sarakstā.",
+    "unreadHere_other": "{{count}} nelasīti raksti vēl ir augstāk sarakstā.",
+    "caughtUpHere": "Šeit viss izlasīts.",
+    "nextTitle": "Tālāk: {{title}} (→)",
+    "next": "Tālāk: {{title}}",
+    "back": "Atpakaļ uz sarakstu"
+  },
+  "list": {
+    "empty": {
+      "today": "Šodien vēl nekā jauna. Šodienas raksti ieplūst, kad plūsmas atjaunojas.",
+      "yesterday": "Nekā no vakardienas.",
+      "default": "Šeit vēl nekā nav. Jauni raksti ieplūst, kad plūsmas atjaunojas."
+    },
+    "previewLabel": "Raksta priekšskatījums tavos sarakstos",
+    "unread": "Nelasīts",
+    "caughtUp": "Viss izlasīts.",
+    "sample": {
+      "title": "Ko bēgums atstāja aiz sevis",
+      "summary": "Nekādas steigas, nekā, kam pakaļ skriet. Pagatavo kafiju, atrodi mierīgu vietu un lasi viļņu ritmā."
+    }
+  },
+  "reader": {
+    "article": "Raksts",
+    "backToList": "Atpakaļ uz sarakstu",
+    "previous": "Iepriekšējais raksts",
+    "next": "Nākamais raksts",
+    "openOriginal": "Atvērt oriģinālu",
+    "close": "Aizvērt rakstu",
+    "closeTooltip": "Aizvērt (Esc)",
+    "loadingFull": "Ielādē pilno rakstu…",
+    "fullFailed": "Šī plūsma dalās tikai ar priekšskatījumu, un pilno rakstu ielādēt neizdevās.",
+    "readOnSite": "Lasīt vietnē",
+    "youtube": {
+      "watch": "Skatīties YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}“ jau ir tavos filtros",
+    "hiding": "Slēpju rakstus ar „{{word}}“ virsrakstā",
+    "undo": "Atsaukt",
+    "toolbar": "Pievienot filtru",
+    "add": "Pievienot filtru „{{word}}“?"
+  },
+  "postTags": {
+    "tags": "Birkas",
+    "topicDescription": "Tēma, noteikta pēc birkām un saites",
+    "hideOptions": "{{label}}: slēpšanas opcijas",
+    "topic": "Tēma",
+    "feedTag": "Plūsmas birka",
+    "hideTopic": "Slēpt visus rakstus: {{label}}",
+    "hideTag": "Slēpt rakstus ar birku „{{label}}“",
+    "hidingTopic": "Slēpju rakstus: {{label}}",
+    "changeAnytime": "Vari to mainīt jebkurā laikā: Iestatījumi → Filtri.",
+    "undo": "Atsaukt",
+    "alreadyHidden": "Raksti ar birku „{{tag}}“ jau ir paslēpti",
+    "hidingTag": "Slēpju rakstus ar birku „{{tag}}“"
+  },
+  "settings": {
+    "nav": "Iestatījumi",
+    "preview": "Priekšskatījums",
+    "custom": "Pielāgots",
+    "appearance": {
+      "title": "Izskats",
+      "theme": "Motīvs",
+      "light": "Gaišs",
+      "dark": "Tumšs",
+      "system": "Sistēmas",
+      "textSize": {
+        "label": "Teksta izmērs",
+        "hint": "Visam tekstam Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Rakstu saraksts",
+      "hideRead": {
+        "label": "Slēpt izlasītos rakstus",
+        "hint": "Raksti, ko atver, paliek redzami, līdz pārslēdzies uz citu sarakstu."
+      },
+      "readOnScroll": {
+        "label": "Atzīmēt kā izlasītu, kad aizritināts garām",
+        "hint": "Nelasīti raksti tiek uzskatīti par izlasītiem, kad tie aizritinās augšā ārpus redzamības."
+      },
+      "colorDots": {
+        "label": "Krāsot nelasīto punktus",
+        "hint": "Punkts blakus nelasītiem rakstiem iegūst plūsmas ikonas galveno krāsu."
+      },
+      "descriptions": {
+        "label": "Rādīt aprakstus",
+        "hint": "Īsais teksts zem katra virsraksta tavos sarakstos."
+      },
+      "thumbnails": "Sīktēli"
+    },
+    "reading": {
+      "title": "Lasīšana",
+      "openInApp": "Atvērt rakstus lietotnē",
+      "hideSidebar": {
+        "label": "Slēpt sānjoslu lasīšanas laikā",
+        "hint": "Kad raksts ir atvērts, saraksts un raksts aizņem visu ekrānu. Tavas plūsmas ir izvēlnē."
+      },
+      "loadPictures": {
+        "label": "Ielādēt attēlus",
+        "hint": "Attēli rakstos tiek ielādēti no vietnēm, kas tos publicē, tāpēc šīs vietnes redz tavu IP adresi."
+      },
+      "lineHeight": {
+        "label": "Rindstarpa",
+        "hint": "Atstarpe starp raksta teksta rindām.",
+        "custom": "Pielāgota rindstarpa"
+      },
+      "previewLabel": "Raksta teksta priekšskatījums",
+      "sample": "Vēlā pēcpusdienā bēgums atkāpjas lēni, atstājot smiltis gludas un tumšas. Kaijas pastaigājas pa ūdens malu bez steigas, un gaisma no baltas kļūst zeltaina. Šeit nav, ko panākt, tikai nākamais vilnis un tas, kas aiz tā."
+    },
+    "filters": {
+      "title": "Filtri",
+      "description": "Paslēpti raksti nav redzami nevienā sarakstā un netiek skaitīti kā nelasīti.",
+      "topics": {
+        "label": "Tēmas",
+        "hint": "Noteiktas pēc birkām, ko plūsmas piešķir rakstiem, un vārdiem saitē, piemēram, /sport/. Raksti bez šādām norādēm vēl netiek šķiroti.",
+        "group": "Slēpjamās tēmas",
+        "hide": "Slēpt: {{topic}}"
+      },
+      "tags": {
+        "label": "Birkas",
+        "hint": "Raksti ar šīm plūsmas birkām tiek paslēpti. Pievieno vēl, noklikšķinot uz birkas rakstā.",
+        "list": "Paslēptās birkas",
+        "show": "Atkal rādīt rakstus ar birku {{tag}}"
+      },
+      "words": {
+        "label": "Vārdi virsrakstā",
+        "hint": "Tikai veseli vārdi, lielie un mazie burti nav svarīgi.",
+        "placeholder": "Pievieno vārdu, piem., krypto",
+        "inputLabel": "Atslēgvārds, ko filtrēt",
+        "add": "Pievienot",
+        "exists": "„{{word}}“ jau ir tavos filtros.",
+        "list": "Filtrētie vārdi",
+        "remove": "Noņemt {{word}}",
+        "none": "Filtru vēl nav."
+      }
+    },
+    "importExport": {
+      "title": "Plūsmu imports un eksports",
+      "description": "Pārnes savus abonementus starp Driftpost un citiem plūsmu lasītājiem ar OPML failu. Līdzi nāk tikai plūsmas, ne raksti vai iestatījumi."
+    },
+    "backup": {
+      "title": "Rezerves kopija un atjaunošana",
+      "description": "Viss vienā failā: tavas plūsmas, katrs raksts ar lasīšanas statusu, iestatījumi un filtri. Driftpost glabā tavus datus tikai šajā pārlūkā, tāpēc rezerves kopija ir veids, kā tos pārnest vai saglabāt drošībā.",
+      "reminder": {
+        "label": "Atgādināt par rezerves kopiju",
+        "hint": "Ik pēc 30 dienām Driftpost palūgs lejupielādēt rezerves kopiju."
+      }
+    },
+    "privacy": {
+      "title": "Privātums",
+      "note": "Nav kontu, reklāmu vai izsekošanas. Tavas plūsmas, raksti, lasīšanas statuss un iestatījumi tiek glabāti tikai šajā pārlūkā, un neviens cits tos nevar redzēt.",
+      "link": "Privātuma informācija"
+    },
+    "faq": {
+      "title": "BUJ",
+      "description": "Kur tiek glabātas tavas plūsmas, kas notiek, ja notīri pārlūka datus, kā uzstādīt Driftpost kā lietotni un vēl.",
+      "link": "Lasīt BUJ"
+    },
+    "about": {
+      "title": "Par",
+      "intro": "Driftpost {{version}}. Bezmaksas un atvērtā koda, MIT licence. <repo>GitHub</repo>",
+      "contact": "Jautājumiem vai atsauksmēm raksti uz <mail>driftpost_app@pm.me</mail> vai <issues>iesniedz problēmu</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Fonts",
+    "hint": "Google Fonts tiek ielādēti no Google, kas tad redz tavu IP adresi. Iebūvētie fonti nesazinās ne ar vienu.",
+    "builtIn": "Iebūvētie",
+    "anotherGoogleFont": "Cits Google fonts…",
+    "placeholder": "Fonta nosaukums, piem., Lora",
+    "familyLabel": "Google Fonts saimes nosaukums",
+    "useFont": "Lietot fontu",
+    "cancel": "Atcelt",
+    "try": "Izmēģini:",
+    "browse": "vai pārlūko <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Fonts iestatīts: {{font}}",
+      "notFound": "Neizdevās atrast „{{font}}“ Google Fonts. Pārbaudi pareizrakstību vietnē fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Lejupielādēt rezerves kopiju",
+    "restore": "Atjaunot no rezerves kopijas",
+    "lastBackup": "Pēdējā rezerves kopija: <time>{{when}}</time>",
+    "lastBackupNever": "Pēdējā rezerves kopija: nekad",
+    "toast": {
+      "downloaded": "Rezerves kopija lejupielādēta",
+      "downloadFailed": "Neizdevās izveidot rezerves kopiju",
+      "readFailed": "Neizdevās nolasīt šo failu",
+      "restored": "Rezerves kopija atjaunota",
+      "restoreFailed": "Neizdevās atjaunot rezerves kopiju. Nekas netika mainīts."
+    },
+    "confirm": {
+      "title": "Aizstāt visu ar šo rezerves kopiju?",
+      "description": "{{summary}}. Tavas pašreizējās plūsmas, raksti, lasīšanas statuss un iestatījumi šajā pārlūkā tiks aizstāti ar rezerves kopijas datiem. Ja gribi tos paturēt, vispirms lejupielādē rezerves kopiju.",
+      "cancel": "Atcelt",
+      "action": "Aizstāt un atjaunot"
+    }
+  },
+  "opml": {
+    "import": "Importēt OPML",
+    "export": "Eksportēt OPML",
+    "toast": {
+      "noFeeds": "Tu vēl neseko nevienai plūsmai",
+      "exported_zero": "Eksportētas {{count}} plūsmu",
+      "exported_one": "Eksportēta {{count}} plūsma",
+      "exported_other": "Eksportētas {{count}} plūsmas",
+      "tooLarge": "Šis fails ir pārāk liels, lai būtu OPML fails",
+      "reading": "Lasa abonementus…",
+      "fetching": "Ielādē plūsmas… {{done}} no {{total}}",
+      "failed": "Imports neizdevās"
+    },
+    "summary": {
+      "allFollowed": "Tu jau seko visām plūsmām šajā failā",
+      "nothing": "Nav, ko importēt",
+      "imported_zero": "Importētas {{count}} plūsmu",
+      "imported_one": "Importēta {{count}} plūsma",
+      "imported_other": "Importētas {{count}} plūsmas",
+      "alreadyFollowed": "{{count}} jau seko",
+      "failed": "{{count}} šobrīd neizdevās ielādēt"
+    },
+    "duplicateNote": "Izlaists, jau seko: {{shown}}",
+    "duplicateNoteMore": "Izlaists, jau seko: {{shown}} un vēl {{count}}"
+  },
+  "deleteData": {
+    "button": "Dzēst visus datus",
+    "summary": "Noņem tavas plūsmas, rakstus, lasīšanas statusu, iestatījumus un filtrus no šī pārlūka.",
+    "toast": {
+      "failed": "Neizdevās izdzēst visu",
+      "failedHint": "Aizver citas Driftpost cilnes un mēģini vēlreiz."
+    },
+    "confirm": {
+      "title": "Dzēst visus datus?",
+      "description": "Viss, ko Driftpost glabā šajā pārlūkā, tiks izdzēsts: tavas plūsmas, raksti, lasīšanas statuss, iestatījumi un filtri. To nevar atsaukt, tāpēc, ja tev varētu vajadzēt tos atpakaļ, vispirms lejupielādē rezerves kopiju.",
+      "cancel": "Atcelt",
+      "action": "Dzēst visu"
+    }
+  },
+  "backupReminder": {
+    "title": "Laiks rezerves kopijai",
+    "descriptionSince_zero": "Tava pēdējā rezerves kopija bija pirms {{count}} dienām. Lejupielādē savas plūsmas, lasīšanas statusu un iestatījumus vienā failā, ja nu šī pārlūka dati tiek notīrīti.",
+    "descriptionSince_one": "Tava pēdējā rezerves kopija bija pirms {{count}} dienas. Lejupielādē savas plūsmas, lasīšanas statusu un iestatījumus vienā failā, ja nu šī pārlūka dati tiek notīrīti.",
+    "descriptionSince_other": "Tava pēdējā rezerves kopija bija pirms {{count}} dienām. Lejupielādē savas plūsmas, lasīšanas statusu un iestatījumus vienā failā, ja nu šī pārlūka dati tiek notīrīti.",
+    "descriptionFirst": "Driftpost glabā visu tikai šajā pārlūkā. Lejupielādē savas plūsmas, lasīšanas statusu un iestatījumus vienā failā, ja nu tā dati tiek notīrīti.",
+    "download": "Lejupielādēt",
+    "later": "Vēlāk"
+  },
+  "errors": {
+    "offline": "Šķiet, ka esi bezsaistē",
+    "requestFailed": "Pieprasījums neizdevās ({{status}})",
+    "notFound": "Šajā adresē nekas nav atrasts. Pārbaudi, vai tā ir pareiza ({{status}})",
+    "noSuchSite": "Šajā adresē vietni atrast neizdevās. Pārbaudi, vai tā ir pareiza",
+    "siteBlocked": "Šī vietne bloķē plūsmu lasītājus kā Driftpost, tāpēc to šeit nevar nolasīt ({{status}})",
+    "siteBusy": "Vietne atsaka pārāk daudz pieprasījumu. Mēģini vēlāk ({{status}})",
+    "siteDown": "Vietne šobrīd nedarbojas pareizi. Mēģini vēlāk ({{status}})",
+    "siteError": "Vietne atbildēja ar kļūdu ({{status}})",
+    "enterAddress": "Ievadi vietnes vai plūsmas adresi",
+    "badAddress": "Tā neizskatās pēc tīmekļa adreses",
+    "noFeedFound": "Šajā vietnē plūsmu atrast neizdevās",
+    "alreadyFollowing": "Tu jau seko: {{title}}",
+    "feedNeedsName": "Dod plūsmai nosaukumu",
+    "noFeedsInFile": "Šajā failā plūsmu nav",
+    "refreshFailed": "Atjaunināšana neizdevās",
+    "loadFailed": "Neizdevās ielādēt šo plūsmu",
+    "notAFeed": "Šī neizskatās pēc plūsmas",
+    "notABackup": "Šis fails nav Driftpost rezerves kopija",
+    "backupNewer": "Šī rezerves kopija ir no jaunākas Driftpost versijas. Pārlādē lapu un mēģini vēlreiz.",
+    "backupFeedsDamaged": "Rezerves kopijas plūsmas ir bojātas",
+    "backupPostsDamaged": "Rezerves kopijas raksti ir bojāti",
+    "notOpml": "Šis fails nav derīgs OPML fails",
+    "opmlEmpty": "Šajā OPML failā nav abonementu"
+  },
+  "time": {
+    "nowShort": "tagad",
+    "justNow": "tikko",
+    "minutesShort_zero": "{{count}} min",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_zero": "{{count}} h",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_zero": "{{count}} d",
+    "daysShort_one": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "šodien",
+    "daysAgo_zero": "pirms {{count}} dienām",
+    "daysAgo_one": "pirms {{count}} dienas",
+    "daysAgo_other": "pirms {{count}} dienām"
+  },
+  "topics": {
+    "sport": "Sports",
+    "politics": "Politika",
+    "business": "Bizness",
+    "entertainment": "Izklaide",
+    "technology": "Tehnoloģijas",
+    "science": "Zinātne un veselība"
+  },
+  "sizes": {
+    "s": "Mazs",
+    "m": "Noklusējuma",
+    "l": "Liels",
+    "xl": "Ļoti liels",
+    "xxl": "Īpaši liels",
+    "xxxl": "Lielākais"
+  },
+  "lineHeights": {
+    "compact": "Kompakta",
+    "default": "Noklusējuma",
+    "relaxed": "Brīva"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Attēls",
+      "hint": "Raksta attēls, ja tāds ir, citādi plūsmas ikona."
+    },
+    "icon": {
+      "label": "Plūsmas ikona",
+      "hint": "Plūsmas ikona tās krāsas flīzē katram rakstam."
+    },
+    "none": {
+      "label": "Nekas",
+      "hint": "Tikai teksts: virsraksti aizņem visu platumu."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Lietotnē",
+      "hint": "Raksta teksts Driftpost pašu izkārtojumā."
+    },
+    "tab": {
+      "label": "Jaunā cilnē",
+      "hint": "Raksta vietne jaunā pārlūka cilnē."
+    }
+  },
+  "fonts": {
+    "system": "Sistēmas",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Ziņas",
+      "tech": "Tehnoloģijas",
+      "security": "Drošība",
+      "programming": "Programmēšana",
+      "ai": "MI",
+      "science": "Zinātne",
+      "business": "Bizness",
+      "sport": "Sports",
+      "gaming": "Spēles",
+      "design": "Dizains",
+      "culture": "Kultūra",
+      "food": "Ēdiens",
+      "comics": "Komiksi"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Galvenie stāsti no BBC",
+        "bBCNewsWorld": "Pasaules ziņas no BBC",
+        "theGuardianWorld": "Pasaules ziņas no The Guardian",
+        "aBCTopStories": "Galvenie stāsti no Austrālijas ABC",
+        "aBCWorld": "Pasaules ziņas no ABC",
+        "theConversationAU": "Austrālijas akadēmiķi skaidro ziņas saviem vārdiem",
+        "theConversationUK": "Lielbritānijas akadēmiķi skaidro ziņas saviem vārdiem",
+        "theConversationUS": "ASV akadēmiķi skaidro ziņas saviem vārdiem",
+        "nPRNews": "ASV sabiedriskā radio ziņas",
+        "theNewYorkTimes": "Sākumlapas stāsti",
+        "nYTWorld": "Pasaules ziņas no Times",
+        "washingtonPostWorld": "Pasaules ziņas no Post",
+        "axios": "Īsi par dienas ziņām",
+        "proPublica": "Izmeklējošā žurnālistika",
+        "theAtlantic": "Idejas, politika un kultūra",
+        "theNewYorker": "Reportāžas, esejas un proza",
+        "vox": "Izskaidrotas ziņas",
+        "deutscheWelle": "Vācijas starptautiskā raidorganizācija",
+        "leMonde": "Franču ziņas franču valodā",
+        "timesOfIndia": "Galvenie stāsti no Indijas"
+      },
+      "tech": {
+        "theVerge": "Tehnoloģijas, zinātne un kultūra",
+        "arsTechnica": "Dziļas tehnoloģiju ziņas",
+        "techCrunch": "Jaunuzņēmumi un tehnoloģiju bizness",
+        "wired": "Kā tehnoloģijas maina pasauli",
+        "techmeme": "Dienas galvenie tehnoloģiju stāsti",
+        "404Media": "Neatkarīga tehnoloģiju žurnālistika",
+        "mITTechnologyReview": "Topošās tehnoloģijas",
+        "daringFireball": "Apple un tehnoloģiju komentāri",
+        "engadget": "Ierīces un patērētāju tehnoloģijas",
+        "9to5Mac": "Apple ziņas",
+        "9to5Google": "Google un Android ziņas",
+        "macRumors": "Mac un iPhone ziņas un baumas",
+        "lifehacker": "Padomi, kā tikt galā ar darāmo",
+        "hackerNews": "Saites, par kurām balsojuši Hacker News lasītāji",
+        "slashdot": "Ziņas tehnoloģiju entuziastiem",
+        "productHunt": "Jauni produkti katru dienu"
+      },
+      "security": {
+        "krebsOnSecurity": "Kibernoziegumu izmeklējumi",
+        "schneierOnSecurity": "Esejas par drošību un privātumu",
+        "theHackerNews": "Kiberdrošības ziņas",
+        "darkReading": "Drošība profesionāļiem"
+      },
+      "programming": {
+        "theGitHubBlog": "Ziņas no GitHub",
+        "thePragmaticEngineer": "Programmatūras inženierija un tehnoloģiju karjera",
+        "martinFowler": "Programmatūras dizains un arhitektūra",
+        "simonWillison": "Python, dati un MI rīki",
+        "codingHorror": "Programmēšana un cilvēki",
+        "smashingMagazine": "Tīmekļa dizains un izstrāde",
+        "cSSTricks": "Front-end padomi un triki",
+        "realPython": "Python pamācības",
+        "dEVCommunity": "Izstrādātāju raksti",
+        "theCloudflareBlog": "Tīkli, drošība un tīmeklis",
+        "kubernetes": "Ziņas no Kubernetes projekta"
+      },
+      "ai": {
+        "openAINews": "OpenAI paziņojumi",
+        "googleDeepMind": "Google DeepMind pētījumi",
+        "huggingFaceBlog": "Atvērti modeļi un rīki",
+        "oneUsefulThing": "Ethan Mollick par MI lietošanu",
+        "importAI": "Iknedēļas MI pētījumu jaunumvēstule"
+      },
+      "science": {
+        "nASA": "Ziņas no NASA",
+        "nature": "Pētījumi un ziņas no Nature",
+        "scientificAmerican": "Zinātne visiem",
+        "scienceDaily": "Jaunāko pētījumu ziņas",
+        "newScientist": "Zinātnes un tehnoloģiju ziņas",
+        "scienceNews": "Neatkarīga zinātnes žurnālistika",
+        "physOrg": "Fizika, kosmoss un vairāk",
+        "nautilus": "Zinātne, kas saistīta ar kultūru",
+        "pewResearchCenter": "Dati par sabiedrību un tendencēm"
+      },
+      "business": {
+        "wSJMarkets": "Tirgus ziņas no Journal",
+        "theEconomistWorldThisWeek": "Nedēļas ziņas īsumā",
+        "theEconomistFinance": "Finanses un ekonomika",
+        "financialTimes": "Starptautiskās biznesa ziņas",
+        "cNBC": "Galvenās ziņas un analīze",
+        "fastCompany": "Bizness, dizains un inovācijas",
+        "fortune": "Biznesa ziņas",
+        "sethSBlog": "Īsi ikdienas raksti par mārketingu un darbu",
+        "aBCBusiness": "Biznesa ziņas no ABC"
+      },
+      "sport": {
+        "bBCSport": "Sports no BBC",
+        "theGuardianFootball": "Futbola ziņas un pārskati",
+        "theAthletic": "Sporta žurnālistika",
+        "formula1": "Jaunākās F1 ziņas",
+        "yahooSports": "Sporta virsraksti",
+        "aBCSport": "Sports no ABC"
+      },
+      "gaming": {
+        "polygon": "Spēles un izklaide",
+        "pCGamer": "PC spēļu ziņas",
+        "iGN": "Spēļu ziņas un apskati",
+        "rockPaperShotgun": "PC spēles",
+        "eurogamer": "Spēļu ziņas un apskati"
+      },
+      "design": {
+        "designMilk": "Moderns dizains",
+        "colossal": "Māksla un vizuālā kultūra",
+        "itSNiceThat": "Radošie darbi",
+        "uXCollective": "Raksti par UX dizainu",
+        "dezeen": "Arhitektūra, interjeri un dizains",
+        "designboom": "Arhitektūra, dizains un māksla",
+        "creativeBloq": "Māksla, dizains un radošie rīki",
+        "creativeBoom": "Grafiskais dizains, ilustrācija un radošā karjera",
+        "nielsenNormanGroup": "UX padomi, kas balstīti pētījumos",
+        "sidebar": "Piecas dizaina saites dienā",
+        "codrops": "Tīmekļa dizains un radošā kodēšana",
+        "core77": "Industriālais dizains",
+        "abduzeedo": "Dizaina iedvesma",
+        "yankoDesign": "Produktu dizains",
+        "pRINT": "Grafiskais dizains un vizuālā kultūra",
+        "typewolf": "Fonti un tipogrāfija lietojumā",
+        "aListApart": "Tīmekļa dizains un saturs, ik pa laikam"
+      },
+      "culture": {
+        "atlasObscura": "Neparastas vietas un stāsti",
+        "openCulture": "Brīva kultūra un izglītība",
+        "variety": "Filmu, TV un mūzikas industrija",
+        "pitchfork": "Mūzikas ziņas",
+        "aBCCulture": "Izklaide un kultūra no ABC"
+      },
+      "food": {
+        "bonAppTit": "Receptes un stāsti par ēdienu",
+        "smittenKitchen": "Mājas ēdiens",
+        "budgetBytes": "Lētas, garšīgas receptes",
+        "minimalistBaker": "Vienkāršas augu izcelsmes receptes"
+      },
+      "comics": {
+        "xkcd": "Romantika, sarkasms, matemātika un valoda",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurdi mazi komiksi",
+        "existentialComics": "Filozofijas joki",
+        "pennyArcade": "Spēļu komiksi",
+        "gunnerkriggCourt": "Ilgi turpinošs fantāzijas stāsts",
+        "orderOfTheStick": "Fantāzijas sāga ar nūjiņu cilvēciņiem"
+      }
+    }
+  },
+  "views": {
+    "all": "Visi raksti",
+    "today": "Šodien",
+    "yesterday": "Vakar"
+  },
+  "calm": {
+    "0": "Ieelpo. Izelpo.",
+    "1": "Paisums var pagaidīt.",
+    "2": "Laiks paskatīties pa logu.",
+    "3": "Ej izstaipīt kājas.",
+    "4": "Internets būs šeit arī vēlāk.",
+    "5": "Varbūt uztaisi tasi tējas.",
+    "6": "Nav, ko dzīties pakaļ.",
+    "7": "Atpūtini acis.",
+    "8": "Izdzer glāzi ūdens.",
+    "9": "Pagaidām pietiek.",
+    "10": "Izej ārā.",
+    "11": "Mierīgi ir labi.",
+    "12": "Pieliec kājas augstāk.",
+    "13": "Arī klusums ir labs.",
+    "14": "Ļauj domām plūst."
+  }
+}

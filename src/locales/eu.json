@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} argitalpen irakurritzat markatu da",
+    "markedRead_other": "{{count}} argitalpen irakurritzat markatu dira",
+    "undo": "Desegin",
+    "newPosts_one": "{{count}} argitalpen berri",
+    "newPosts_other": "{{count}} argitalpen berri",
+    "allCaughtUp": "Egunean zaude",
+    "configure": "Ezarpenak",
+    "discover": "Aurkitu",
+    "allPosts": "Argitalpen guztiak",
+    "goToAllPosts": "Driftpost, joan Argitalpen guztiak atalera",
+    "close": "Itxi",
+    "followSite": "Jarraitu webgune bat",
+    "importOpml": "Inportatu OPML",
+    "menu": "Menua",
+    "menuDescription": "Zure jarioak, Aurkitu eta Ezarpenak",
+    "openMenu": "Ireki menua",
+    "updated": "Eguneratuta: {{time}}",
+    "markAllRead": "Markatu dena irakurritzat",
+    "refreshFeeds": "Eguneratu jarioak",
+    "refresh": "Eguneratu"
+  },
+  "sidebar": {
+    "feeds": "Jarioak",
+    "allPosts": "Argitalpen guztiak",
+    "yesterday": "Atzo",
+    "today": "Gaur",
+    "hideReadFeeds": "Ezkutatu irakurritako jarioak",
+    "readFeeds_one": "{{count}} jario irakurrita",
+    "readFeeds_other": "{{count}} jario irakurrita",
+    "empty": "Gehitu webgune bat goian irakurtzen hasteko.",
+    "refreshFailed": "Azken eguneraketak huts egin du",
+    "drag": {
+      "start": "{{title}} mugitzen",
+      "end": "{{title}} mugitu da",
+      "cancel": "{{title}} zegoen lekuan geratu da"
+    }
+  },
+  "feedMenu": {
+    "options": "Aukerak: {{title}}",
+    "rename": "Aldatu izena…",
+    "moveUp": "Eraman gora",
+    "moveDown": "Eraman behera",
+    "unfollowMenu": "Utzi jarraitzeari…",
+    "cancel": "Utzi",
+    "unfollow": {
+      "title": "{{title}} jarraitzeari utzi nahi diozu?",
+      "description": "Haren argitalpenak Driftpostetik kenduko dira. Geroago berriro jarraitu ahal izango duzu.",
+      "done": "{{title}} jarraitzeari utzi diozu",
+      "confirm": "Utzi jarraitzeari"
+    },
+    "renameDialog": {
+      "title": "Aldatu jarioaren izena",
+      "description": "Driftposteko izena bakarrik aldatzen du. Eguneratzean zure izena mantentzen da.",
+      "label": "Jarioaren izena",
+      "save": "Gorde"
+    }
+  },
+  "addFeed": {
+    "following": "{{title}} jarraitzen ari zara",
+    "show": "Erakutsi",
+    "error": "Ezin izan da webgune hori jarraitu",
+    "placeholder": "Webgune edo jario helbidea",
+    "follow": "Jarraitu"
+  },
+  "welcome": {
+    "heading": "Ongi etorri Driftpostera",
+    "tagline": "Blogak eta albiste-guneak lasai irakurtzeko irakurgailua.",
+    "points": {
+      "noAccount": {
+        "title": "Konturik ez, saio-hasierarik ez",
+        "text": "Ez duzu ezertan izena eman behar. Ireki Driftpost eta hasi irakurtzen."
+      },
+      "noServer": {
+        "title": "Ezer ez da zerbitzari batean gordetzen",
+        "text": "Zure jarioak, irakurketa-egoera eta ezarpenak arakatzaile honetan bakarrik geratzen dira. Beste inork ezin ditu ikusi."
+      },
+      "noAds": {
+        "title": "Iragarkirik ez, jarraipenik ez",
+        "text": "Inork ez du begiratzen zer irakurtzen duzun, eta orrian ezer ez da zuri zerbait saltzen saiatzen."
+      },
+      "noAlgorithm": {
+        "title": "Algoritmorik ez",
+        "text": "Zuk aukeratutako webguneetako argitalpenak besterik ez, berrienak lehenik. Ezer ez da sailkatzen, bultzatzen edo sustatzen."
+      },
+      "noAi": {
+        "title": "Zugandik ikasten duen AArik ez",
+        "text": "AA agenterik ez, eta ezer ez zer irakurtzen duzun ikasten duenik edo zure profila sortzen duenik."
+      },
+      "calm": {
+        "title": "Irakurketa lasaia",
+        "text": "Artikulu osoak irakurgailu garbi batean, eta saltatu nahiago dituzun gai eta hitzetarako iragazkiak."
+      }
+    },
+    "discover": "Aurkitu jarraitzeko jarioak",
+    "importOpml": "Inportatu OPML",
+    "restoreBackup": "Leheneratu Driftposten babeskopia",
+    "openMenu": "Edo <menu>ireki menua</menu> eta itsatsi edozein webgunetako helbidea."
+  },
+  "discover": {
+    "intro": "Jario ezagunak hasteko. Jarraitu batzuk, eta itzuli nahi duzunean.",
+    "search": "Bilatu jarioak",
+    "categories": "Kategoriak",
+    "all": "Guztiak",
+    "noMatch": "Ez dago «{{query}}» bilaketarekin bat datorren jariorik. Hala ere, edozein webgune jarrai dezakezu: sakatu + Driftposten logotipoaren ondoan eta itsatsi haren helbidea.",
+    "following": "{{title}} jarraitzen ari zara",
+    "show": "Erakutsi",
+    "alreadyFollow": "{{title}} jarraitzen duzu dagoeneko",
+    "followError": "Ezin izan da {{title}} jarraitu",
+    "showFeed": "Erakutsi {{title}}",
+    "followFeed": "Jarraitu {{title}}",
+    "followingBtn": "Jarraitzen",
+    "follow": "Jarraitu"
+  },
+  "kofi": {
+    "heading": "Driftpost gustatzen zaizu?",
+    "body": "Doakoa da, iragarkirik eta jarraipenik gabe. Babestu nahi baduzu, kafe hotz bat erosi diezadakezu.",
+    "buttonAlt": "Babestu nazazu Ko-fin"
+  },
+  "endCard": {
+    "heading": "Hori zen azken argitalpena",
+    "in": "Jarioa: {{name}}",
+    "unreadHere_one": "Irakurri gabeko {{count}} argitalpen dago oraindik zerrendan gorago.",
+    "unreadHere_other": "Irakurri gabeko {{count}} argitalpen daude oraindik zerrendan gorago.",
+    "caughtUpHere": "Hemen egunean zaude.",
+    "nextTitle": "Hurrengoa: {{title}} (→)",
+    "next": "Hurrengoa: {{title}}",
+    "back": "Itzuli zerrendara"
+  },
+  "list": {
+    "empty": {
+      "today": "Oraindik ez dago ezer berririk gaur. Gaurko argitalpenak jarioak eguneratu ahala iritsiko dira.",
+      "yesterday": "Ez dago ezer atzokorik.",
+      "default": "Oraindik ez dago ezer hemen. Argitalpen berriak jarioak eguneratu ahala iritsiko dira."
+    },
+    "previewLabel": "Zure zerrendetako argitalpen baten aurrebista",
+    "unread": "Irakurri gabe",
+    "caughtUp": "Egunean zaude.",
+    "sample": {
+      "title": "Itsasoak utzi zuena",
+      "summary": "Presarik gabe, eta ezer harrapatu beharrik gabe. Egin kafe bat, bilatu txoko lasai bat eta irakurri olatuen erritmoan."
+    }
+  },
+  "reader": {
+    "article": "Artikulua",
+    "backToList": "Itzuli zerrendara",
+    "previous": "Aurreko artikulua",
+    "next": "Hurrengo artikulua",
+    "openOriginal": "Ireki jatorrizkoa",
+    "close": "Itxi artikulua",
+    "closeTooltip": "Itxi (Esc)",
+    "loadingFull": "Artikulu osoa kargatzen…",
+    "fullFailed": "Jario honek aurrebista bat besterik ez du partekatzen, eta ezin izan da artikulu osoa kargatu.",
+    "readOnSite": "Irakurri webgunean",
+    "youtube": {
+      "watch": "Ikusi YouTuben"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "«{{word}}» zure iragazkietan dago jada",
+    "hiding": "Izenburuan «{{word}}» duten argitalpenak ezkutatzen",
+    "undo": "Desegin",
+    "toolbar": "Gehitu iragazkia",
+    "add": "«{{word}}» iragazkia gehitu?"
+  },
+  "postTags": {
+    "tags": "Etiketak",
+    "topicDescription": "Gaia, etiketetatik eta estekatik ondorioztatua",
+    "hideOptions": "{{label}}: ezkutatzeko aukerak",
+    "topic": "Gaia",
+    "feedTag": "Jarioaren etiketa",
+    "hideTopic": "Ezkutatu {{label}} gaiko argitalpen guztiak",
+    "hideTag": "Ezkutatu «{{label}}» etiketa duten argitalpenak",
+    "hidingTopic": "{{label}} gaiko argitalpenak ezkutatzen",
+    "changeAnytime": "Nahi duzunean alda dezakezu, hemen: Ezarpenak → Iragazkiak.",
+    "undo": "Desegin",
+    "alreadyHidden": "«{{tag}}» etiketa duten argitalpenak ezkutatuta daude jada",
+    "hidingTag": "«{{tag}}» etiketa duten argitalpenak ezkutatzen"
+  },
+  "settings": {
+    "nav": "Ezarpenak",
+    "preview": "Aurrebista",
+    "custom": "Pertsonalizatua",
+    "appearance": {
+      "title": "Itxura",
+      "theme": "Gaia",
+      "light": "Argia",
+      "dark": "Iluna",
+      "system": "Sistema",
+      "textSize": {
+        "label": "Testuaren tamaina",
+        "hint": "Driftposteko testu guztirako."
+      }
+    },
+    "articleList": {
+      "title": "Artikuluen zerrenda",
+      "hideRead": {
+        "label": "Ezkutatu irakurritako argitalpenak",
+        "hint": "Irekitzen dituzun argitalpenak ikusgai geratzen dira beste zerrenda batera aldatu arte."
+      },
+      "readOnScroll": {
+        "label": "Markatu irakurritzat korritzean",
+        "hint": "Irakurri gabeko argitalpenak irakurritzat hartzen dira goitik ikusmenetik ateratzean."
+      },
+      "colorDots": {
+        "label": "Irakurri gabekoen puntuak koloretan",
+        "hint": "Irakurri gabeko argitalpenen ondoko puntuak jarioaren ikonoaren kolore nagusia hartzen du."
+      },
+      "descriptions": {
+        "label": "Erakutsi deskribapenak",
+        "hint": "Zure zerrendetako izenburu bakoitzaren azpiko testu laburra."
+      },
+      "thumbnails": "Miniaturak"
+    },
+    "reading": {
+      "title": "Irakurketa",
+      "openInApp": "Ireki artikuluak aplikazioan",
+      "hideSidebar": {
+        "label": "Ezkutatu alboko barra irakurtzean",
+        "hint": "Artikulu bat irekita dagoenean, zerrendak eta artikuluak pantaila osoa hartzen dute. Zure jarioak menuan daude."
+      },
+      "loadPictures": {
+        "label": "Kargatu irudiak",
+        "hint": "Artikuluetako irudiak argitaratzen dituzten webguneetatik kargatzen dira, eta webgune horiek zure IP helbidea ikusten dute."
+      },
+      "lineHeight": {
+        "label": "Lerroartea",
+        "hint": "Artikulu baten testuko lerroen arteko tartea.",
+        "custom": "Lerroarte pertsonalizatua"
+      },
+      "previewLabel": "Artikulu baten testuaren aurrebista",
+      "sample": "Itsasoa poliki-poliki jaisten da arratsalde amaieran, eta harea leun eta ilun geratzen da. Kaioak ur ertzean dabiltza presarik gabe, eta argia zuritik urrezkora aldatzen da. Hemen ez dago ezer harrapatu beharrik, hurrengo olatua besterik ez, eta haren ondorengoa."
+    },
+    "filters": {
+      "title": "Iragazkiak",
+      "description": "Ezkutatutako argitalpenak ez dira inongo zerrendatan agertzen, eta ez dira irakurri gabekotzat hartzen.",
+      "topics": {
+        "label": "Gaiak",
+        "hint": "Jarioek argitalpenei jartzen dizkieten etiketetatik eta estekako hitzetatik ondorioztatzen dira, /sport/ adibidez. Arrasto horiek ez dituzten argitalpenak ez dira oraindik sailkatzen.",
+        "group": "Ezkutatu beharreko gaiak",
+        "hide": "Ezkutatu {{topic}}"
+      },
+      "tags": {
+        "label": "Etiketak",
+        "hint": "Jarioak etiketa hauekin markatutako argitalpenak ezkutatzen dira. Gehiago gehitzeko, egin klik artikulu bateko etiketa batean.",
+        "list": "Ezkutatutako etiketak",
+        "show": "Erakutsi berriro {{tag}} etiketa duten argitalpenak"
+      },
+      "words": {
+        "label": "Izenburuko hitzak",
+        "hint": "Hitz osoak bakarrik; maiuskulak edo minuskulak berdin dio.",
+        "placeholder": "Gehitu hitz bat, adib. kripto",
+        "inputLabel": "Iragazteko gako-hitza",
+        "add": "Gehitu",
+        "exists": "«{{word}}» zure iragazkietan dago jada.",
+        "list": "Iragazitako hitzak",
+        "remove": "Kendu {{word}}",
+        "none": "Oraindik ez dago iragazkirik."
+      }
+    },
+    "importExport": {
+      "title": "Inportatu eta esportatu jarioak",
+      "description": "Eraman zure harpidetzak Driftpost eta beste jario-irakurgailu batzuen artean OPML fitxategi batekin. Jarioak bakarrik eramaten dira, ez argitalpenak ezta ezarpenak ere."
+    },
+    "backup": {
+      "title": "Babeskopia eta leheneratzea",
+      "description": "Dena fitxategi bakar batean: zure jarioak, argitalpen guztiak beren irakurketa-egoerarekin, zure ezarpenak eta iragazkiak. Driftpostek arakatzaile honetan bakarrik gordetzen ditu zure datuak, beraz, babeskopia da datuak eramateko edo seguru gordetzeko modua.",
+      "reminder": {
+        "label": "Gogorarazi babeskopia egitea",
+        "hint": "30 egunean behin, Driftpostek babeskopia bat deskargatzeko eskatuko dizu."
+      }
+    },
+    "privacy": {
+      "title": "Pribatutasuna",
+      "note": "Ez dago konturik, iragarkirik edo jarraipenik. Zure jarioak, argitalpenak, irakurketa-egoera eta ezarpenak arakatzaile honetan bakarrik gordetzen dira, eta beste inork ezin ditu ikusi.",
+      "link": "Pribatutasunaren xehetasunak"
+    },
+    "faq": {
+      "title": "Ohiko galderak",
+      "description": "Non gordetzen diren zure jarioak, zer gertatzen den arakatze-datuak garbitzen badituzu, nola instalatu Driftpost aplikazio gisa, eta gehiago.",
+      "link": "Irakurri ohiko galderak"
+    },
+    "about": {
+      "title": "Honi buruz",
+      "intro": "Driftpost {{version}}. Doakoa eta kode irekikoa, MIT lizentziapean. <repo>GitHub</repo>",
+      "contact": "Galderak edo iruzkinak badituzu, idatzi <mail>driftpost_app@pm.me</mail> helbidera edo <issues>bidali arazo baten berri</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Letra-tipoa",
+    "hint": "Google Fonts Googletik kargatzen da, eta Googlek zure IP helbidea ikusten du. Barneko letra-tipoek ez dute inorekin konektatzen.",
+    "builtIn": "Barnekoak",
+    "anotherGoogleFont": "Googleren beste letra-tipo bat…",
+    "placeholder": "Letra-tipoaren izena, adib. Lora",
+    "familyLabel": "Google Fonts familiaren izena",
+    "useFont": "Erabili letra-tipoa",
+    "cancel": "Utzi",
+    "try": "Probatu:",
+    "browse": "edo arakatu <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Letra-tipoa: {{font}}",
+      "notFound": "Ez da «{{font}}» aurkitu Google Fonts-en. Egiaztatu nola idazten den fonts.google.com webgunean."
+    }
+  },
+  "backup": {
+    "download": "Deskargatu babeskopia",
+    "restore": "Leheneratu babeskopiatik",
+    "lastBackup": "Azken babeskopia: <time>{{when}}</time>",
+    "lastBackupNever": "Azken babeskopia: inoiz ez",
+    "toast": {
+      "downloaded": "Babeskopia deskargatu da",
+      "downloadFailed": "Ezin izan da babeskopia egin",
+      "readFailed": "Ezin izan da fitxategi hori irakurri",
+      "restored": "Babeskopia leheneratu da",
+      "restoreFailed": "Ezin izan da babeskopia leheneratu. Ez da ezer aldatu."
+    },
+    "confirm": {
+      "title": "Dena babeskopia honekin ordeztu?",
+      "description": "{{summary}}. Arakatzaile honetako zure uneko jarioak, argitalpenak, irakurketa-egoera eta ezarpenak babeskopiakoekin ordeztuko dira. Gorde nahi badituzu, deskargatu lehenik babeskopia bat.",
+      "cancel": "Utzi",
+      "action": "Ordeztu eta leheneratu"
+    }
+  },
+  "opml": {
+    "import": "Inportatu OPML",
+    "export": "Esportatu OPML",
+    "toast": {
+      "noFeeds": "Oraindik ez duzu jariorik jarraitzen",
+      "exported_one": "{{count}} jario esportatu da",
+      "exported_other": "{{count}} jario esportatu dira",
+      "tooLarge": "Fitxategi hori handiegia da OPML fitxategia izateko",
+      "reading": "Harpidetzak irakurtzen…",
+      "fetching": "Jarioak eskuratzen… {{done}}/{{total}}",
+      "failed": "Inportazioak huts egin du"
+    },
+    "summary": {
+      "allFollowed": "Fitxategi horretako jario guztiak jarraitzen dituzu dagoeneko",
+      "nothing": "Ez dago ezer inportatzeko",
+      "imported_one": "{{count}} jario inportatu da",
+      "imported_other": "{{count}} jario inportatu dira",
+      "alreadyFollowed": "{{count}} lehendik jarraitzen dituzu",
+      "failed": "{{count}} ezin izan dira kargatu oraingoz"
+    },
+    "duplicateNote": "Saltatuta, dagoeneko jarraitzen dituzu: {{shown}}",
+    "duplicateNoteMore": "Saltatuta, dagoeneko jarraitzen dituzu: {{shown}} eta beste {{count}}"
+  },
+  "deleteData": {
+    "button": "Ezabatu datu guztiak",
+    "summary": "Zure jarioak, argitalpenak, irakurketa-egoera, ezarpenak eta iragazkiak kentzen ditu arakatzaile honetatik.",
+    "toast": {
+      "failed": "Ezin izan da dena ezabatu",
+      "failedHint": "Itxi Driftposteko beste fitxak eta saiatu berriro."
+    },
+    "confirm": {
+      "title": "Datu guztiak ezabatu?",
+      "description": "Driftpostek arakatzaile honetan gordetzen duen guztia ezabatuko da: zure jarioak, argitalpenak, irakurketa-egoera, ezarpenak eta iragazkiak. Ezin da desegin, beraz, deskargatu lehenik babeskopia bat agian berreskuratu nahiko badituzu.",
+      "cancel": "Utzi",
+      "action": "Ezabatu dena"
+    }
+  },
+  "backupReminder": {
+    "title": "Babeskopia egiteko garaia",
+    "descriptionSince_one": "Azken babeskopia duela {{count}} egun egin zenuen. Deskargatu zure jarioak, irakurketa-egoera eta ezarpenak fitxategi bakar batean, arakatzaile honetako datuak garbitzen badira ere.",
+    "descriptionSince_other": "Azken babeskopia duela {{count}} egun egin zenuen. Deskargatu zure jarioak, irakurketa-egoera eta ezarpenak fitxategi bakar batean, arakatzaile honetako datuak garbitzen badira ere.",
+    "descriptionFirst": "Driftpostek dena arakatzaile honetan bakarrik gordetzen du. Deskargatu zure jarioak, irakurketa-egoera eta ezarpenak fitxategi bakar batean, haren datuak garbitzen badira ere.",
+    "download": "Deskargatu",
+    "later": "Geroago"
+  },
+  "errors": {
+    "offline": "Badirudi konexiorik gabe zaudela",
+    "requestFailed": "Eskaerak huts egin du ({{status}})",
+    "notFound": "Ez da ezer aurkitu helbide horretan. Egiaztatu zuzena dela ({{status}})",
+    "noSuchSite": "Ez da webgunerik aurkitu helbide horretan. Egiaztatu zuzena dela",
+    "siteBlocked": "Webgune honek Driftpost bezalako jario-irakurgailuak blokeatzen ditu, eta ezin da hemen irakurri ({{status}})",
+    "siteBusy": "Webguneak eskaera gehiegi ari da baztertzen. Saiatu berriro geroago ({{status}})",
+    "siteDown": "Webgunea ez dabil ondo une honetan. Saiatu berriro geroago ({{status}})",
+    "siteError": "Webguneak errore batekin erantzun du ({{status}})",
+    "enterAddress": "Idatzi webgune edo jario baten helbidea",
+    "badAddress": "Horrek ez du web helbide baten itxurarik",
+    "noFeedFound": "Ez da jariorik aurkitu webgune horretan",
+    "alreadyFollowing": "{{title}} jarraitzen duzu dagoeneko",
+    "feedNeedsName": "Eman izen bat jarioari",
+    "noFeedsInFile": "Ez da jariorik aurkitu fitxategi horretan",
+    "refreshFailed": "Eguneraketak huts egin du",
+    "loadFailed": "Ezin izan da jario hau kargatu",
+    "notAFeed": "Honek ez du jario baten itxurarik",
+    "notABackup": "Fitxategi hori ez da Driftposten babeskopia bat",
+    "backupNewer": "Babeskopia hau Driftposten bertsio berriago batekoa da. Kargatu berriro orria eta saiatu berriro.",
+    "backupFeedsDamaged": "Babeskopiako jarioak hondatuta daude",
+    "backupPostsDamaged": "Babeskopiako argitalpenak hondatuta daude",
+    "notOpml": "Fitxategi hori ez da baliozko OPML fitxategi bat",
+    "opmlEmpty": "OPML fitxategi horrek ez du harpidetzarik"
+  },
+  "time": {
+    "nowShort": "orain",
+    "justNow": "oraintxe",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} eg.",
+    "daysShort_other": "{{count}} eg.",
+    "today": "gaur",
+    "daysAgo_one": "duela {{count}} egun",
+    "daysAgo_other": "duela {{count}} egun"
+  },
+  "topics": {
+    "sport": "Kirola",
+    "politics": "Politika",
+    "business": "Ekonomia",
+    "entertainment": "Entretenimendua",
+    "technology": "Teknologia",
+    "science": "Zientzia eta osasuna"
+  },
+  "sizes": {
+    "s": "Txikia",
+    "m": "Lehenetsia",
+    "l": "Handia",
+    "xl": "Oso handia",
+    "xxl": "Oso-oso handia",
+    "xxxl": "Handiena"
+  },
+  "lineHeights": {
+    "compact": "Trinkoa",
+    "default": "Lehenetsia",
+    "relaxed": "Zabala"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Irudia",
+      "hint": "Argitalpenaren irudia baldin badu; bestela, jarioaren ikonoa."
+    },
+    "icon": {
+      "label": "Jarioaren ikonoa",
+      "hint": "Jarioaren ikonoa bere koloreko lauki batean, argitalpen guztietan."
+    },
+    "none": {
+      "label": "Bat ere ez",
+      "hint": "Testua bakarrik: izenburuek zabalera osoa hartzen dute."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Aplikazioan",
+      "hint": "Artikuluaren testua, Driftposten diseinuarekin."
+    },
+    "tab": {
+      "label": "Fitxa berria",
+      "hint": "Artikuluaren webgunea arakatzailearen fitxa berri batean."
+    }
+  },
+  "fonts": {
+    "system": "Sistema",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Albisteak",
+      "tech": "Teknologia",
+      "security": "Segurtasuna",
+      "programming": "Programazioa",
+      "ai": "AA",
+      "science": "Zientzia",
+      "business": "Ekonomia",
+      "sport": "Kirola",
+      "gaming": "Bideojokoak",
+      "design": "Diseinua",
+      "culture": "Kultura",
+      "food": "Sukaldaritza",
+      "comics": "Komikiak"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBCren albiste nagusiak",
+        "bBCNewsWorld": "BBCren nazioarteko albisteak",
+        "theGuardianWorld": "The Guardianen nazioarteko albisteak",
+        "aBCTopStories": "Australiako ABCren albiste nagusiak",
+        "aBCWorld": "ABCren nazioarteko albisteak",
+        "theConversationAU": "Australiako akademikoek albisteak azaltzen dituzte, beren hitzekin",
+        "theConversationUK": "Erresuma Batuko akademikoek albisteak azaltzen dituzte, beren hitzekin",
+        "theConversationUS": "AEBetako akademikoek albisteak azaltzen dituzte, beren hitzekin",
+        "nPRNews": "AEBetako irrati publikoaren albisteak",
+        "theNewYorkTimes": "Azaleko albisteak",
+        "nYTWorld": "Timesen nazioarteko albisteak",
+        "washingtonPostWorld": "Posten nazioarteko albisteak",
+        "axios": "Eguneko albisteak, labur",
+        "proPublica": "Ikerketa-kazetaritza",
+        "theAtlantic": "Ideiak, politika eta kultura",
+        "theNewYorker": "Erreportajeak, saiakerak eta fikzioa",
+        "vox": "Albisteak, azalduta",
+        "deutscheWelle": "Alemaniako nazioarteko irrati-telebista",
+        "leMonde": "Frantziako albisteak, frantsesez",
+        "timesOfIndia": "Indiako albiste nagusiak"
+      },
+      "tech": {
+        "theVerge": "Teknologia, zientzia eta kultura",
+        "arsTechnica": "Teknologia-albisteak sakonean",
+        "techCrunch": "Startupak eta teknologia-negozioa",
+        "wired": "Nola aldatzen duen teknologiak mundua",
+        "techmeme": "Eguneko teknologia-albiste nagusiak",
+        "404Media": "Teknologia-kazetaritza independentea",
+        "mITTechnologyReview": "Teknologia berriak",
+        "daringFireball": "Appleri eta teknologiari buruzko iruzkinak",
+        "engadget": "Gailuak eta kontsumo-teknologia",
+        "9to5Mac": "Appleren albisteak",
+        "9to5Google": "Google eta Androideko albisteak",
+        "macRumors": "Mac eta iPhoneren albisteak eta zurrumurruak",
+        "lifehacker": "Gauzak egiteko aholkuak",
+        "hackerNews": "Hacker Newseko irakurleek bozkatutako estekak",
+        "slashdot": "Albisteak frikientzat",
+        "productHunt": "Produktu berriak, egunero"
+      },
+      "security": {
+        "krebsOnSecurity": "Ziberdelituei buruzko ikerketak",
+        "schneierOnSecurity": "Segurtasunari eta pribatutasunari buruzko saiakerak",
+        "theHackerNews": "Zibersegurtasun-albisteak",
+        "darkReading": "Segurtasuna profesionalentzat"
+      },
+      "programming": {
+        "theGitHubBlog": "GitHuben albisteak",
+        "thePragmaticEngineer": "Software-ingeniaritza eta teknologia-ibilbideak",
+        "martinFowler": "Software-diseinua eta -arkitektura",
+        "simonWillison": "Python, datuak eta AA tresnak",
+        "codingHorror": "Programazioa eta pertsonak",
+        "smashingMagazine": "Web-diseinua eta -garapena",
+        "cSSTricks": "Front-end aholkuak eta trikimailuak",
+        "realPython": "Python tutorialak",
+        "dEVCommunity": "Garatzaileen argitalpenak",
+        "theCloudflareBlog": "Sareak, segurtasuna eta weba",
+        "kubernetes": "Kubernetes proiektuaren albisteak"
+      },
+      "ai": {
+        "openAINews": "OpenAIren iragarpenak",
+        "googleDeepMind": "Google DeepMinden ikerketa",
+        "huggingFaceBlog": "Eredu eta tresna irekiak",
+        "oneUsefulThing": "Ethan Mollick AA erabiltzeari buruz",
+        "importAI": "AA ikerketari buruzko asteko buletina"
+      },
+      "science": {
+        "nASA": "NASAren albisteak",
+        "nature": "Natureren ikerketa eta albisteak",
+        "scientificAmerican": "Zientzia guztiontzat",
+        "scienceDaily": "Ikerketaren azken albisteak",
+        "newScientist": "Zientzia eta teknologia albisteak",
+        "scienceNews": "Zientzia-kazetaritza independentea",
+        "physOrg": "Fisika, espazioa eta gehiago",
+        "nautilus": "Zientzia, kulturarekin lotuta",
+        "pewResearchCenter": "Gizarteari eta joerei buruzko datuak"
+      },
+      "business": {
+        "wSJMarkets": "Journalen merkatu-albisteak",
+        "theEconomistWorldThisWeek": "Asteko albisteak, laburki",
+        "theEconomistFinance": "Finantzak eta ekonomia",
+        "financialTimes": "Nazioarteko ekonomia-albisteak",
+        "cNBC": "Albiste eta azterketa nagusiak",
+        "fastCompany": "Negozioa, diseinua eta berrikuntza",
+        "fortune": "Ekonomia-albisteak",
+        "sethSBlog": "Marketinari eta lanari buruzko eguneroko argitalpen laburrak",
+        "aBCBusiness": "ABCren ekonomia-albisteak"
+      },
+      "sport": {
+        "bBCSport": "BBCren kirol-albisteak",
+        "theGuardianFootball": "Futbol-albisteak eta -kronikak",
+        "theAthletic": "Kirol-kazetaritza",
+        "formula1": "F1eko azken albisteak",
+        "yahooSports": "Kirol-titularrak",
+        "aBCSport": "ABCren kirol-albisteak"
+      },
+      "gaming": {
+        "polygon": "Jokoak eta entretenimendua",
+        "pCGamer": "PC jokoen albisteak",
+        "iGN": "Bideojokoen albisteak eta kritikak",
+        "rockPaperShotgun": "PC jokoak",
+        "eurogamer": "Bideojokoen albisteak eta kritikak"
+      },
+      "design": {
+        "designMilk": "Diseinu modernoa",
+        "colossal": "Artea eta ikus-kultura",
+        "itSNiceThat": "Sormen-lanak",
+        "uXCollective": "UX diseinuari buruzko idazkiak",
+        "dezeen": "Arkitektura, barne-diseinua eta diseinua",
+        "designboom": "Arkitektura, diseinua eta artea",
+        "creativeBloq": "Artea, diseinua eta sormen-tresnak",
+        "creativeBoom": "Diseinu grafikoa, ilustrazioa eta sormen-ibilbideak",
+        "nielsenNormanGroup": "Ikerketan oinarritutako UX aholkuak",
+        "sidebar": "Bost diseinu-esteka egunero",
+        "codrops": "Web-diseinua eta sormen-programazioa",
+        "core77": "Diseinu industriala",
+        "abduzeedo": "Diseinurako inspirazioa",
+        "yankoDesign": "Produktu-diseinua",
+        "pRINT": "Diseinu grafikoa eta ikus-kultura",
+        "typewolf": "Letra-tipoak erabilian",
+        "aListApart": "Web-diseinua eta edukiak, lehen eta orain"
+      },
+      "culture": {
+        "atlasObscura": "Leku eta istorio bitxiak",
+        "openCulture": "Doako kultura eta hezkuntza",
+        "variety": "Zinema, telebista eta musika industria",
+        "pitchfork": "Musika-albisteak",
+        "aBCCulture": "ABCren entretenimendua eta kultura"
+      },
+      "food": {
+        "bonAppTit": "Errezetak eta janari-istorioak",
+        "smittenKitchen": "Etxeko sukaldaritza",
+        "budgetBytes": "Errezeta on eta merkeak",
+        "minimalistBaker": "Landare-errezeta errazak"
+      },
+      "comics": {
+        "xkcd": "Amodioa, sarkasmoa, matematika eta hizkuntza",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Komiki txiki absurduak",
+        "existentialComics": "Filosofia-txisteak",
+        "pennyArcade": "Bideojokoei buruzko komikiak",
+        "gunnerkriggCourt": "Aspaldiko fantasiazko istorioa",
+        "orderOfTheStick": "Makil-irudien fantasiazko saga"
+      }
+    }
+  },
+  "views": {
+    "all": "Argitalpen guztiak",
+    "today": "Gaur",
+    "yesterday": "Atzo"
+  },
+  "calm": {
+    "0": "Hartu arnasa. Bota arnasa.",
+    "1": "Itsasoak itxaron dezake.",
+    "2": "Leihotik begiratzeko garaia.",
+    "3": "Joan hankak luzatzera.",
+    "4": "Internet hemen egongo da geroago ere.",
+    "5": "Agian te bat prestatu.",
+    "6": "Ez dago ezeren atzetik ibili beharrik.",
+    "7": "Atseden eman begiei.",
+    "8": "Edan ur baso bat.",
+    "9": "Nahikoa oraingoz.",
+    "10": "Atera kanpora.",
+    "11": "Lasai egotea ondo dago.",
+    "12": "Jarri hankak gora.",
+    "13": "Isiltasuna ere ona da.",
+    "14": "Utzi pentsamenduei noraezean ibiltzen."
+  }
+}

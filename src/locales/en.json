@@ -361,7 +361,7 @@
   },
   "backupReminder": {
     "title": "Time for a backup",
-    "descriptionSince_one": "Your last backup was {{count}} days ago. Download your feeds, read status and settings in one file, in case this browser's data gets cleared.",
+    "descriptionSince_one": "Your last backup was {{count}} day ago. Download your feeds, read status and settings in one file, in case this browser's data gets cleared.",
     "descriptionSince_other": "Your last backup was {{count}} days ago. Download your feeds, read status and settings in one file, in case this browser's data gets cleared.",
     "descriptionFirst": "Driftpost keeps everything in this browser only. Download your feeds, read status and settings in one file, in case its data gets cleared.",
     "download": "Download",

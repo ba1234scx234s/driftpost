@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} julkaisu merkitty luetuksi",
+    "markedRead_other": "{{count}} julkaisua merkitty luetuiksi",
+    "undo": "Kumoa",
+    "newPosts_one": "{{count}} uusi julkaisu",
+    "newPosts_other": "{{count}} uutta julkaisua",
+    "allCaughtUp": "Olet ajan tasalla",
+    "configure": "Asetukset",
+    "discover": "Löydä",
+    "allPosts": "Kaikki julkaisut",
+    "goToAllPosts": "Driftpost, siirry kohtaan Kaikki julkaisut",
+    "close": "Sulje",
+    "followSite": "Seuraa sivustoa",
+    "importOpml": "Tuo OPML",
+    "menu": "Valikko",
+    "menuDescription": "Syötteesi, Löydä ja Asetukset",
+    "openMenu": "Avaa valikko",
+    "updated": "Päivitetty {{time}}",
+    "markAllRead": "Merkitse kaikki luetuiksi",
+    "refreshFeeds": "Päivitä syötteet",
+    "refresh": "Päivitä"
+  },
+  "sidebar": {
+    "feeds": "Syötteet",
+    "allPosts": "Kaikki julkaisut",
+    "yesterday": "Eilen",
+    "today": "Tänään",
+    "hideReadFeeds": "Piilota luetut syötteet",
+    "readFeeds_one": "{{count}} syöte luettu",
+    "readFeeds_other": "{{count}} syötettä luettu",
+    "empty": "Lisää sivusto yläpuolelle, niin pääset lukemaan.",
+    "refreshFailed": "Viimeisin päivitys epäonnistui",
+    "drag": {
+      "start": "Siirretään: {{title}}",
+      "end": "Siirretty: {{title}}",
+      "cancel": "Pysyy paikallaan: {{title}}"
+    }
+  },
+  "feedMenu": {
+    "options": "Valinnat: {{title}}",
+    "rename": "Nimeä uudelleen…",
+    "moveUp": "Siirrä ylös",
+    "moveDown": "Siirrä alas",
+    "unfollowMenu": "Lopeta seuraaminen…",
+    "cancel": "Peruuta",
+    "unfollow": {
+      "title": "Lopetetaanko seuraaminen: {{title}}?",
+      "description": "Sen julkaisut poistetaan Driftpostista. Voit seurata sitä myöhemmin uudelleen.",
+      "done": "Seuraaminen lopetettu: {{title}}",
+      "confirm": "Lopeta seuraaminen"
+    },
+    "renameDialog": {
+      "title": "Nimeä syöte uudelleen",
+      "description": "Muuttaa vain nimen Driftpostissa. Päivitykset säilyttävät antamasi nimen.",
+      "label": "Syötteen nimi",
+      "save": "Tallenna"
+    }
+  },
+  "addFeed": {
+    "following": "Seurataan nyt: {{title}}",
+    "show": "Näytä",
+    "error": "Sivuston seuraaminen ei onnistunut",
+    "placeholder": "Sivuston tai syötteen url",
+    "follow": "Seuraa"
+  },
+  "welcome": {
+    "heading": "Tervetuloa Driftpostiin",
+    "tagline": "Rauhallinen lukija blogeille ja uutissivustoille.",
+    "points": {
+      "noAccount": {
+        "title": "Ei tiliä, ei kirjautumista",
+        "text": "Mihinkään ei tarvitse rekisteröityä. Avaa Driftpost ja aloita lukeminen."
+      },
+      "noServer": {
+        "title": "Mitään ei tallenneta palvelimelle",
+        "text": "Syötteesi, lukutilasi ja asetuksesi pysyvät vain tässä selaimessa. Kukaan muu ei näe niitä."
+      },
+      "noAds": {
+        "title": "Ei mainoksia, ei seurantaa",
+        "text": "Kukaan ei seuraa, mitä luet, eikä sivulla yritetä myydä sinulle mitään."
+      },
+      "noAlgorithm": {
+        "title": "Ei algoritmia",
+        "text": "Vain valitsemiesi sivustojen julkaisut, uusin ensin. Mitään ei järjestetä, nosteta tai mainosteta."
+      },
+      "noAi": {
+        "title": "Ei tekoälyä, joka oppii sinusta",
+        "text": "Ei tekoälyagentteja, eikä mitään, mikä oppii lukemastasi tai muodostaa sinusta profiilia."
+      },
+      "calm": {
+        "title": "Rauhallista lukemista",
+        "text": "Kokonaiset artikkelit selkeässä lukijassa sekä suodattimet aiheille ja sanoille, jotka haluat ohittaa."
+      }
+    },
+    "discover": "Löydä seurattavia syötteitä",
+    "importOpml": "Tuo OPML",
+    "restoreBackup": "Palauta Driftpost-varmuuskopio",
+    "openMenu": "Tai <menu>avaa valikko</menu> ja liitä mikä tahansa sivuston osoite."
+  },
+  "discover": {
+    "intro": "Suosittuja syötteitä alkuun. Seuraa muutamaa ja palaa milloin vain.",
+    "search": "Hae syötteitä",
+    "categories": "Luokat",
+    "all": "Kaikki",
+    "noMatch": "Haulla ”{{query}}” ei löytynyt syötteitä. Voit silti seurata mitä tahansa sivustoa: paina Driftpost-logon vieressä olevaa +-painiketta ja liitä sivuston osoite.",
+    "following": "Seurataan nyt: {{title}}",
+    "show": "Näytä",
+    "alreadyFollow": "Seuraat jo: {{title}}",
+    "followError": "Seuraaminen ei onnistunut: {{title}}",
+    "showFeed": "Näytä: {{title}}",
+    "followFeed": "Seuraa: {{title}}",
+    "followingBtn": "Seurataan",
+    "follow": "Seuraa"
+  },
+  "kofi": {
+    "heading": "Tykkäätkö Driftpostista?",
+    "body": "Se on ilmainen, ilman mainoksia tai seurantaa. Jos haluat tukea sitä, voit tarjota minulle jääkahvin.",
+    "buttonAlt": "Tue minua Ko-fissa"
+  },
+  "endCard": {
+    "heading": "Se oli viimeinen julkaisu",
+    "in": "Syöte: {{name}}",
+    "unreadHere_one": "{{count}} lukematon julkaisu on vielä ylempänä listassa.",
+    "unreadHere_other": "{{count}} lukematonta julkaisua on vielä ylempänä listassa.",
+    "caughtUpHere": "Olet tässä ajan tasalla.",
+    "nextTitle": "Seuraava: {{title}} (→)",
+    "next": "Seuraava: {{title}}",
+    "back": "Takaisin listaan"
+  },
+  "list": {
+    "empty": {
+      "today": "Tänään ei ole vielä mitään uutta. Tämän päivän julkaisut ajelehtivat tänne, kun syötteesi päivittyvät.",
+      "yesterday": "Eilen ei ollut mitään.",
+      "default": "Täällä ei ole vielä mitään. Uudet julkaisut ajelehtivat tänne, kun syötteesi päivittyvät."
+    },
+    "previewLabel": "Esikatselu listojesi julkaisusta",
+    "unread": "Lukematon",
+    "caughtUp": "Olet ajan tasalla.",
+    "sample": {
+      "title": "Mitä vuorovesi jätti jälkeensä",
+      "summary": "Ei kiirettä, eikä mitään mitä pitäisi pysyä perässä. Keitä kahvia, etsi rauhallinen paikka ja lue aaltojen tahtiin."
+    }
+  },
+  "reader": {
+    "article": "Artikkeli",
+    "backToList": "Takaisin listaan",
+    "previous": "Edellinen artikkeli",
+    "next": "Seuraava artikkeli",
+    "openOriginal": "Avaa alkuperäinen",
+    "close": "Sulje artikkeli",
+    "closeTooltip": "Sulje (Esc)",
+    "loadingFull": "Ladataan koko artikkelia…",
+    "fullFailed": "Tämä syöte jakaa vain esikatselun, eikä koko artikkelia voitu ladata.",
+    "readOnSite": "Lue se sivustolla",
+    "youtube": {
+      "watch": "Katso YouTubessa"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "”{{word}}” on jo suodattimissasi",
+    "hiding": "Piilotetaan julkaisut, joiden otsikossa on ”{{word}}”",
+    "undo": "Kumoa",
+    "toolbar": "Lisää suodatin",
+    "add": "Lisätäänkö suodatin ”{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Tunnisteet",
+    "topicDescription": "Aihe, päätelty tunnisteista ja linkistä",
+    "hideOptions": "{{label}}: piilotusvalinnat",
+    "topic": "Aihe",
+    "feedTag": "Syötteen tunniste",
+    "hideTopic": "Piilota kaikki julkaisut aiheesta {{label}}",
+    "hideTag": "Piilota julkaisut, joissa on tunniste ”{{label}}”",
+    "hidingTopic": "Piilotetaan julkaisut aiheesta {{label}}",
+    "changeAnytime": "Voit muuttaa tätä milloin tahansa kohdassa Asetukset → Suodattimet.",
+    "undo": "Kumoa",
+    "alreadyHidden": "Julkaisut, joissa on tunniste ”{{tag}}”, on jo piilotettu",
+    "hidingTag": "Piilotetaan julkaisut, joissa on tunniste ”{{tag}}”"
+  },
+  "settings": {
+    "nav": "Asetukset",
+    "preview": "Esikatselu",
+    "custom": "Mukautettu",
+    "appearance": {
+      "title": "Ulkoasu",
+      "theme": "Teema",
+      "light": "Vaalea",
+      "dark": "Tumma",
+      "system": "Järjestelmä",
+      "textSize": {
+        "label": "Tekstin koko",
+        "hint": "Koskee kaikkea tekstiä Driftpostissa."
+      }
+    },
+    "articleList": {
+      "title": "Artikkelilista",
+      "hideRead": {
+        "label": "Piilota luetut julkaisut",
+        "hint": "Avaamasi julkaisut pysyvät näkyvissä, kunnes vaihdat toiseen listaan."
+      },
+      "readOnScroll": {
+        "label": "Merkitse luetuksi, kun vieritetään ohi",
+        "hint": "Lukemattomat julkaisut lasketaan luetuiksi, kun ne vierivät ylös näkyvistä."
+      },
+      "colorDots": {
+        "label": "Väritä lukemattomien pisteet",
+        "hint": "Lukemattomien julkaisujen vieressä oleva piste saa syötteen kuvakkeen pääsävyn."
+      },
+      "descriptions": {
+        "label": "Näytä kuvaukset",
+        "hint": "Lyhyt teksti jokaisen otsikon alla listoissasi."
+      },
+      "thumbnails": "Pikkukuvat"
+    },
+    "reading": {
+      "title": "Lukeminen",
+      "openInApp": "Avaa artikkelit sovelluksessa",
+      "hideSidebar": {
+        "label": "Piilota sivupalkki lukiessa",
+        "hint": "Kun artikkeli on auki, lista ja artikkeli saavat koko näytön. Syötteesi ovat valikossa."
+      },
+      "loadPictures": {
+        "label": "Lataa kuvat",
+        "hint": "Artikkelien kuvat ladataan niitä julkaisevilta sivustoilta, joten nämä sivustot näkevät IP-osoitteesi."
+      },
+      "lineHeight": {
+        "label": "Riviväli",
+        "hint": "Artikkelin tekstin rivien välinen tila.",
+        "custom": "Mukautettu riviväli"
+      },
+      "previewLabel": "Esikatselu artikkelin tekstistä",
+      "sample": "Vuorovesi vetäytyy hitaasti iltapäivän loppupuolella jättäen hiekan sileäksi ja tummaksi. Lokit kävelevät veden äärellä kiirehtimättä, ja valo vaihtuu valkoisesta kultaiseksi. Täällä ei ole mitään, mitä pitäisi ehtiä kiinni, vain seuraava aalto ja sitä seuraava."
+    },
+    "filters": {
+      "title": "Suodattimet",
+      "description": "Piilotetut julkaisut eivät näy missään listassa, eikä niitä lasketa lukemattomiksi.",
+      "topics": {
+        "label": "Aiheet",
+        "hint": "Päätelty tunnisteista, joita syötteet antavat julkaisuilleen, ja linkin sanoista, kuten /sport/. Julkaisuja ilman näitä vihjeitä ei ole vielä lajiteltu.",
+        "group": "Piilotettavat aiheet",
+        "hide": "Piilota: {{topic}}"
+      },
+      "tags": {
+        "label": "Tunnisteet",
+        "hint": "Julkaisut, joilla on nämä syötteen tunnisteet, piilotetaan. Lisää tunnisteita napsauttamalla artikkelin tunnistetta.",
+        "list": "Piilotetut tunnisteet",
+        "show": "Näytä taas julkaisut, joissa on tunniste {{tag}}"
+      },
+      "words": {
+        "label": "Otsikon sanat",
+        "hint": "Vain kokonaisia sanoja, isoilla ja pienillä kirjaimilla ei ole väliä.",
+        "placeholder": "Lisää sana, esim. krypto",
+        "inputLabel": "Suodatettava avainsana",
+        "add": "Lisää",
+        "exists": "”{{word}}” on jo suodattimissasi.",
+        "list": "Suodatetut sanat",
+        "remove": "Poista: {{word}}",
+        "none": "Ei vielä suodattimia."
+      }
+    },
+    "importExport": {
+      "title": "Syötteiden tuonti ja vienti",
+      "description": "Siirrä tilauksesi Driftpostin ja muiden syötelukijoiden välillä OPML-tiedostolla. Mukana tulevat vain syötteet, ei julkaisuja tai asetuksia."
+    },
+    "backup": {
+      "title": "Varmuuskopio ja palautus",
+      "description": "Kaikki yhdessä tiedostossa: syötteesi, jokainen julkaisu lukutiloineen sekä asetuksesi ja suodattimesi. Driftpost säilyttää tietosi vain tässä selaimessa, joten varmuuskopion avulla siirrät ne tai pidät ne turvassa.",
+      "reminder": {
+        "label": "Muistuta minua varmuuskopioinnista",
+        "hint": "Driftpost pyytää sinua lataamaan varmuuskopion 30 päivän välein."
+      }
+    },
+    "privacy": {
+      "title": "Yksityisyys",
+      "note": "Tilejä, mainoksia tai seurantaa ei ole. Syötteesi, julkaisusi, lukutilasi ja asetuksesi tallennetaan vain tähän selaimeen, eikä kukaan muu näe niitä.",
+      "link": "Yksityisyyden tiedot"
+    },
+    "faq": {
+      "title": "UKK",
+      "description": "Missä syötteesi säilytetään, mitä tapahtuu, jos tyhjennät selaustietosi, miten Driftpost asennetaan sovellukseksi ja paljon muuta.",
+      "link": "Lue UKK"
+    },
+    "about": {
+      "title": "Tietoja",
+      "intro": "Driftpost {{version}}. Ilmainen ja avoimen lähdekoodin MIT-lisenssillä. <repo>GitHub</repo>",
+      "contact": "Jos sinulla on kysyttävää tai palautetta, ota yhteyttä osoitteeseen <mail>driftpost_app@pm.me</mail> tai <issues>tee ilmoitus</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Fontti",
+    "hint": "Google Fonts -fontit ladataan Googlelta, joka näkee silloin IP-osoitteesi. Sisäänrakennetut fontit eivät ota yhteyttä keneenkään.",
+    "builtIn": "Sisäänrakennetut",
+    "anotherGoogleFont": "Toinen Google-fontti…",
+    "placeholder": "Fontin nimi, esim. Lora",
+    "familyLabel": "Google Fonts -fonttiperheen nimi",
+    "useFont": "Käytä fonttia",
+    "cancel": "Peruuta",
+    "try": "Kokeile:",
+    "browse": "tai selaa osoitetta <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Fontiksi asetettu {{font}}",
+      "notFound": "Fonttia ”{{font}}” ei löytynyt Google Fontsista. Tarkista kirjoitusasu osoitteessa fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Lataa varmuuskopio",
+    "restore": "Palauta varmuuskopiosta",
+    "lastBackup": "Viimeisin varmuuskopio: <time>{{when}}</time>",
+    "lastBackupNever": "Viimeisin varmuuskopio: ei koskaan",
+    "toast": {
+      "downloaded": "Varmuuskopio ladattu",
+      "downloadFailed": "Varmuuskopion luonti ei onnistunut",
+      "readFailed": "Tiedoston lukeminen ei onnistunut",
+      "restored": "Varmuuskopio palautettu",
+      "restoreFailed": "Varmuuskopion palautus ei onnistunut. Mitään ei muutettu."
+    },
+    "confirm": {
+      "title": "Korvataanko kaikki tällä varmuuskopiolla?",
+      "description": "{{summary}}. Nykyiset syötteesi, julkaisusi, lukutilasi ja asetuksesi tässä selaimessa korvataan varmuuskopion tiedoilla. Lataa ensin varmuuskopio, jos haluat säilyttää ne.",
+      "cancel": "Peruuta",
+      "action": "Korvaa ja palauta"
+    }
+  },
+  "opml": {
+    "import": "Tuo OPML",
+    "export": "Vie OPML",
+    "toast": {
+      "noFeeds": "Et seuraa vielä yhtään syötettä",
+      "exported_one": "{{count}} syöte viety",
+      "exported_other": "{{count}} syötettä viety",
+      "tooLarge": "Tiedosto on liian suuri ollakseen OPML-tiedosto",
+      "reading": "Luetaan tilauksia…",
+      "fetching": "Haetaan syötteitä… {{done}} / {{total}}",
+      "failed": "Tuonti epäonnistui"
+    },
+    "summary": {
+      "allFollowed": "Seuraat jo kaikkia tiedoston syötteitä",
+      "nothing": "Ei tuotavaa",
+      "imported_one": "{{count}} syöte tuotu",
+      "imported_other": "{{count}} syötettä tuotu",
+      "alreadyFollowed": "{{count}} jo seurattu",
+      "failed": "{{count}} ei latautunut juuri nyt"
+    },
+    "duplicateNote": "Ohitettu, jo seurattu: {{shown}}",
+    "duplicateNoteMore": "Ohitettu, jo seurattu: {{shown}} ja {{count}} muuta"
+  },
+  "deleteData": {
+    "button": "Poista kaikki tiedot",
+    "summary": "Poistaa syötteesi, julkaisusi, lukutilasi, asetuksesi ja suodattimesi tästä selaimesta.",
+    "toast": {
+      "failed": "Kaiken poistaminen ei onnistunut",
+      "failedHint": "Sulje muut Driftpost-välilehdet ja yritä uudelleen."
+    },
+    "confirm": {
+      "title": "Poistetaanko kaikki tiedot?",
+      "description": "Kaikki, mitä Driftpost säilyttää tässä selaimessa, poistetaan: syötteesi, julkaisusi, lukutilasi, asetuksesi ja suodattimesi. Tätä ei voi perua, joten lataa ensin varmuuskopio, jos haluat ehkä saada ne takaisin.",
+      "cancel": "Peruuta",
+      "action": "Poista kaikki"
+    }
+  },
+  "backupReminder": {
+    "title": "Varmuuskopioinnin aika",
+    "descriptionSince_one": "Viimeisin varmuuskopiosi oli {{count}} päivää sitten. Lataa syötteesi, lukutilasi ja asetuksesi yhtenä tiedostona siltä varalta, että tämän selaimen tiedot tyhjennetään.",
+    "descriptionSince_other": "Viimeisin varmuuskopiosi oli {{count}} päivää sitten. Lataa syötteesi, lukutilasi ja asetuksesi yhtenä tiedostona siltä varalta, että tämän selaimen tiedot tyhjennetään.",
+    "descriptionFirst": "Driftpost säilyttää kaiken vain tässä selaimessa. Lataa syötteesi, lukutilasi ja asetuksesi yhtenä tiedostona siltä varalta, että sen tiedot tyhjennetään.",
+    "download": "Lataa",
+    "later": "Myöhemmin"
+  },
+  "errors": {
+    "offline": "Näytät olevan offline-tilassa",
+    "requestFailed": "Pyyntö epäonnistui ({{status}})",
+    "notFound": "Osoitteesta ei löytynyt mitään. Tarkista, että se on oikein ({{status}})",
+    "noSuchSite": "Osoitteesta ei löytynyt sivustoa. Tarkista, että se on oikein",
+    "siteBlocked": "Tämä sivusto estää Driftpostin kaltaiset syötelukijat, joten sitä ei voi lukea täällä ({{status}})",
+    "siteBusy": "Sivusto torjuu liian monta pyyntöä. Yritä myöhemmin uudelleen ({{status}})",
+    "siteDown": "Sivusto ei toimi juuri nyt kunnolla. Yritä myöhemmin uudelleen ({{status}})",
+    "siteError": "Sivusto vastasi virheellä ({{status}})",
+    "enterAddress": "Anna sivuston tai syötteen osoite",
+    "badAddress": "Tämä ei näytä verkko-osoitteelta",
+    "noFeedFound": "Sivustolta ei löytynyt syötettä",
+    "alreadyFollowing": "Seuraat jo: {{title}}",
+    "feedNeedsName": "Anna syötteelle nimi",
+    "noFeedsInFile": "Tiedostosta ei löytynyt syötteitä",
+    "refreshFailed": "Päivitys epäonnistui",
+    "loadFailed": "Tämän syötteen lataaminen ei onnistunut",
+    "notAFeed": "Tämä ei näytä syötteeltä",
+    "notABackup": "Tämä tiedosto ei ole Driftpost-varmuuskopio",
+    "backupNewer": "Tämä varmuuskopio on Driftpostin uudemmasta versiosta. Lataa sivu uudelleen ja yritä uudestaan.",
+    "backupFeedsDamaged": "Varmuuskopion syötteet ovat vioittuneet",
+    "backupPostsDamaged": "Varmuuskopion julkaisut ovat vioittuneet",
+    "notOpml": "Tämä tiedosto ei ole kelvollinen OPML-tiedosto",
+    "opmlEmpty": "Tässä OPML-tiedostossa ei ole tilauksia"
+  },
+  "time": {
+    "nowShort": "nyt",
+    "justNow": "juuri nyt",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} t",
+    "hoursShort_other": "{{count}} t",
+    "daysShort_one": "{{count}} pv",
+    "daysShort_other": "{{count}} pv",
+    "today": "tänään",
+    "daysAgo_one": "{{count}} päivä sitten",
+    "daysAgo_other": "{{count}} päivää sitten"
+  },
+  "topics": {
+    "sport": "Urheilu",
+    "politics": "Politiikka",
+    "business": "Talous",
+    "entertainment": "Viihde",
+    "technology": "Teknologia",
+    "science": "Tiede ja terveys"
+  },
+  "sizes": {
+    "s": "Pieni",
+    "m": "Oletus",
+    "l": "Suuri",
+    "xl": "Erittäin suuri",
+    "xxl": "Jättimäinen",
+    "xxxl": "Suurin"
+  },
+  "lineHeights": {
+    "compact": "Tiivis",
+    "default": "Oletus",
+    "relaxed": "Väljä"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Kuva",
+      "hint": "Julkaisun kuva, jos sellainen on, muuten syötteen kuvake."
+    },
+    "icon": {
+      "label": "Syötteen kuvake",
+      "hint": "Syötteen kuvake sen väriselle laatalle, kaikissa julkaisuissa."
+    },
+    "none": {
+      "label": "Ei mitään",
+      "hint": "Vain teksti: otsikot käyttävät koko leveyden."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Sovelluksessa",
+      "hint": "Artikkelin teksti Driftpostin omassa asettelussa."
+    },
+    "tab": {
+      "label": "Uudessa välilehdessä",
+      "hint": "Artikkelin verkkosivusto uudessa selainvälilehdessä."
+    }
+  },
+  "fonts": {
+    "system": "Järjestelmä",
+    "serif": "Serif",
+    "mono": "Tasalevyinen"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Uutiset",
+      "tech": "Teknologia",
+      "security": "Tietoturva",
+      "programming": "Ohjelmointi",
+      "ai": "Tekoäly",
+      "science": "Tiede",
+      "business": "Talous",
+      "sport": "Urheilu",
+      "gaming": "Pelit",
+      "design": "Muotoilu",
+      "culture": "Kulttuuri",
+      "food": "Ruoka",
+      "comics": "Sarjakuvat"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "BBC:n tärkeimmät uutiset",
+        "bBCNewsWorld": "BBC:n maailmanuutiset",
+        "theGuardianWorld": "The Guardianin maailmanuutiset",
+        "aBCTopStories": "Australian ABC:n tärkeimmät uutiset",
+        "aBCWorld": "ABC:n maailmanuutiset",
+        "theConversationAU": "Australialaiset tutkijat selittävät uutiset omin sanoin",
+        "theConversationUK": "Brittiläiset tutkijat selittävät uutiset omin sanoin",
+        "theConversationUS": "Yhdysvaltalaiset tutkijat selittävät uutiset omin sanoin",
+        "nPRNews": "Yhdysvaltain yleisradion uutiset",
+        "theNewYorkTimes": "Etusivun jutut",
+        "nYTWorld": "Timesin maailmanuutiset",
+        "washingtonPostWorld": "Postin maailmanuutiset",
+        "axios": "Lyhyitä näkökulmia päivän uutisiin",
+        "proPublica": "Tutkiva journalismi",
+        "theAtlantic": "Ideoita, politiikkaa ja kulttuuria",
+        "theNewYorker": "Reportaaseja, esseitä ja kaunokirjallisuutta",
+        "vox": "Uutiset selitettynä",
+        "deutscheWelle": "Saksan kansainvälinen yleisradioyhtiö",
+        "leMonde": "Ranskalaisia uutisia ranskaksi",
+        "timesOfIndia": "Intian tärkeimmät uutiset"
+      },
+      "tech": {
+        "theVerge": "Teknologiaa, tiedettä ja kulttuuria",
+        "arsTechnica": "Syvällisiä teknologiauutisia",
+        "techCrunch": "Startupit ja teknologiabisnes",
+        "wired": "Miten teknologia muuttaa maailmaa",
+        "techmeme": "Päivän tärkeimmät teknologiajutut",
+        "404Media": "Riippumaton teknologiajournalismi",
+        "mITTechnologyReview": "Nousevat teknologiat",
+        "daringFireball": "Applen ja teknologian kommentointia",
+        "engadget": "Vempaimet ja kuluttajateknologia",
+        "9to5Mac": "Apple-uutiset",
+        "9to5Google": "Googlen ja Androidin uutiset",
+        "macRumors": "Mac- ja iPhone-uutiset ja huhut",
+        "lifehacker": "Vinkkejä asioiden hoitamiseen",
+        "hackerNews": "Hacker Newsin lukijoiden äänestämiä linkkejä",
+        "slashdot": "Uutisia nörteille",
+        "productHunt": "Uusia tuotteita joka päivä"
+      },
+      "security": {
+        "krebsOnSecurity": "Tutkimuksia kyberrikollisuudesta",
+        "schneierOnSecurity": "Esseitä tietoturvasta ja yksityisyydestä",
+        "theHackerNews": "Kyberturvallisuusuutiset",
+        "darkReading": "Tietoturvaa ammattilaisille"
+      },
+      "programming": {
+        "theGitHubBlog": "Uutisia GitHubista",
+        "thePragmaticEngineer": "Ohjelmistotuotanto ja tekniikan ala urana",
+        "martinFowler": "Ohjelmistosuunnittelu ja arkkitehtuuri",
+        "simonWillison": "Python, data ja tekoälytyökalut",
+        "codingHorror": "Ohjelmointi ja ihmiset",
+        "smashingMagazine": "Verkkosuunnittelu ja -kehitys",
+        "cSSTricks": "Front-end-vinkit ja -kikat",
+        "realPython": "Python-oppaita",
+        "dEVCommunity": "Kehittäjien julkaisuja",
+        "theCloudflareBlog": "Verkot, tietoturva ja verkko",
+        "kubernetes": "Uutisia Kubernetes-projektista"
+      },
+      "ai": {
+        "openAINews": "OpenAI:n tiedotteet",
+        "googleDeepMind": "Googlen DeepMindin tutkimus",
+        "huggingFaceBlog": "Avoimet mallit ja työkalut",
+        "oneUsefulThing": "Ethan Mollick tekoälyn käytöstä",
+        "importAI": "Viikoittainen tekoälytutkimuksen uutiskirje"
+      },
+      "science": {
+        "nASA": "Uutisia NASAsta",
+        "nature": "Tutkimusta ja uutisia Naturelta",
+        "scientificAmerican": "Tiedettä kaikille",
+        "scienceDaily": "Uusimmat tutkimusuutiset",
+        "newScientist": "Tiede- ja teknologiauutiset",
+        "scienceNews": "Riippumaton tiedejournalismi",
+        "physOrg": "Fysiikkaa, avaruutta ja muuta",
+        "nautilus": "Tiedettä kulttuuriin kytkettynä",
+        "pewResearchCenter": "Dataa yhteiskunnasta ja suuntauksista"
+      },
+      "business": {
+        "wSJMarkets": "Markkinauutisia Journalilta",
+        "theEconomistWorldThisWeek": "Viikon uutiset lyhyesti",
+        "theEconomistFinance": "Rahoitus ja taloustiede",
+        "financialTimes": "Kansainväliset talousuutiset",
+        "cNBC": "Tärkeimmät uutiset ja analyysit",
+        "fastCompany": "Liiketoimintaa, muotoilua ja innovaatioita",
+        "fortune": "Talousuutiset",
+        "sethSBlog": "Lyhyitä päivittäisiä kirjoituksia markkinoinnista ja työstä",
+        "aBCBusiness": "ABC:n talousuutiset"
+      },
+      "sport": {
+        "bBCSport": "Urheilua BBC:ltä",
+        "theGuardianFootball": "Jalkapallouutiset ja -selostukset",
+        "theAthletic": "Urheilujournalismi",
+        "formula1": "Uusimmat F1-uutiset",
+        "yahooSports": "Urheiluotsikot",
+        "aBCSport": "Urheilua ABC:ltä"
+      },
+      "gaming": {
+        "polygon": "Pelit ja viihde",
+        "pCGamer": "PC-pelien uutiset",
+        "iGN": "Peliuutiset ja arvostelut",
+        "rockPaperShotgun": "PC-pelit",
+        "eurogamer": "Peliuutiset ja arvostelut"
+      },
+      "design": {
+        "designMilk": "Moderni muotoilu",
+        "colossal": "Taide ja visuaalinen kulttuuri",
+        "itSNiceThat": "Luovaa työtä",
+        "uXCollective": "UX-suunnittelun kirjoituksia",
+        "dezeen": "Arkkitehtuuri, sisustus ja muotoilu",
+        "designboom": "Arkkitehtuuri, muotoilu ja taide",
+        "creativeBloq": "Taide, muotoilu ja luovat työkalut",
+        "creativeBoom": "Graafinen suunnittelu, kuvitus ja luovat urat",
+        "nielsenNormanGroup": "Tutkimukseen perustuvia UX-neuvoja",
+        "sidebar": "Viisi muotoilulinkkiä päivässä",
+        "codrops": "Verkkosuunnittelu ja luova koodaus",
+        "core77": "Teollinen muotoilu",
+        "abduzeedo": "Muotoilun inspiraatiota",
+        "yankoDesign": "Tuotemuotoilu",
+        "pRINT": "Graafinen suunnittelu ja visuaalinen kulttuuri",
+        "typewolf": "Fontit ja kirjasimet käytössä",
+        "aListApart": "Verkkosuunnittelua ja sisältöä silloin tällöin"
+      },
+      "culture": {
+        "atlasObscura": "Kummallisia paikkoja ja tarinoita",
+        "openCulture": "Vapaata kulttuuria ja sivistystä",
+        "variety": "Elokuva-, tv- ja musiikkiala",
+        "pitchfork": "Musiikkiuutiset",
+        "aBCCulture": "Viihdettä ja kulttuuria ABC:ltä"
+      },
+      "food": {
+        "bonAppTit": "Reseptejä ja ruokatarinoita",
+        "smittenKitchen": "Kotiruoka",
+        "budgetBytes": "Edullisia ja hyviä reseptejä",
+        "minimalistBaker": "Yksinkertaisia kasvipohjaisia reseptejä"
+      },
+      "comics": {
+        "xkcd": "Romantiikkaa, sarkasmia, matematiikkaa ja kieltä",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurdeja pikku sarjakuvia",
+        "existentialComics": "Filosofiavitsejä",
+        "pennyArcade": "Pelisarjakuvia",
+        "gunnerkriggCourt": "Pitkään jatkunut fantasiatarina",
+        "orderOfTheStick": "Fantasiasaaga tikkuhahmoilla"
+      }
+    }
+  },
+  "views": {
+    "all": "Kaikki julkaisut",
+    "today": "Tänään",
+    "yesterday": "Eilen"
+  },
+  "calm": {
+    "0": "Hengitä sisään. Hengitä ulos.",
+    "1": "Vuorovesi voi odottaa.",
+    "2": "Katsele hetki ulos ikkunasta.",
+    "3": "Käy jaloittelemassa.",
+    "4": "Internet on yhä täällä myöhemmin.",
+    "5": "Keitä ehkä kuppi teetä.",
+    "6": "Ei mitään jahdattavaa.",
+    "7": "Lepuuta silmiäsi.",
+    "8": "Juo lasillinen vettä.",
+    "9": "Tämä riittää nyt.",
+    "10": "Astu ulos.",
+    "11": "Rauhallisuus on ihan okei.",
+    "12": "Nosta jalat ylös.",
+    "13": "Hiljaisuuskin on hyvä.",
+    "14": "Anna ajatusten ajelehtia."
+  }
+}

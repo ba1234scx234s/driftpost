@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} bejegyzés olvasottnak jelölve",
+    "markedRead_other": "{{count}} bejegyzés olvasottnak jelölve",
+    "undo": "Visszavonás",
+    "newPosts_one": "{{count}} új bejegyzés",
+    "newPosts_other": "{{count}} új bejegyzés",
+    "allCaughtUp": "Mindent elolvastál",
+    "configure": "Beállítások",
+    "discover": "Felfedezés",
+    "allPosts": "Összes bejegyzés",
+    "goToAllPosts": "Driftpost, ugrás az összes bejegyzéshez",
+    "close": "Bezárás",
+    "followSite": "Oldal követése",
+    "importOpml": "OPML importálása",
+    "menu": "Menü",
+    "menuDescription": "A hírcsatornáid, a Felfedezés és a Beállítások",
+    "openMenu": "Menü megnyitása",
+    "updated": "Frissítve: {{time}}",
+    "markAllRead": "Mind olvasottnak jelölése",
+    "refreshFeeds": "Hírcsatornák frissítése",
+    "refresh": "Frissítés"
+  },
+  "sidebar": {
+    "feeds": "Hírcsatornák",
+    "allPosts": "Összes bejegyzés",
+    "yesterday": "Tegnap",
+    "today": "Ma",
+    "hideReadFeeds": "Olvasott hírcsatornák elrejtése",
+    "readFeeds_one": "{{count}} hírcsatorna elolvasva",
+    "readFeeds_other": "{{count}} hírcsatorna elolvasva",
+    "empty": "Adj hozzá egy oldalt fent, és kezdj olvasni.",
+    "refreshFailed": "Az utolsó frissítés nem sikerült",
+    "drag": {
+      "start": "Mozgatás: {{title}}",
+      "end": "Áthelyezve: {{title}}",
+      "cancel": "{{title}} a helyén marad"
+    }
+  },
+  "feedMenu": {
+    "options": "Beállítások: {{title}}",
+    "rename": "Átnevezés…",
+    "moveUp": "Feljebb",
+    "moveDown": "Lejjebb",
+    "unfollowMenu": "Követés megszüntetése…",
+    "cancel": "Mégse",
+    "unfollow": {
+      "title": "Megszünteted a követést: {{title}}?",
+      "description": "A bejegyzései törlődnek a Driftpostból. Később újra követheted.",
+      "done": "Követés megszüntetve: {{title}}",
+      "confirm": "Követés megszüntetése"
+    },
+    "renameDialog": {
+      "title": "Hírcsatorna átnevezése",
+      "description": "Csak a Driftpostban látható nevet módosítja. A frissítések megtartják a nevedet.",
+      "label": "Hírcsatorna neve",
+      "save": "Mentés"
+    }
+  },
+  "addFeed": {
+    "following": "Követed: {{title}}",
+    "show": "Megnyitás",
+    "error": "Nem sikerült követni az oldalt",
+    "placeholder": "Oldal vagy csatorna címe",
+    "follow": "Követés"
+  },
+  "welcome": {
+    "heading": "Üdv a Driftpostban",
+    "tagline": "Nyugodt olvasó blogokhoz és hírportálokhoz.",
+    "points": {
+      "noAccount": {
+        "title": "Nincs fiók, nincs bejelentkezés",
+        "text": "Nincs mire regisztrálni. Nyisd meg a Driftpostot, és kezdj olvasni."
+      },
+      "noServer": {
+        "title": "Semmi sincs szerveren tárolva",
+        "text": "A hírcsatornáid, az olvasási állapot és a beállításaid csak ebben a böngészőben maradnak. Senki más nem látja őket."
+      },
+      "noAds": {
+        "title": "Nincs reklám, nincs nyomkövetés",
+        "text": "Senki sem figyeli, mit olvasol, és az oldalon semmi sem próbál eladni neked valamit."
+      },
+      "noAlgorithm": {
+        "title": "Nincs algoritmus",
+        "text": "Csak az általad választott oldalak bejegyzései, a legfrissebbek elöl. Semmi sincs rangsorolva, kiemelve vagy reklámozva."
+      },
+      "noAi": {
+        "title": "Nincs rólad tanuló MI",
+        "text": "Nincsenek MI-ügynökök, és semmi sem tanul abból, amit olvasol, vagy épít rólad profilt."
+      },
+      "calm": {
+        "title": "Nyugodt olvasás",
+        "text": "Teljes cikkek letisztult olvasónézetben, és szűrők azokra a témákra és szavakra, amelyeket inkább kihagynál."
+      }
+    },
+    "discover": "Hírcsatornák felfedezése",
+    "importOpml": "OPML importálása",
+    "restoreBackup": "Driftpost-mentés visszaállítása",
+    "openMenu": "Vagy <menu>nyisd meg a menüt</menu>, és illeszd be bármelyik weboldal címét."
+  },
+  "discover": {
+    "intro": "Népszerű hírcsatornák az induláshoz. Kövess párat, aztán gyere vissza bármikor.",
+    "search": "Hírcsatornák keresése",
+    "categories": "Kategóriák",
+    "all": "Mind",
+    "noMatch": "Nincs találat erre: „{{query}}”. Bármelyik oldalt követheted: nyomd meg a + gombot a Driftpost logó mellett, és illeszd be a címét.",
+    "following": "Követed: {{title}}",
+    "show": "Megnyitás",
+    "alreadyFollow": "Már követed: {{title}}",
+    "followError": "Nem sikerült követni: {{title}}",
+    "showFeed": "Megnyitás: {{title}}",
+    "followFeed": "Követés: {{title}}",
+    "followingBtn": "Követed",
+    "follow": "Követés"
+  },
+  "kofi": {
+    "heading": "Tetszik a Driftpost?",
+    "body": "Ingyenes, reklám és nyomkövetés nélkül. Ha támogatnád, meghívhatsz egy jeges kávéra.",
+    "buttonAlt": "Támogass a Ko-fin"
+  },
+  "endCard": {
+    "heading": "Ez volt az utolsó bejegyzés",
+    "in": "itt: {{name}}",
+    "unreadHere_one": "{{count}} olvasatlan bejegyzés még feljebb van a listában.",
+    "unreadHere_other": "{{count}} olvasatlan bejegyzés még feljebb van a listában.",
+    "caughtUpHere": "Itt mindent elolvastál.",
+    "nextTitle": "Következő: {{title}} (→)",
+    "next": "Következő: {{title}}",
+    "back": "Vissza a listához"
+  },
+  "list": {
+    "empty": {
+      "today": "Ma még nincs semmi új. A mai bejegyzések szép lassan megérkeznek, ahogy a hírcsatornáid frissülnek.",
+      "yesterday": "Tegnapról nincs semmi.",
+      "default": "Még nincs itt semmi. Az új bejegyzések szép lassan megérkeznek, ahogy a hírcsatornáid frissülnek."
+    },
+    "previewLabel": "Egy bejegyzés előnézete a listáidban",
+    "unread": "Olvasatlan",
+    "caughtUp": "Mindent elolvastál.",
+    "sample": {
+      "title": "Amit az apály hátrahagyott",
+      "summary": "Nincs sietség, és semmivel sem kell lépést tartani. Főzz egy kávét, keress egy csendes helyet, és olvass a hullámok ütemében."
+    }
+  },
+  "reader": {
+    "article": "Cikk",
+    "backToList": "Vissza a listához",
+    "previous": "Előző cikk",
+    "next": "Következő cikk",
+    "openOriginal": "Eredeti megnyitása",
+    "close": "Cikk bezárása",
+    "closeTooltip": "Bezárás (Esc)",
+    "loadingFull": "A teljes cikk betöltése…",
+    "fullFailed": "Ez a hírcsatorna csak előnézetet oszt meg, és a teljes cikket nem sikerült betölteni.",
+    "readOnSite": "Olvasd el az oldalon",
+    "youtube": {
+      "watch": "Megnézem a YouTube-on"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}” már szerepel a szűrőidben",
+    "hiding": "Elrejtve azok a bejegyzések, amelyek címében szerepel: „{{word}}”",
+    "undo": "Visszavonás",
+    "toolbar": "Szűrő hozzáadása",
+    "add": "Hozzáadod szűrőként: „{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Címkék",
+    "topicDescription": "Téma, a címkék és a hivatkozás alapján megállapítva",
+    "hideOptions": "{{label}}: elrejtési lehetőségek",
+    "topic": "Téma",
+    "feedTag": "A hírcsatorna címkéje",
+    "hideTopic": "Minden {{label}} bejegyzés elrejtése",
+    "hideTag": "„{{label}}” címkéjű bejegyzések elrejtése",
+    "hidingTopic": "{{label}} bejegyzések elrejtve",
+    "changeAnytime": "Ezt bármikor módosíthatod a Beállítások → Szűrők alatt.",
+    "undo": "Visszavonás",
+    "alreadyHidden": "A „{{tag}}” címkéjű bejegyzések már el vannak rejtve",
+    "hidingTag": "„{{tag}}” címkéjű bejegyzések elrejtve"
+  },
+  "settings": {
+    "nav": "Beállítások",
+    "preview": "Előnézet",
+    "custom": "Egyéni",
+    "appearance": {
+      "title": "Megjelenés",
+      "theme": "Téma",
+      "light": "Világos",
+      "dark": "Sötét",
+      "system": "Rendszer",
+      "textSize": {
+        "label": "Szövegméret",
+        "hint": "A Driftpost minden szövegére vonatkozik."
+      }
+    },
+    "articleList": {
+      "title": "Cikklista",
+      "hideRead": {
+        "label": "Olvasott bejegyzések elrejtése",
+        "hint": "A megnyitott bejegyzések addig látszanak, amíg másik listára nem váltasz."
+      },
+      "readOnScroll": {
+        "label": "Olvasottnak jelölés görgetéskor",
+        "hint": "Az olvasatlan bejegyzések olvasottnak számítanak, amint kigörgetsz mellettük."
+      },
+      "colorDots": {
+        "label": "Olvasatlan pontok színezése",
+        "hint": "Az olvasatlan bejegyzések melletti pont a hírcsatorna ikonjának fő színét veszi fel."
+      },
+      "descriptions": {
+        "label": "Leírások megjelenítése",
+        "hint": "A listákban az egyes címek alatti rövid szöveg."
+      },
+      "thumbnails": "Bélyegképek"
+    },
+    "reading": {
+      "title": "Olvasás",
+      "openInApp": "Cikkek megnyitása az appban",
+      "hideSidebar": {
+        "label": "Oldalsáv elrejtése olvasás közben",
+        "hint": "Megnyitott cikknél a lista és a cikk a teljes képernyőt kapja. A hírcsatornáid a menüben vannak."
+      },
+      "loadPictures": {
+        "label": "Képek betöltése",
+        "hint": "A cikkekben lévő képek a közzétevő oldalakról töltődnek be, így ezek az oldalak látják az IP-címedet."
+      },
+      "lineHeight": {
+        "label": "Sormagasság",
+        "hint": "A cikk szövegének sorközei.",
+        "custom": "Egyéni sormagasság"
+      },
+      "previewLabel": "Egy cikk szövegének előnézete",
+      "sample": "Késő délután lassan húzódik vissza az apály, simán és sötéten hagyva a homokot. A sirályok sietség nélkül sétálnak a víz szélén, és a fény fehérből aranyba fordul. Itt nincs mit utolérni, csak a következő hullám van, aztán az azutáni."
+    },
+    "filters": {
+      "title": "Szűrők",
+      "description": "Az elrejtett bejegyzések egyik listában sem jelennek meg, és nem számítanak olvasatlannak.",
+      "topics": {
+        "label": "Témák",
+        "hint": "A hírcsatornák által a bejegyzésekhez adott címkék és a hivatkozásban lévő szavak alapján megállapítva, például /sport/. Az ilyen jelek nélküli bejegyzések még nincsenek besorolva.",
+        "group": "Elrejtendő témák",
+        "hide": "Elrejtés: {{topic}}"
+      },
+      "tags": {
+        "label": "Címkék",
+        "hint": "A hírcsatornától ilyen címkét kapott bejegyzések el vannak rejtve. Továbbiakat úgy adhatsz hozzá, hogy egy cikken rákattintasz egy címkére.",
+        "list": "Elrejtett címkék",
+        "show": "Újra megjelenítem a(z) {{tag}} címkéjű bejegyzéseket"
+      },
+      "words": {
+        "label": "Szavak a címben",
+        "hint": "Csak egész szavak, a kis- és nagybetű nem számít.",
+        "placeholder": "Szó, pl. kripto",
+        "inputLabel": "Kiszűrendő kulcsszó",
+        "add": "Hozzáadás",
+        "exists": "„{{word}}” már szerepel a szűrőidben.",
+        "list": "Szűrt szavak",
+        "remove": "Eltávolítás: {{word}}",
+        "none": "Még nincsenek szűrők."
+      }
+    },
+    "importExport": {
+      "title": "Hírcsatornák importálása és exportálása",
+      "description": "Vidd át a feliratkozásaidat a Driftpost és más hírolvasók között egy OPML-fájllal. Csak a hírcsatornák jönnek át, a bejegyzések és a beállítások nem."
+    },
+    "backup": {
+      "title": "Mentés és visszaállítás",
+      "description": "Minden egyetlen fájlban: a hírcsatornáid, minden bejegyzés az olvasási állapotával, a beállításaid és a szűrőid. A Driftpost az adataidat csak ebben a böngészőben tárolja, ezért a mentés a módja annak, hogy áthelyezd vagy biztonságban tartsd őket.",
+      "reminder": {
+        "label": "Emlékeztessen a mentésre",
+        "hint": "A Driftpost 30 naponta megkér, hogy tölts le egy mentést."
+      }
+    },
+    "privacy": {
+      "title": "Adatvédelem",
+      "note": "Nincsenek fiókok, reklámok vagy nyomkövetés. A hírcsatornáid, a bejegyzések, az olvasási állapot és a beállításaid csak ebben a böngészőben vannak tárolva, és senki más nem látja őket.",
+      "link": "Az adatvédelem részletei"
+    },
+    "faq": {
+      "title": "GYIK",
+      "description": "Hol vannak a hírcsatornáid, mi történik, ha törlöd a böngészési adataidat, hogyan telepítheted a Driftpostot appként, és még sok más.",
+      "link": "GYIK elolvasása"
+    },
+    "about": {
+      "title": "Névjegy",
+      "intro": "Driftpost {{version}}. Ingyenes és nyílt forráskódú, MIT-licenc alatt. <repo>GitHub</repo>",
+      "contact": "Kérdéseiddel vagy visszajelzéseddel írj a <mail>driftpost_app@pm.me</mail> címre, vagy <issues>nyiss egy hibajegyet</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Betűtípus",
+    "hint": "A Google Fonts betűtípusok a Google-tól töltődnek be, amely így látja az IP-címedet. A beépített betűtípusok nem lépnek kapcsolatba senkivel.",
+    "builtIn": "Beépített",
+    "anotherGoogleFont": "Másik Google-betűtípus…",
+    "placeholder": "Betűtípus, pl. Lora",
+    "familyLabel": "Google Fonts betűcsalád neve",
+    "useFont": "Betűtípus használata",
+    "cancel": "Mégse",
+    "try": "Próbáld ki:",
+    "browse": "vagy böngéssz a <site>fonts.google.com</site> oldalon",
+    "toast": {
+      "set": "Betűtípus beállítva: {{font}}",
+      "notFound": "Nem található „{{font}}” a Google Fonts-on. Ellenőrizd a helyesírást a fonts.google.com oldalon."
+    }
+  },
+  "backup": {
+    "download": "Mentés letöltése",
+    "restore": "Visszaállítás mentésből",
+    "lastBackup": "Utolsó mentés: <time>{{when}}</time>",
+    "lastBackupNever": "Utolsó mentés: soha",
+    "toast": {
+      "downloaded": "Mentés letöltve",
+      "downloadFailed": "Nem sikerült elkészíteni a mentést",
+      "readFailed": "Nem sikerült beolvasni a fájlt",
+      "restored": "Mentés visszaállítva",
+      "restoreFailed": "Nem sikerült visszaállítani a mentést. Semmi sem változott."
+    },
+    "confirm": {
+      "title": "Mindent lecserélsz erre a mentésre?",
+      "description": "{{summary}}. A böngészőben lévő jelenlegi hírcsatornáidat, bejegyzéseidet, olvasási állapotodat és beállításaidat a mentésé váltja fel. Ha meg szeretnéd őrizni őket, előbb tölts le egy mentést.",
+      "cancel": "Mégse",
+      "action": "Lecserélés és visszaállítás"
+    }
+  },
+  "opml": {
+    "import": "OPML importálása",
+    "export": "OPML exportálása",
+    "toast": {
+      "noFeeds": "Még egy hírcsatornát sem követsz",
+      "exported_one": "{{count}} hírcsatorna exportálva",
+      "exported_other": "{{count}} hírcsatorna exportálva",
+      "tooLarge": "Ez a fájl túl nagy ahhoz, hogy OPML-fájl legyen",
+      "reading": "Feliratkozások beolvasása…",
+      "fetching": "Hírcsatornák lekérése… {{done}} / {{total}}",
+      "failed": "Az importálás nem sikerült"
+    },
+    "summary": {
+      "allFollowed": "A fájlban lévő összes hírcsatornát már követed",
+      "nothing": "Nincs mit importálni",
+      "imported_one": "{{count}} hírcsatorna importálva",
+      "imported_other": "{{count}} hírcsatorna importálva",
+      "alreadyFollowed": "{{count}} már követve",
+      "failed": "{{count}} most nem tölthető be"
+    },
+    "duplicateNote": "Kihagyva, már követed: {{shown}}",
+    "duplicateNoteMore": "Kihagyva, már követed: {{shown}} és még {{count}}"
+  },
+  "deleteData": {
+    "button": "Minden adat törlése",
+    "summary": "Eltávolítja a hírcsatornáidat, bejegyzéseidet, olvasási állapotodat, beállításaidat és szűrőidet ebből a böngészőből.",
+    "toast": {
+      "failed": "Nem sikerült mindent törölni",
+      "failedHint": "Zárd be a többi Driftpost-lapot, és próbáld újra."
+    },
+    "confirm": {
+      "title": "Törlöd az összes adatot?",
+      "description": "A Driftpost mindent töröl, amit ebben a böngészőben tárol: a hírcsatornáidat, bejegyzéseidet, olvasási állapotodat, beállításaidat és szűrőidet. Ez nem vonható vissza, ezért tölts le előbb egy mentést, ha esetleg vissza szeretnéd kapni őket.",
+      "cancel": "Mégse",
+      "action": "Minden törlése"
+    }
+  },
+  "backupReminder": {
+    "title": "Ideje mentést készíteni",
+    "descriptionSince_one": "Az utolsó mentésed {{count}} napja volt. Töltsd le a hírcsatornáidat, az olvasási állapotot és a beállításaidat egyetlen fájlban, arra az esetre, ha a böngésző adatai törlődnének.",
+    "descriptionSince_other": "Az utolsó mentésed {{count}} napja volt. Töltsd le a hírcsatornáidat, az olvasási állapotot és a beállításaidat egyetlen fájlban, arra az esetre, ha a böngésző adatai törlődnének.",
+    "descriptionFirst": "A Driftpost mindent csak ebben a böngészőben tárol. Töltsd le a hírcsatornáidat, az olvasási állapotot és a beállításaidat egyetlen fájlban, arra az esetre, ha az adatai törlődnének.",
+    "download": "Letöltés",
+    "later": "Később"
+  },
+  "errors": {
+    "offline": "Úgy tűnik, nem vagy online",
+    "requestFailed": "A kérés nem sikerült ({{status}})",
+    "notFound": "Nincs semmi ezen a címen. Ellenőrizd, hogy helyes-e ({{status}})",
+    "noSuchSite": "Nem található oldal ezen a címen. Ellenőrizd, hogy helyes-e",
+    "siteBlocked": "Ez az oldal blokkolja a hírolvasókat, például a Driftpostot, ezért itt nem olvasható ({{status}})",
+    "siteBusy": "Az oldal túl sok kérést utasít vissza. Próbáld újra később ({{status}})",
+    "siteDown": "Az oldal jelenleg nem működik megfelelően. Próbáld újra később ({{status}})",
+    "siteError": "Az oldal hibával válaszolt ({{status}})",
+    "enterAddress": "Add meg egy weboldal vagy hírcsatorna címét",
+    "badAddress": "Ez nem úgy néz ki, mint egy webcím",
+    "noFeedFound": "Nem található hírcsatorna ezen az oldalon",
+    "alreadyFollowing": "Már követed: {{title}}",
+    "feedNeedsName": "Adj nevet a hírcsatornának",
+    "noFeedsInFile": "Nem található hírcsatorna a fájlban",
+    "refreshFailed": "A frissítés nem sikerült",
+    "loadFailed": "Nem sikerült betölteni ezt a hírcsatornát",
+    "notAFeed": "Ez nem úgy néz ki, mint egy hírcsatorna",
+    "notABackup": "Ez a fájl nem Driftpost-mentés",
+    "backupNewer": "Ez a mentés a Driftpost egy újabb verziójából származik. Töltsd újra az oldalt, és próbáld meg még egyszer.",
+    "backupFeedsDamaged": "A mentésben lévő hírcsatornák sérültek",
+    "backupPostsDamaged": "A mentésben lévő bejegyzések sérültek",
+    "notOpml": "Ez a fájl nem érvényes OPML-fájl",
+    "opmlEmpty": "Ebben az OPML-fájlban nincsenek feliratkozások"
+  },
+  "time": {
+    "nowShort": "most",
+    "justNow": "épp most",
+    "minutesShort_one": "{{count}} p",
+    "minutesShort_other": "{{count}} p",
+    "hoursShort_one": "{{count}} ó",
+    "hoursShort_other": "{{count}} ó",
+    "daysShort_one": "{{count}} n",
+    "daysShort_other": "{{count}} n",
+    "today": "ma",
+    "daysAgo_one": "{{count}} napja",
+    "daysAgo_other": "{{count}} napja"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politika",
+    "business": "Gazdaság",
+    "entertainment": "Szórakozás",
+    "technology": "Technológia",
+    "science": "Tudomány és egészség"
+  },
+  "sizes": {
+    "s": "Kicsi",
+    "m": "Alapértelmezett",
+    "l": "Nagy",
+    "xl": "Extra nagy",
+    "xxl": "Extra-extra nagy",
+    "xxxl": "Legnagyobb"
+  },
+  "lineHeights": {
+    "compact": "Tömör",
+    "default": "Alapértelmezett",
+    "relaxed": "Laza"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Kép",
+      "hint": "A bejegyzés képe, ha van; egyébként a hírcsatorna ikonja."
+    },
+    "icon": {
+      "label": "Hírcsatorna ikonja",
+      "hint": "A hírcsatorna ikonja a saját színével jelölt csempén, minden bejegyzésnél."
+    },
+    "none": {
+      "label": "Nincs",
+      "hint": "Csak a szöveg: a címek a teljes szélességet kapják."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "Az appban",
+      "hint": "A cikk szövege a Driftpost saját elrendezésében."
+    },
+    "tab": {
+      "label": "Új lapon",
+      "hint": "A cikk weboldala egy új böngészőlapon."
+    }
+  },
+  "fonts": {
+    "system": "Rendszer",
+    "serif": "Talpas",
+    "mono": "Egyenközű"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Hírek",
+      "tech": "Technológia",
+      "security": "Biztonság",
+      "programming": "Programozás",
+      "ai": "MI",
+      "science": "Tudomány",
+      "business": "Gazdaság",
+      "sport": "Sport",
+      "gaming": "Játékok",
+      "design": "Dizájn",
+      "culture": "Kultúra",
+      "food": "Étel",
+      "comics": "Képregények"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "A BBC kiemelt hírei",
+        "bBCNewsWorld": "Világhírek a BBC-től",
+        "theGuardianWorld": "Világhírek a The Guardiantől",
+        "aBCTopStories": "Az ausztrál ABC kiemelt hírei",
+        "aBCWorld": "Világhírek az ABC-től",
+        "theConversationAU": "Ausztrál egyetemi oktatók magyarázzák a híreket, a saját szavaikkal",
+        "theConversationUK": "Brit egyetemi oktatók magyarázzák a híreket, a saját szavaikkal",
+        "theConversationUS": "Amerikai egyetemi oktatók magyarázzák a híreket, a saját szavaikkal",
+        "nPRNews": "Amerikai közszolgálati rádió hírei",
+        "theNewYorkTimes": "A nyitóoldal cikkei",
+        "nYTWorld": "Világhírek a Timestól",
+        "washingtonPostWorld": "Világhírek a Posttól",
+        "axios": "Rövid összefoglalók a nap híreiről",
+        "proPublica": "Oknyomozó újságírás",
+        "theAtlantic": "Eszmék, politika és kultúra",
+        "theNewYorker": "Riportok, esszék és szépirodalom",
+        "vox": "Megmagyarázott hírek",
+        "deutscheWelle": "Németország nemzetközi műsorszolgáltatója",
+        "leMonde": "Francia hírek, franciául",
+        "timesOfIndia": "India kiemelt hírei"
+      },
+      "tech": {
+        "theVerge": "Technológia, tudomány és kultúra",
+        "arsTechnica": "Alapos technológiai hírek",
+        "techCrunch": "Startupok és technológiai üzlet",
+        "wired": "Hogyan változtatja meg a technológia a világot",
+        "techmeme": "A nap legfontosabb technológiai történetei",
+        "404Media": "Független technológiai újságírás",
+        "mITTechnologyReview": "Feltörekvő technológiák",
+        "daringFireball": "Apple- és technológiai kommentárok",
+        "engadget": "Kütyük és fogyasztói technológia",
+        "9to5Mac": "Apple-hírek",
+        "9to5Google": "Google- és Android-hírek",
+        "macRumors": "Mac- és iPhone-hírek és pletykák",
+        "lifehacker": "Tippek a teendők elintézéséhez",
+        "hackerNews": "A Hacker News olvasói által felszavazott linkek",
+        "slashdot": "Hírek a lelkes technológiarajongóknak",
+        "productHunt": "Új termékek, minden nap"
+      },
+      "security": {
+        "krebsOnSecurity": "Nyomozások a kiberbűnözésről",
+        "schneierOnSecurity": "Esszék a biztonságról és az adatvédelemről",
+        "theHackerNews": "Kiberbiztonsági hírek",
+        "darkReading": "Biztonság szakembereknek"
+      },
+      "programming": {
+        "theGitHubBlog": "Hírek a GitHubtól",
+        "thePragmaticEngineer": "Szoftverfejlesztés és technológiai karrier",
+        "martinFowler": "Szoftvertervezés és architektúra",
+        "simonWillison": "Python, adatok és MI-eszközök",
+        "codingHorror": "Programozás és emberek",
+        "smashingMagazine": "Webdizájn és webfejlesztés",
+        "cSSTricks": "Front-end tippek és trükkök",
+        "realPython": "Python-oktatóanyagok",
+        "dEVCommunity": "Fejlesztők bejegyzései",
+        "theCloudflareBlog": "Hálózatok, biztonság és a web",
+        "kubernetes": "Hírek a Kubernetes projektből"
+      },
+      "ai": {
+        "openAINews": "Bejelentések az OpenAI-tól",
+        "googleDeepMind": "Kutatások a Google DeepMindtól",
+        "huggingFaceBlog": "Nyílt modellek és eszközök",
+        "oneUsefulThing": "Ethan Mollick az MI használatáról",
+        "importAI": "Heti MI-kutatási hírlevél"
+      },
+      "science": {
+        "nASA": "Hírek a NASA-tól",
+        "nature": "Kutatások és hírek a Nature-től",
+        "scientificAmerican": "Tudomány mindenkinek",
+        "scienceDaily": "A legfrissebb kutatási hírek",
+        "newScientist": "Tudományos és technológiai hírek",
+        "scienceNews": "Független tudományos újságírás",
+        "physOrg": "Fizika, világűr és más",
+        "nautilus": "Tudomány, a kultúrához kapcsolva",
+        "pewResearchCenter": "Adatok a társadalomról és a trendekről"
+      },
+      "business": {
+        "wSJMarkets": "Piaci hírek a Journaltól",
+        "theEconomistWorldThisWeek": "A hét hírei dióhéjban",
+        "theEconomistFinance": "Pénzügyek és közgazdaságtan",
+        "financialTimes": "Nemzetközi gazdasági hírek",
+        "cNBC": "Kiemelt hírek és elemzések",
+        "fastCompany": "Üzlet, dizájn és innováció",
+        "fortune": "Gazdasági hírek",
+        "sethSBlog": "Rövid napi bejegyzések a marketingről és a munkáról",
+        "aBCBusiness": "Gazdasági hírek az ABC-től"
+      },
+      "sport": {
+        "bBCSport": "Sport a BBC-től",
+        "theGuardianFootball": "Futballhírek és beszámolók",
+        "theAthletic": "Sportújságírás",
+        "formula1": "A legfrissebb F1-hírek",
+        "yahooSports": "Sportfőcímek",
+        "aBCSport": "Sport az ABC-től"
+      },
+      "gaming": {
+        "polygon": "Játékok és szórakozás",
+        "pCGamer": "PC-s játékhírek",
+        "iGN": "Játékhírek és értékelések",
+        "rockPaperShotgun": "PC-s játékok",
+        "eurogamer": "Játékhírek és értékelések"
+      },
+      "design": {
+        "designMilk": "Modern dizájn",
+        "colossal": "Művészet és vizuális kultúra",
+        "itSNiceThat": "Kreatív munkák",
+        "uXCollective": "UX-dizájnírások",
+        "dezeen": "Építészet, belsőépítészet és dizájn",
+        "designboom": "Építészet, dizájn és művészet",
+        "creativeBloq": "Művészet, dizájn és kreatív eszközök",
+        "creativeBoom": "Grafikai tervezés, illusztráció és kreatív karrier",
+        "nielsenNormanGroup": "Kutatásalapú UX-tanácsok",
+        "sidebar": "Öt dizájnlink naponta",
+        "codrops": "Webdizájn és kreatív kódolás",
+        "core77": "Ipari formatervezés",
+        "abduzeedo": "Dizájninspiráció",
+        "yankoDesign": "Terméktervezés",
+        "pRINT": "Grafikai tervezés és vizuális kultúra",
+        "typewolf": "Betűtípusok és tipográfia a gyakorlatban",
+        "aListApart": "Webdizájn és tartalom, néha-néha"
+      },
+      "culture": {
+        "atlasObscura": "Különleges helyek és történetek",
+        "openCulture": "Ingyenes kultúra és oktatás",
+        "variety": "Film-, tévé- és zeneipar",
+        "pitchfork": "Zenei hírek",
+        "aBCCulture": "Szórakozás és kultúra az ABC-től"
+      },
+      "food": {
+        "bonAppTit": "Receptek és ételtörténetek",
+        "smittenKitchen": "Házi főzés",
+        "budgetBytes": "Olcsó, finom receptek",
+        "minimalistBaker": "Egyszerű növényi alapú receptek"
+      },
+      "comics": {
+        "xkcd": "Romantika, szarkazmus, matematika és nyelv",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Abszurd kis képregények",
+        "existentialComics": "Filozófiai viccek",
+        "pennyArcade": "Játékos képregények",
+        "gunnerkriggCourt": "Régóta futó fantasysztori",
+        "orderOfTheStick": "Fantasy pálcikaemberes saga"
+      }
+    }
+  },
+  "views": {
+    "all": "Összes bejegyzés",
+    "today": "Ma",
+    "yesterday": "Tegnap"
+  },
+  "calm": {
+    "0": "Lélegezz be. Lélegezz ki.",
+    "1": "Az apály várhat.",
+    "2": "Ideje kinézni az ablakon.",
+    "3": "Menj, mozgasd át a lábad.",
+    "4": "Az internet később is itt lesz.",
+    "5": "Főzz egy teát.",
+    "6": "Nincs mit hajszolni.",
+    "7": "Pihentesd a szemed.",
+    "8": "Igyál egy pohár vizet.",
+    "9": "Mára elég.",
+    "10": "Lépj ki a szabadba.",
+    "11": "A nyugalom rendben van.",
+    "12": "Tedd fel a lábad.",
+    "13": "A csend is jó.",
+    "14": "Hagyd, hadd sodródjanak a gondolataid."
+  }
+}

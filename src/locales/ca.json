@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} publicació marcada com a llegida",
+    "markedRead_other": "{{count}} publicacions marcades com a llegides",
+    "undo": "Desfés",
+    "newPosts_one": "{{count}} publicació nova",
+    "newPosts_other": "{{count}} publicacions noves",
+    "allCaughtUp": "Ja estàs al dia",
+    "configure": "Configuració",
+    "discover": "Descobreix",
+    "allPosts": "Totes les publicacions",
+    "goToAllPosts": "Driftpost, ves a Totes les publicacions",
+    "close": "Tanca",
+    "followSite": "Segueix un lloc web",
+    "importOpml": "Importa OPML",
+    "menu": "Menú",
+    "menuDescription": "Els teus canals, Descobreix i Configuració",
+    "openMenu": "Obre el menú",
+    "updated": "Actualitzat {{time}}",
+    "markAllRead": "Marca-ho tot com a llegit",
+    "refreshFeeds": "Actualitza els canals",
+    "refresh": "Actualitza"
+  },
+  "sidebar": {
+    "feeds": "Canals",
+    "allPosts": "Totes les publicacions",
+    "yesterday": "Ahir",
+    "today": "Avui",
+    "hideReadFeeds": "Amaga els canals llegits",
+    "readFeeds_one": "{{count}} canal llegit",
+    "readFeeds_other": "{{count}} canals llegits",
+    "empty": "Afegeix un lloc web a dalt per començar a llegir.",
+    "refreshFailed": "L'última actualització ha fallat",
+    "drag": {
+      "start": "Es mou {{title}}",
+      "end": "S'ha mogut {{title}}",
+      "cancel": "{{title}} es queda on era"
+    }
+  },
+  "feedMenu": {
+    "options": "Opcions: {{title}}",
+    "rename": "Canvia el nom…",
+    "moveUp": "Mou amunt",
+    "moveDown": "Mou avall",
+    "unfollowMenu": "Deixa de seguir…",
+    "cancel": "Cancel·la",
+    "unfollow": {
+      "title": "Vols deixar de seguir {{title}}?",
+      "description": "Les seves publicacions s'eliminen de Driftpost. El pots tornar a seguir més endavant.",
+      "done": "Has deixat de seguir {{title}}",
+      "confirm": "Deixa de seguir"
+    },
+    "renameDialog": {
+      "title": "Canvia el nom del canal",
+      "description": "Només canvia el nom a Driftpost. Les actualitzacions mantenen el teu nom.",
+      "label": "Nom del canal",
+      "save": "Desa"
+    }
+  },
+  "addFeed": {
+    "following": "Ara segueixes {{title}}",
+    "show": "Mostra",
+    "error": "No s'ha pogut seguir aquest lloc web",
+    "placeholder": "Adreça del web o del canal",
+    "follow": "Segueix"
+  },
+  "welcome": {
+    "heading": "Et donem la benvinguda a Driftpost",
+    "tagline": "Un lector tranquil per a blogs i webs de notícies.",
+    "points": {
+      "noAccount": {
+        "title": "Sense compte ni inici de sessió",
+        "text": "No t'has de registrar enlloc. Obre Driftpost i comença a llegir."
+      },
+      "noServer": {
+        "title": "Res desat en cap servidor",
+        "text": "Els teus canals, l'estat de lectura i la configuració només es queden en aquest navegador. Ningú més no els pot veure."
+      },
+      "noAds": {
+        "title": "Sense anuncis ni seguiment",
+        "text": "Ningú no vigila què llegeixes, i res de la pàgina no et vol vendre res."
+      },
+      "noAlgorithm": {
+        "title": "Sense algorisme",
+        "text": "Només les publicacions dels llocs web que tries, les més noves primer. Res no es classifica, s'impulsa ni es promociona."
+      },
+      "noAi": {
+        "title": "Cap IA que aprengui de tu",
+        "text": "Cap agent d'IA, i res que aprengui del que llegeixes o que creï un perfil teu."
+      },
+      "calm": {
+        "title": "Lectura tranquil·la",
+        "text": "Articles complets en un lector net, i filtres per als temes i les paraules que prefereixes evitar."
+      }
+    },
+    "discover": "Descobreix canals per seguir",
+    "importOpml": "Importa OPML",
+    "restoreBackup": "Restaura una còpia de seguretat de Driftpost",
+    "openMenu": "O bé <menu>obre el menú</menu> i enganxa l'adreça de qualsevol lloc web."
+  },
+  "discover": {
+    "intro": "Canals populars per començar. Segueix-ne uns quants i torna quan vulguis.",
+    "search": "Cerca canals",
+    "categories": "Categories",
+    "all": "Tot",
+    "noMatch": "Cap canal coincideix amb «{{query}}». Igualment pots seguir qualsevol lloc web: prem + al costat del logotip de Driftpost i enganxa'n l'adreça.",
+    "following": "Ara segueixes {{title}}",
+    "show": "Mostra",
+    "alreadyFollow": "Ja segueixes {{title}}",
+    "followError": "No s'ha pogut seguir {{title}}",
+    "showFeed": "Mostra {{title}}",
+    "followFeed": "Segueix {{title}}",
+    "followingBtn": "Seguint",
+    "follow": "Segueix"
+  },
+  "kofi": {
+    "heading": "T'agrada Driftpost?",
+    "body": "És gratuït, sense anuncis ni seguiment. Si li vols donar suport, em pots convidar a un cafè amb gel.",
+    "buttonAlt": "Dona'm suport a Ko-fi"
+  },
+  "endCard": {
+    "heading": "Aquesta era l'última publicació",
+    "in": "a {{name}}",
+    "unreadHere_one": "Encara hi ha {{count}} publicació sense llegir més amunt de la llista.",
+    "unreadHere_other": "Encara hi ha {{count}} publicacions sense llegir més amunt de la llista.",
+    "caughtUpHere": "Aquí ja estàs al dia.",
+    "nextTitle": "Següent: {{title}} (→)",
+    "next": "Següent: {{title}}",
+    "back": "Torna a la llista"
+  },
+  "list": {
+    "empty": {
+      "today": "Avui encara no hi ha res de nou. Les publicacions d'avui van arribant a mesura que s'actualitzen els canals.",
+      "yesterday": "No hi ha res d'ahir.",
+      "default": "Encara no hi ha res aquí. Les publicacions noves van arribant a mesura que s'actualitzen els canals."
+    },
+    "previewLabel": "Previsualització d'una publicació a les llistes",
+    "unread": "Sense llegir",
+    "caughtUp": "Ja estàs al dia.",
+    "sample": {
+      "title": "El que la marea va deixar",
+      "summary": "Sense presses i sense res a perseguir. Fes-te un cafè, troba un racó tranquil i llegeix al ritme de les onades."
+    }
+  },
+  "reader": {
+    "article": "Article",
+    "backToList": "Torna a la llista",
+    "previous": "Article anterior",
+    "next": "Article següent",
+    "openOriginal": "Obre l'original",
+    "close": "Tanca l'article",
+    "closeTooltip": "Tanca (Esc)",
+    "loadingFull": "S'està carregant l'article complet…",
+    "fullFailed": "Aquest canal només comparteix una previsualització, i no s'ha pogut carregar l'article complet.",
+    "readOnSite": "Llegeix-lo al lloc web",
+    "youtube": {
+      "watch": "Mira-ho a YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "«{{word}}» ja és als teus filtres",
+    "hiding": "S'amaguen les publicacions amb «{{word}}» al títol",
+    "undo": "Desfés",
+    "toolbar": "Afegeix un filtre",
+    "add": "Vols afegir el filtre «{{word}}»?"
+  },
+  "postTags": {
+    "tags": "Etiquetes",
+    "topicDescription": "Tema, deduït de les etiquetes i de l'enllaç",
+    "hideOptions": "{{label}}: opcions per amagar",
+    "topic": "Tema",
+    "feedTag": "Etiqueta del canal",
+    "hideTopic": "Amaga totes les publicacions del tema {{label}}",
+    "hideTag": "Amaga les publicacions amb l'etiqueta «{{label}}»",
+    "hidingTopic": "S'amaguen les publicacions del tema {{label}}",
+    "changeAnytime": "Pots canviar-ho quan vulguis a Configuració → Filtres.",
+    "undo": "Desfés",
+    "alreadyHidden": "Les publicacions amb l'etiqueta «{{tag}}» ja estan amagades",
+    "hidingTag": "S'amaguen les publicacions amb l'etiqueta «{{tag}}»"
+  },
+  "settings": {
+    "nav": "Configuració",
+    "preview": "Previsualització",
+    "custom": "Personalitzat",
+    "appearance": {
+      "title": "Aparença",
+      "theme": "Tema",
+      "light": "Clar",
+      "dark": "Fosc",
+      "system": "Sistema",
+      "textSize": {
+        "label": "Mida del text",
+        "hint": "Per a tot el text de Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Llista d'articles",
+      "hideRead": {
+        "label": "Amaga les publicacions llegides",
+        "hint": "Les publicacions que obres es continuen veient fins que canvies a una altra llista."
+      },
+      "readOnScroll": {
+        "label": "Marca com a llegit en desplaçar-te",
+        "hint": "Les publicacions sense llegir compten com a llegides quan surten de la vista per dalt."
+      },
+      "colorDots": {
+        "label": "Punts de no llegit en color",
+        "hint": "El punt al costat de les publicacions sense llegir agafa el color principal de la icona del canal."
+      },
+      "descriptions": {
+        "label": "Mostra les descripcions",
+        "hint": "El text curt sota cada títol a les llistes."
+      },
+      "thumbnails": "Miniatures"
+    },
+    "reading": {
+      "title": "Lectura",
+      "openInApp": "Obre els articles a l'aplicació",
+      "hideSidebar": {
+        "label": "Amaga la barra lateral mentre llegeixes",
+        "hint": "Amb un article obert, la llista i l'article ocupen tota la pantalla. Els teus canals són al menú."
+      },
+      "loadPictures": {
+        "label": "Carrega les imatges",
+        "hint": "Les imatges dels articles es carreguen des dels llocs web que les publiquen, i aquests llocs veuen la teva adreça IP."
+      },
+      "lineHeight": {
+        "label": "Interlineat",
+        "hint": "L'espai entre les línies del text d'un article.",
+        "custom": "Interlineat personalitzat"
+      },
+      "previewLabel": "Previsualització del text d'un article",
+      "sample": "La marea baixa a poc a poc al final de la tarda i deixa la sorra llisa i fosca. Les gavines caminen vora l'aigua sense cap pressa, i la llum passa de blanca a daurada. Aquí no hi ha res a posar al dia, només la propera onada, i la següent."
+    },
+    "filters": {
+      "title": "Filtres",
+      "description": "Les publicacions amagades no surten a cap llista i no compten com a no llegides.",
+      "topics": {
+        "label": "Temes",
+        "hint": "Es dedueixen de les etiquetes que els canals posen a les publicacions i de les paraules de l'enllaç, com ara /sport/. Les publicacions sense aquestes pistes encara no es classifiquen.",
+        "group": "Temes per amagar",
+        "hide": "Amaga {{topic}}"
+      },
+      "tags": {
+        "label": "Etiquetes",
+        "hint": "S'amaguen les publicacions que tenen aquestes etiquetes del canal. Per afegir-ne més, fes clic a una etiqueta d'un article.",
+        "list": "Etiquetes amagades",
+        "show": "Torna a mostrar les publicacions amb l'etiqueta {{tag}}"
+      },
+      "words": {
+        "label": "Paraules al títol",
+        "hint": "Només paraules senceres; no importa si són majúscules o minúscules.",
+        "placeholder": "Afegeix una paraula, p. ex. cripto",
+        "inputLabel": "Paraula clau per filtrar",
+        "add": "Afegeix",
+        "exists": "«{{word}}» ja és als teus filtres.",
+        "list": "Paraules filtrades",
+        "remove": "Elimina {{word}}",
+        "none": "Encara no hi ha filtres."
+      }
+    },
+    "importExport": {
+      "title": "Importa i exporta canals",
+      "description": "Mou les teves subscripcions entre Driftpost i altres lectors de canals amb un fitxer OPML. Només s'hi inclouen els canals, no les publicacions ni la configuració."
+    },
+    "backup": {
+      "title": "Còpia de seguretat i restauració",
+      "description": "Tot en un sol fitxer: els teus canals, cada publicació amb el seu estat de lectura, la configuració i els filtres. Driftpost només guarda les teves dades en aquest navegador, així que una còpia de seguretat és la manera de moure-les o de tenir-les a recer.",
+      "reminder": {
+        "label": "Recorda'm de fer una còpia de seguretat",
+        "hint": "Cada 30 dies, Driftpost et demana que baixis una còpia de seguretat."
+      }
+    },
+    "privacy": {
+      "title": "Privadesa",
+      "note": "No hi ha comptes, anuncis ni seguiment. Els teus canals, publicacions, estat de lectura i configuració només es desen en aquest navegador, i ningú més no els pot veure.",
+      "link": "Detalls de privadesa"
+    },
+    "faq": {
+      "title": "PMF",
+      "description": "On es guarden els teus canals, què passa si esborres les dades de navegació, com instal·lar Driftpost com a aplicació, i més.",
+      "link": "Llegeix les PMF"
+    },
+    "about": {
+      "title": "Quant a",
+      "intro": "Driftpost {{version}}. Gratuït i de codi obert amb llicència MIT. <repo>GitHub</repo>",
+      "contact": "Per a preguntes o comentaris, escriu a <mail>driftpost_app@pm.me</mail> o <issues>informa d'un problema</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Tipus de lletra",
+    "hint": "Les Google Fonts es carreguen des de Google, que veu la teva adreça IP. Els tipus de lletra integrats no contacten amb ningú.",
+    "builtIn": "Integrats",
+    "anotherGoogleFont": "Un altre tipus de lletra de Google…",
+    "placeholder": "Nom de la lletra, p. ex. Lora",
+    "familyLabel": "Nom de la família a Google Fonts",
+    "useFont": "Fes-la servir",
+    "cancel": "Cancel·la",
+    "try": "Prova:",
+    "browse": "o explora <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Tipus de lletra canviat a {{font}}",
+      "notFound": "No s'ha trobat «{{font}}» a Google Fonts. Comprova com s'escriu a fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Baixa una còpia de seguretat",
+    "restore": "Restaura des d'una còpia de seguretat",
+    "lastBackup": "Última còpia de seguretat: <time>{{when}}</time>",
+    "lastBackupNever": "Última còpia de seguretat: mai",
+    "toast": {
+      "downloaded": "S'ha baixat la còpia de seguretat",
+      "downloadFailed": "No s'ha pogut fer la còpia de seguretat",
+      "readFailed": "No s'ha pogut llegir aquest fitxer",
+      "restored": "S'ha restaurat la còpia de seguretat",
+      "restoreFailed": "No s'ha pogut restaurar la còpia de seguretat. No s'ha canviat res."
+    },
+    "confirm": {
+      "title": "Vols substituir-ho tot per aquesta còpia de seguretat?",
+      "description": "{{summary}}. Els canals, les publicacions, l'estat de lectura i la configuració actuals d'aquest navegador se substitueixen pels de la còpia. Si els vols conservar, baixa primer una còpia de seguretat.",
+      "cancel": "Cancel·la",
+      "action": "Substitueix i restaura"
+    }
+  },
+  "opml": {
+    "import": "Importa OPML",
+    "export": "Exporta OPML",
+    "toast": {
+      "noFeeds": "Encara no segueixes cap canal",
+      "exported_one": "S'ha exportat {{count}} canal",
+      "exported_other": "S'han exportat {{count}} canals",
+      "tooLarge": "Aquest fitxer és massa gran per ser un fitxer OPML",
+      "reading": "S'estan llegint les subscripcions…",
+      "fetching": "S'estan obtenint els canals… {{done}} de {{total}}",
+      "failed": "La importació ha fallat"
+    },
+    "summary": {
+      "allFollowed": "Ja segueixes tots els canals d'aquest fitxer",
+      "nothing": "No hi ha res per importar",
+      "imported_one": "S'ha importat {{count}} canal",
+      "imported_other": "S'han importat {{count}} canals",
+      "alreadyFollowed": "{{count}} que ja seguies",
+      "failed": "{{count}} no s'han pogut carregar ara mateix"
+    },
+    "duplicateNote": "S'han omès perquè ja els segueixes: {{shown}}",
+    "duplicateNoteMore": "S'han omès perquè ja els segueixes: {{shown}} i {{count}} més"
+  },
+  "deleteData": {
+    "button": "Esborra totes les dades",
+    "summary": "Elimina d'aquest navegador els teus canals, publicacions, estat de lectura, configuració i filtres.",
+    "toast": {
+      "failed": "No s'ha pogut esborrar tot",
+      "failedHint": "Tanca les altres pestanyes de Driftpost i torna-ho a provar."
+    },
+    "confirm": {
+      "title": "Vols esborrar totes les dades?",
+      "description": "S'esborra tot el que Driftpost guarda en aquest navegador: els teus canals, publicacions, estat de lectura, configuració i filtres. No es pot desfer, així que baixa primer una còpia de seguretat si potser les vols recuperar.",
+      "cancel": "Cancel·la",
+      "action": "Esborra-ho tot"
+    }
+  },
+  "backupReminder": {
+    "title": "És hora de fer una còpia de seguretat",
+    "descriptionSince_one": "L'última còpia de seguretat és de fa {{count}} dia. Baixa els teus canals, l'estat de lectura i la configuració en un sol fitxer, per si s'esborren les dades d'aquest navegador.",
+    "descriptionSince_other": "L'última còpia de seguretat és de fa {{count}} dies. Baixa els teus canals, l'estat de lectura i la configuració en un sol fitxer, per si s'esborren les dades d'aquest navegador.",
+    "descriptionFirst": "Driftpost ho guarda tot només en aquest navegador. Baixa els teus canals, l'estat de lectura i la configuració en un sol fitxer, per si se n'esborren les dades.",
+    "download": "Baixa",
+    "later": "Més tard"
+  },
+  "errors": {
+    "offline": "Sembla que no tens connexió",
+    "requestFailed": "La sol·licitud ha fallat ({{status}})",
+    "notFound": "No s'ha trobat res en aquesta adreça. Comprova que sigui correcta ({{status}})",
+    "noSuchSite": "No s'ha trobat cap lloc web en aquesta adreça. Comprova que sigui correcta",
+    "siteBlocked": "Aquest lloc web bloqueja lectors de canals com Driftpost, així que no es pot llegir aquí ({{status}})",
+    "siteBusy": "El lloc web rebutja massa sol·licituds. Torna-ho a provar més tard ({{status}})",
+    "siteDown": "Ara mateix el lloc web no funciona bé. Torna-ho a provar més tard ({{status}})",
+    "siteError": "El lloc web ha respost amb un error ({{status}})",
+    "enterAddress": "Introdueix l'adreça d'un lloc web o d'un canal",
+    "badAddress": "No sembla una adreça web",
+    "noFeedFound": "No s'ha trobat cap canal en aquest lloc web",
+    "alreadyFollowing": "Ja segueixes {{title}}",
+    "feedNeedsName": "Posa un nom al canal",
+    "noFeedsInFile": "No s'ha trobat cap canal en aquest fitxer",
+    "refreshFailed": "L'actualització ha fallat",
+    "loadFailed": "No s'ha pogut carregar aquest canal",
+    "notAFeed": "No sembla un canal",
+    "notABackup": "Aquest fitxer no és una còpia de seguretat de Driftpost",
+    "backupNewer": "Aquesta còpia de seguretat és d'una versió més nova de Driftpost. Torna a carregar la pàgina i torna-ho a provar.",
+    "backupFeedsDamaged": "Els canals de la còpia de seguretat estan malmesos",
+    "backupPostsDamaged": "Les publicacions de la còpia de seguretat estan malmeses",
+    "notOpml": "Aquest fitxer no és un fitxer OPML vàlid",
+    "opmlEmpty": "Aquest fitxer OPML no té subscripcions"
+  },
+  "time": {
+    "nowShort": "ara",
+    "justNow": "ara mateix",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "avui",
+    "daysAgo_one": "fa {{count}} dia",
+    "daysAgo_other": "fa {{count}} dies"
+  },
+  "topics": {
+    "sport": "Esports",
+    "politics": "Política",
+    "business": "Economia",
+    "entertainment": "Entreteniment",
+    "technology": "Tecnologia",
+    "science": "Ciència i salut"
+  },
+  "sizes": {
+    "s": "Petita",
+    "m": "Per defecte",
+    "l": "Gran",
+    "xl": "Molt gran",
+    "xxl": "Extragran",
+    "xxxl": "La més gran"
+  },
+  "lineHeights": {
+    "compact": "Compacte",
+    "default": "Per defecte",
+    "relaxed": "Ampli"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Imatge",
+      "hint": "La imatge de la publicació quan en té, si no, la icona del canal."
+    },
+    "icon": {
+      "label": "Icona del canal",
+      "hint": "La icona del canal sobre un requadre del seu color, per a cada publicació."
+    },
+    "none": {
+      "label": "Cap",
+      "hint": "Només el text: els títols ocupen tota l'amplada."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "A l'aplicació",
+      "hint": "El text de l'article, amb el disseny propi de Driftpost."
+    },
+    "tab": {
+      "label": "Pestanya nova",
+      "hint": "El web de l'article en una pestanya nova del navegador."
+    }
+  },
+  "fonts": {
+    "system": "Sistema",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Notícies",
+      "tech": "Tecnologia",
+      "security": "Seguretat",
+      "programming": "Programació",
+      "ai": "IA",
+      "science": "Ciència",
+      "business": "Economia",
+      "sport": "Esports",
+      "gaming": "Videojocs",
+      "design": "Disseny",
+      "culture": "Cultura",
+      "food": "Cuina",
+      "comics": "Còmics"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Notícies destacades de la BBC",
+        "bBCNewsWorld": "Notícies internacionals de la BBC",
+        "theGuardianWorld": "Notícies internacionals de The Guardian",
+        "aBCTopStories": "Notícies destacades de l'ABC australiana",
+        "aBCWorld": "Notícies internacionals de l'ABC",
+        "theConversationAU": "Acadèmics australians expliquen les notícies amb les seves paraules",
+        "theConversationUK": "Acadèmics britànics expliquen les notícies amb les seves paraules",
+        "theConversationUS": "Acadèmics nord-americans expliquen les notícies amb les seves paraules",
+        "nPRNews": "Notícies de la ràdio pública dels EUA",
+        "theNewYorkTimes": "Notícies de la portada",
+        "nYTWorld": "Notícies internacionals del Times",
+        "washingtonPostWorld": "Notícies internacionals del Post",
+        "axios": "L'actualitat del dia, en poques paraules",
+        "proPublica": "Periodisme d'investigació",
+        "theAtlantic": "Idees, política i cultura",
+        "theNewYorker": "Reportatges, assaigs i ficció",
+        "vox": "Les notícies, explicades",
+        "deutscheWelle": "La ràdio i televisió internacional d'Alemanya",
+        "leMonde": "Notícies franceses, en francès",
+        "timesOfIndia": "Notícies destacades de l'Índia"
+      },
+      "tech": {
+        "theVerge": "Tecnologia, ciència i cultura",
+        "arsTechnica": "Notícies de tecnologia a fons",
+        "techCrunch": "Empreses emergents i negoci tecnològic",
+        "wired": "Com la tecnologia canvia el món",
+        "techmeme": "Les notícies tecnològiques del dia",
+        "404Media": "Periodisme tecnològic independent",
+        "mITTechnologyReview": "Tecnologies emergents",
+        "daringFireball": "Opinió sobre Apple i tecnologia",
+        "engadget": "Aparells i tecnologia de consum",
+        "9to5Mac": "Notícies d'Apple",
+        "9to5Google": "Notícies de Google i Android",
+        "macRumors": "Notícies i rumors de Mac i iPhone",
+        "lifehacker": "Consells per fer les coses",
+        "hackerNews": "Enllaços votats pels lectors de Hacker News",
+        "slashdot": "Notícies per a frikis",
+        "productHunt": "Productes nous, cada dia"
+      },
+      "security": {
+        "krebsOnSecurity": "Investigacions sobre ciberdelinqüència",
+        "schneierOnSecurity": "Assaigs sobre seguretat i privadesa",
+        "theHackerNews": "Notícies de ciberseguretat",
+        "darkReading": "Seguretat per a professionals"
+      },
+      "programming": {
+        "theGitHubBlog": "Notícies de GitHub",
+        "thePragmaticEngineer": "Enginyeria de programari i carreres tecnològiques",
+        "martinFowler": "Disseny i arquitectura de programari",
+        "simonWillison": "Python, dades i eines d'IA",
+        "codingHorror": "Programació i persones",
+        "smashingMagazine": "Disseny i desenvolupament web",
+        "cSSTricks": "Consells i trucs de front-end",
+        "realPython": "Tutorials de Python",
+        "dEVCommunity": "Publicacions de desenvolupadors",
+        "theCloudflareBlog": "Xarxes, seguretat i el web",
+        "kubernetes": "Notícies del projecte Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Anuncis d'OpenAI",
+        "googleDeepMind": "Recerca de Google DeepMind",
+        "huggingFaceBlog": "Models i eines oberts",
+        "oneUsefulThing": "Ethan Mollick sobre com fer servir la IA",
+        "importAI": "Butlletí setmanal de recerca en IA"
+      },
+      "science": {
+        "nASA": "Notícies de la NASA",
+        "nature": "Recerca i notícies de Nature",
+        "scientificAmerican": "Ciència per a tothom",
+        "scienceDaily": "Les últimes notícies de recerca",
+        "newScientist": "Notícies de ciència i tecnologia",
+        "scienceNews": "Periodisme científic independent",
+        "physOrg": "Física, espai i més",
+        "nautilus": "Ciència connectada amb la cultura",
+        "pewResearchCenter": "Dades sobre la societat i les tendències"
+      },
+      "business": {
+        "wSJMarkets": "Notícies de mercats del Journal",
+        "theEconomistWorldThisWeek": "Les notícies de la setmana, en breu",
+        "theEconomistFinance": "Finances i economia",
+        "financialTimes": "Notícies econòmiques internacionals",
+        "cNBC": "Notícies i anàlisis destacades",
+        "fastCompany": "Negoci, disseny i innovació",
+        "fortune": "Notícies econòmiques",
+        "sethSBlog": "Publicacions diàries breus sobre màrqueting i feina",
+        "aBCBusiness": "Notícies econòmiques de l'ABC"
+      },
+      "sport": {
+        "bBCSport": "Esports de la BBC",
+        "theGuardianFootball": "Notícies i cròniques de futbol",
+        "theAthletic": "Periodisme esportiu",
+        "formula1": "Les últimes notícies de la F1",
+        "yahooSports": "Titulars esportius",
+        "aBCSport": "Esports de l'ABC"
+      },
+      "gaming": {
+        "polygon": "Videojocs i entreteniment",
+        "pCGamer": "Notícies de jocs per a PC",
+        "iGN": "Notícies i ressenyes de videojocs",
+        "rockPaperShotgun": "Jocs per a PC",
+        "eurogamer": "Notícies i ressenyes de videojocs"
+      },
+      "design": {
+        "designMilk": "Disseny modern",
+        "colossal": "Art i cultura visual",
+        "itSNiceThat": "Treball creatiu",
+        "uXCollective": "Articles sobre disseny UX",
+        "dezeen": "Arquitectura, interiorisme i disseny",
+        "designboom": "Arquitectura, disseny i art",
+        "creativeBloq": "Art, disseny i eines creatives",
+        "creativeBoom": "Disseny gràfic, il·lustració i carreres creatives",
+        "nielsenNormanGroup": "Consells d'UX basats en la recerca",
+        "sidebar": "Cinc enllaços de disseny al dia",
+        "codrops": "Disseny web i programació creativa",
+        "core77": "Disseny industrial",
+        "abduzeedo": "Inspiració per al disseny",
+        "yankoDesign": "Disseny de producte",
+        "pRINT": "Disseny gràfic i cultura visual",
+        "typewolf": "Tipus de lletra en ús",
+        "aListApart": "Disseny web i continguts, d'ara i d'abans"
+      },
+      "culture": {
+        "atlasObscura": "Llocs i històries curioses",
+        "openCulture": "Cultura i educació gratuïtes",
+        "variety": "La indústria del cinema, la televisió i la música",
+        "pitchfork": "Notícies de música",
+        "aBCCulture": "Entreteniment i cultura de l'ABC"
+      },
+      "food": {
+        "bonAppTit": "Receptes i històries de cuina",
+        "smittenKitchen": "Cuina casolana",
+        "budgetBytes": "Receptes bones i barates",
+        "minimalistBaker": "Receptes vegetals senzilles"
+      },
+      "comics": {
+        "xkcd": "Romanç, sarcasme, matemàtiques i llenguatge",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Petits còmics absurds",
+        "existentialComics": "Acudits de filosofia",
+        "pennyArcade": "Còmics sobre videojocs",
+        "gunnerkriggCourt": "Una història fantàstica de llarga durada",
+        "orderOfTheStick": "Saga fantàstica de ninots de pals"
+      }
+    }
+  },
+  "views": {
+    "all": "Totes les publicacions",
+    "today": "Avui",
+    "yesterday": "Ahir"
+  },
+  "calm": {
+    "0": "Inspira. Expira.",
+    "1": "La marea pot esperar.",
+    "2": "És hora de mirar per la finestra.",
+    "3": "Ves a estirar les cames.",
+    "4": "Internet encara hi serà més tard.",
+    "5": "Potser és hora d'un te.",
+    "6": "No cal córrer darrere de res.",
+    "7": "Descansa els ulls.",
+    "8": "Beu un got d'aigua.",
+    "9": "Ja n'hi ha prou per ara.",
+    "10": "Surt a fora.",
+    "11": "La calma també està bé.",
+    "12": "Posa els peus en alt.",
+    "13": "El silenci també és bo.",
+    "14": "Deixa que els pensaments vagin a la deriva."
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "app": {
+    "markedRead_one": "Am marcat {{count}} articol ca citit",
+    "markedRead_few": "Am marcat {{count}} articole ca citite",
+    "markedRead_other": "Am marcat {{count}} de articole ca citite",
+    "undo": "Anulează",
+    "newPosts_one": "{{count}} articol nou",
+    "newPosts_few": "{{count}} articole noi",
+    "newPosts_other": "{{count}} de articole noi",
+    "allCaughtUp": "Ești la curent cu tot",
+    "configure": "Setări",
+    "discover": "Descoperă",
+    "allPosts": "Toate articolele",
+    "goToAllPosts": "Driftpost, mergi la toate articolele",
+    "close": "Închide",
+    "followSite": "Urmărește un site",
+    "importOpml": "Importă OPML",
+    "menu": "Meniu",
+    "menuDescription": "Fluxurile tale, Descoperă și Setări",
+    "openMenu": "Deschide meniul",
+    "updated": "Actualizat {{time}}",
+    "markAllRead": "Marchează tot ca citit",
+    "refreshFeeds": "Reîmprospătează fluxurile",
+    "refresh": "Reîmprospătează"
+  },
+  "sidebar": {
+    "feeds": "Fluxuri",
+    "allPosts": "Toate articolele",
+    "yesterday": "Ieri",
+    "today": "Azi",
+    "hideReadFeeds": "Ascunde fluxurile citite",
+    "readFeeds_one": "{{count}} flux citit",
+    "readFeeds_few": "{{count}} fluxuri citite",
+    "readFeeds_other": "{{count}} de fluxuri citite",
+    "empty": "Adaugă un site mai sus ca să începi să citești.",
+    "refreshFailed": "Ultima reîmprospătare a eșuat",
+    "drag": {
+      "start": "Se mută {{title}}",
+      "end": "{{title}} a fost mutat",
+      "cancel": "{{title}} rămâne unde era"
+    }
+  },
+  "feedMenu": {
+    "options": "Opțiuni pentru {{title}}",
+    "rename": "Redenumește…",
+    "moveUp": "Mută în sus",
+    "moveDown": "Mută în jos",
+    "unfollowMenu": "Nu mai urmări…",
+    "cancel": "Anulează",
+    "unfollow": {
+      "title": "Nu mai urmărești {{title}}?",
+      "description": "Articolele lui sunt eliminate din Driftpost. Îl poți urmări din nou mai târziu.",
+      "done": "Nu mai urmărești {{title}}",
+      "confirm": "Nu mai urmări"
+    },
+    "renameDialog": {
+      "title": "Redenumește fluxul",
+      "description": "Schimbă doar numele din Driftpost. Reîmprospătările îți păstrează numele.",
+      "label": "Numele fluxului",
+      "save": "Salvează"
+    }
+  },
+  "addFeed": {
+    "following": "Urmărești {{title}}",
+    "show": "Arată",
+    "error": "Nu am putut urmări site-ul acela",
+    "placeholder": "Site sau adresă de flux",
+    "follow": "Urmărește"
+  },
+  "welcome": {
+    "heading": "Bine ai venit în Driftpost",
+    "tagline": "Un cititor liniștit pentru bloguri și site-uri de știri.",
+    "points": {
+      "noAccount": {
+        "title": "Fără cont, fără autentificare",
+        "text": "Nu trebuie să te înscrii la nimic. Deschide Driftpost și începe să citești."
+      },
+      "noServer": {
+        "title": "Nimic nu e salvat pe un server",
+        "text": "Fluxurile, starea de citire și setările tale rămân doar în acest browser. Nimeni altcineva nu le poate vedea."
+      },
+      "noAds": {
+        "title": "Fără reclame, fără urmărire",
+        "text": "Nimeni nu urmărește ce citești, iar nimic de pe pagină nu încearcă să-ți vândă ceva."
+      },
+      "noAlgorithm": {
+        "title": "Fără algoritm",
+        "text": "Doar articolele de la site-urile pe care le alegi, cele mai noi primele. Nimic nu este clasat, promovat sau impulsionat."
+      },
+      "noAi": {
+        "title": "Fără AI care învață de la tine",
+        "text": "Niciun agent AI și nimic care să învețe din ce citești sau să îți construiască un profil."
+      },
+      "calm": {
+        "title": "Citit liniștit",
+        "text": "Articole complete într-un cititor curat, plus filtre pentru subiectele și cuvintele pe care preferi să le eviți."
+      }
+    },
+    "discover": "Descoperă fluxuri de urmărit",
+    "importOpml": "Importă OPML",
+    "restoreBackup": "Restaurează copia de rezervă Driftpost",
+    "openMenu": "Sau <menu>deschide meniul</menu> și lipește adresa oricărui site."
+  },
+  "discover": {
+    "intro": "Fluxuri populare ca să începi. Urmărește câteva, apoi revino oricând.",
+    "search": "Caută fluxuri",
+    "categories": "Categorii",
+    "all": "Toate",
+    "noMatch": "Niciun flux nu corespunde lui „{{query}}”. Poți urmări oricum orice site: apasă + lângă logo-ul Driftpost și lipește adresa lui.",
+    "following": "Urmărești {{title}}",
+    "show": "Arată",
+    "alreadyFollow": "Urmărești deja {{title}}",
+    "followError": "Nu am putut urmări {{title}}",
+    "showFeed": "Arată {{title}}",
+    "followFeed": "Urmărește {{title}}",
+    "followingBtn": "Urmărești",
+    "follow": "Urmărește"
+  },
+  "kofi": {
+    "heading": "Îți place Driftpost?",
+    "body": "Este gratuit, fără reclame și fără urmărire. Dacă vrei să-l susții, poți să-mi cumperi o cafea cu gheață.",
+    "buttonAlt": "Susține-mă pe Ko-fi"
+  },
+  "endCard": {
+    "heading": "Asta a fost ultimul articol",
+    "in": "în {{name}}",
+    "unreadHere_one": "Mai este {{count}} articol necitit mai sus în listă.",
+    "unreadHere_few": "Mai sunt {{count}} articole necitite mai sus în listă.",
+    "unreadHere_other": "Mai sunt {{count}} de articole necitite mai sus în listă.",
+    "caughtUpHere": "Ești la curent cu tot aici.",
+    "nextTitle": "Următorul: {{title}} (→)",
+    "next": "Următorul: {{title}}",
+    "back": "Înapoi la listă"
+  },
+  "list": {
+    "empty": {
+      "today": "Nimic nou azi încă. Articolele de azi apar pe măsură ce fluxurile se actualizează.",
+      "yesterday": "Nimic de ieri.",
+      "default": "Nimic aici încă. Articolele noi apar pe măsură ce fluxurile se actualizează."
+    },
+    "previewLabel": "Previzualizarea unui articol din listele tale",
+    "unread": "Necitit",
+    "caughtUp": "Ești la curent cu tot.",
+    "sample": {
+      "title": "Ce a lăsat în urmă valul",
+      "summary": "Fără grabă și nimic de ținut pasul. Fă-ți o cafea, găsește un loc liniștit și citește în ritmul valurilor."
+    }
+  },
+  "reader": {
+    "article": "Articol",
+    "backToList": "Înapoi la listă",
+    "previous": "Articolul anterior",
+    "next": "Articolul următor",
+    "openOriginal": "Deschide originalul",
+    "close": "Închide articolul",
+    "closeTooltip": "Închide (Esc)",
+    "loadingFull": "Se încarcă articolul complet…",
+    "fullFailed": "Acest flux oferă doar o previzualizare, iar articolul complet nu a putut fi încărcat.",
+    "readOnSite": "Citește-l pe site",
+    "youtube": {
+      "watch": "Vezi pe YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}” există deja în filtrele tale",
+    "hiding": "Ascund articolele cu „{{word}}” în titlu",
+    "undo": "Anulează",
+    "toolbar": "Adaugă filtru",
+    "add": "Adaugi filtrul „{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Etichete",
+    "topicDescription": "Subiect, stabilit din etichete și din link",
+    "hideOptions": "{{label}}: opțiuni de ascundere",
+    "topic": "Subiect",
+    "feedTag": "Etichetă din flux",
+    "hideTopic": "Ascunde toate articolele din {{label}}",
+    "hideTag": "Ascunde articolele etichetate „{{label}}”",
+    "hidingTopic": "Ascund articolele din {{label}}",
+    "changeAnytime": "Schimbă oricând în Setări → Filtre.",
+    "undo": "Anulează",
+    "alreadyHidden": "Articolele etichetate „{{tag}}” sunt deja ascunse",
+    "hidingTag": "Ascund articolele etichetate „{{tag}}”"
+  },
+  "settings": {
+    "nav": "Setări",
+    "preview": "Previzualizare",
+    "custom": "Personalizat",
+    "appearance": {
+      "title": "Aspect",
+      "theme": "Temă",
+      "light": "Luminos",
+      "dark": "Întunecat",
+      "system": "Sistem",
+      "textSize": {
+        "label": "Mărimea textului",
+        "hint": "Pentru tot textul din Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Lista de articole",
+      "hideRead": {
+        "label": "Ascunde articolele citite",
+        "hint": "Articolele pe care le deschizi rămân vizibile până treci pe o altă listă."
+      },
+      "readOnScroll": {
+        "label": "Marchează ca citit când este depășit cu derularea",
+        "hint": "Articolele necitite devin citite după ce ies din vedere în sus."
+      },
+      "colorDots": {
+        "label": "Colorează punctele pentru necitite",
+        "hint": "Punctul de lângă articolele necitite ia culoarea principală a iconiței fluxului."
+      },
+      "descriptions": {
+        "label": "Arată descrierile",
+        "hint": "Textul scurt de sub fiecare titlu din liste."
+      },
+      "thumbnails": "Miniaturi"
+    },
+    "reading": {
+      "title": "Citire",
+      "openInApp": "Deschide articolele în aplicație",
+      "hideSidebar": {
+        "label": "Ascunde bara laterală la citire",
+        "hint": "Cu un articol deschis, lista și articolul ocupă tot ecranul. Fluxurile tale sunt în meniu."
+      },
+      "loadPictures": {
+        "label": "Încarcă imaginile",
+        "hint": "Imaginile din articole se încarcă de la site-urile care le publică, deci acele site-uri văd adresa ta IP."
+      },
+      "lineHeight": {
+        "label": "Înălțimea rândului",
+        "hint": "Spațiul dintre rândurile textului din articol.",
+        "custom": "Înălțime personalizată a rândului"
+      },
+      "previewLabel": "Previzualizarea textului unui articol",
+      "sample": "Marea se retrage încet după-amiaza târziu, lăsând nisipul neted și închis la culoare. Pescărușii merg pe marginea apei fără grabă, iar lumina trece de la alb la auriu. Aici nu e nimic de recuperat, doar următorul val și cel de după."
+    },
+    "filters": {
+      "title": "Filtre",
+      "description": "Articolele ascunse nu apar în nicio listă și nu se numără ca necitite.",
+      "topics": {
+        "label": "Subiecte",
+        "hint": "Stabilite din etichetele pe care fluxurile le dau articolelor și din cuvintele din link, precum /sport/. Articolele fără aceste indicii nu sunt încă sortate.",
+        "group": "Subiecte de ascuns",
+        "hide": "Ascunde {{topic}}"
+      },
+      "tags": {
+        "label": "Etichete",
+        "hint": "Articolele cu aceste etichete din fluxul lor sunt ascunse. Adaugă mai multe dând clic pe o etichetă dintr-un articol.",
+        "list": "Etichete ascunse",
+        "show": "Arată din nou articolele etichetate {{tag}}"
+      },
+      "words": {
+        "label": "Cuvinte din titlu",
+        "hint": "Doar cuvinte întregi, nu contează majusculele sau minusculele.",
+        "placeholder": "Adaugă un cuvânt, ex. criptomonedă",
+        "inputLabel": "Cuvânt cheie de filtrat",
+        "add": "Adaugă",
+        "exists": "„{{word}}” există deja în filtrele tale.",
+        "list": "Cuvinte filtrate",
+        "remove": "Elimină {{word}}",
+        "none": "Niciun filtru încă."
+      }
+    },
+    "importExport": {
+      "title": "Importă și exportă fluxurile",
+      "description": "Mută-ți abonamentele între Driftpost și alte cititoare de fluxuri, cu un fișier OPML. Vin doar fluxurile, nu articolele sau setările."
+    },
+    "backup": {
+      "title": "Copie de rezervă și restaurare",
+      "description": "Totul într-un singur fișier: fluxurile tale, fiecare articol cu starea lui de citire, setările și filtrele. Driftpost își păstrează datele doar în acest browser, deci o copie de rezervă este modul în care le muți sau le păstrezi în siguranță.",
+      "reminder": {
+        "label": "Amintește-mi să fac o copie de rezervă",
+        "hint": "La fiecare 30 de zile, Driftpost te întreabă dacă vrei să descarci o copie de rezervă."
+      }
+    },
+    "privacy": {
+      "title": "Confidențialitate",
+      "note": "Nu există conturi, reclame sau urmărire. Fluxurile, articolele, starea de citire și setările tale sunt stocate doar în acest browser, iar nimeni altcineva nu le poate vedea.",
+      "link": "Detalii despre confidențialitate"
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Unde sunt păstrate fluxurile tale, ce se întâmplă dacă ștergi datele de navigare, cum instalezi Driftpost ca aplicație și altele.",
+      "link": "Citește întrebările frecvente"
+    },
+    "about": {
+      "title": "Despre",
+      "intro": "Driftpost {{version}}. Gratuit și cu cod sursă deschis, sub licența MIT. <repo>GitHub</repo>",
+      "contact": "Pentru întrebări sau feedback, scrie-ne la <mail>driftpost_app@pm.me</mail> sau <issues>trimite o problemă</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Font",
+    "hint": "Google Fonts sunt încărcate de la Google, care vede atunci adresa ta IP. Fonturile integrate nu contactează pe nimeni.",
+    "builtIn": "Integrat",
+    "anotherGoogleFont": "Un alt font Google…",
+    "placeholder": "Numele fontului, ex. Lora",
+    "familyLabel": "Numele familiei din Google Fonts",
+    "useFont": "Folosește fontul",
+    "cancel": "Anulează",
+    "try": "Încearcă:",
+    "browse": "sau răsfoiește <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Font setat la {{font}}",
+      "notFound": "Nu am găsit „{{font}}” în Google Fonts. Verifică scrierea pe fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Descarcă copia de rezervă",
+    "restore": "Restaurează din copia de rezervă",
+    "lastBackup": "Ultima copie de rezervă: <time>{{when}}</time>",
+    "lastBackupNever": "Ultima copie de rezervă: niciodată",
+    "toast": {
+      "downloaded": "Copia de rezervă a fost descărcată",
+      "downloadFailed": "Nu am putut crea copia de rezervă",
+      "readFailed": "Nu am putut citi fișierul acela",
+      "restored": "Copia de rezervă a fost restaurată",
+      "restoreFailed": "Nu am putut restaura copia de rezervă. Nu s-a schimbat nimic."
+    },
+    "confirm": {
+      "title": "Înlocuiești totul cu această copie de rezervă?",
+      "description": "{{summary}}. Fluxurile, articolele, starea de citire și setările tale actuale din acest browser sunt înlocuite cu cele din copie. Descarcă mai întâi o copie de rezervă dacă vrei să le păstrezi.",
+      "cancel": "Anulează",
+      "action": "Înlocuiește și restaurează"
+    }
+  },
+  "opml": {
+    "import": "Importă OPML",
+    "export": "Exportă OPML",
+    "toast": {
+      "noFeeds": "Nu urmărești încă niciun flux",
+      "exported_one": "Am exportat {{count}} flux",
+      "exported_few": "Am exportat {{count}} fluxuri",
+      "exported_other": "Am exportat {{count}} de fluxuri",
+      "tooLarge": "Fișierul acela este prea mare ca să fie un fișier OPML",
+      "reading": "Se citesc abonamentele…",
+      "fetching": "Se aduc fluxurile… {{done}} din {{total}}",
+      "failed": "Importul a eșuat"
+    },
+    "summary": {
+      "allFollowed": "Urmărești deja toate fluxurile din acel fișier",
+      "nothing": "Nimic de importat",
+      "imported_one": "Am importat {{count}} flux",
+      "imported_few": "Am importat {{count}} fluxuri",
+      "imported_other": "Am importat {{count}} de fluxuri",
+      "alreadyFollowed": "{{count}} deja urmărite",
+      "failed": "{{count}} nu au putut fi încărcate acum"
+    },
+    "duplicateNote": "Sărite, deja urmărite: {{shown}}",
+    "duplicateNoteMore": "Sărite, deja urmărite: {{shown}} și încă {{count}}"
+  },
+  "deleteData": {
+    "button": "Șterge toate datele",
+    "summary": "Elimină din acest browser fluxurile, articolele, starea de citire, setările și filtrele tale.",
+    "toast": {
+      "failed": "Nu am putut șterge totul",
+      "failedHint": "Închide celelalte file Driftpost și încearcă din nou."
+    },
+    "confirm": {
+      "title": "Ștergi toate datele?",
+      "description": "Se șterge tot ce păstrează Driftpost în acest browser: fluxurile, articolele, starea de citire, setările și filtrele tale. Nu se poate anula, așa că descarcă mai întâi o copie de rezervă dacă ai putea să le vrei înapoi.",
+      "cancel": "Anulează",
+      "action": "Șterge tot"
+    }
+  },
+  "backupReminder": {
+    "title": "E timpul pentru o copie de rezervă",
+    "descriptionSince_one": "Ultima ta copie de rezervă a fost acum {{count}} zi. Descarcă fluxurile, starea de citire și setările într-un singur fișier, în caz că datele din acest browser se șterg.",
+    "descriptionSince_few": "Ultima ta copie de rezervă a fost acum {{count}} zile. Descarcă fluxurile, starea de citire și setările într-un singur fișier, în caz că datele din acest browser se șterg.",
+    "descriptionSince_other": "Ultima ta copie de rezervă a fost acum {{count}} de zile. Descarcă fluxurile, starea de citire și setările într-un singur fișier, în caz că datele din acest browser se șterg.",
+    "descriptionFirst": "Driftpost păstrează totul doar în acest browser. Descarcă fluxurile, starea de citire și setările într-un singur fișier, în caz că datele lui se șterg.",
+    "download": "Descarcă",
+    "later": "Mai târziu"
+  },
+  "errors": {
+    "offline": "Se pare că ești offline",
+    "requestFailed": "Cererea a eșuat ({{status}})",
+    "notFound": "Nu am găsit nimic la adresa aceea. Verifică dacă e corectă ({{status}})",
+    "noSuchSite": "Nu am găsit un site la adresa aceea. Verifică dacă e corectă",
+    "siteBlocked": "Acest site blochează cititoarele de fluxuri precum Driftpost, deci nu poate fi citit aici ({{status}})",
+    "siteBusy": "Site-ul primește prea multe cereri. Încearcă din nou mai târziu ({{status}})",
+    "siteDown": "Site-ul nu funcționează corect acum. Încearcă mai târziu ({{status}})",
+    "siteError": "Site-ul a răspuns cu o eroare ({{status}})",
+    "enterAddress": "Introdu adresa unui site sau a unui flux",
+    "badAddress": "Asta nu arată ca o adresă web",
+    "noFeedFound": "Nu am găsit niciun flux pe site-ul acela",
+    "alreadyFollowing": "Urmărești deja {{title}}",
+    "feedNeedsName": "Dă un nume fluxului",
+    "noFeedsInFile": "Nu am găsit fluxuri în fișierul acela",
+    "refreshFailed": "Reîmprospătarea a eșuat",
+    "loadFailed": "Nu am putut încărca acest flux",
+    "notAFeed": "Asta nu pare un flux",
+    "notABackup": "Fișierul acela nu este o copie de rezervă Driftpost",
+    "backupNewer": "Această copie de rezervă este dintr-o versiune mai nouă a Driftpost. Reîncarcă pagina și încearcă din nou.",
+    "backupFeedsDamaged": "Fluxurile din copia de rezervă sunt deteriorate",
+    "backupPostsDamaged": "Articolele din copia de rezervă sunt deteriorate",
+    "notOpml": "Fișierul acela nu este un fișier OPML valid",
+    "opmlEmpty": "Fișierul OPML acela nu are abonamente"
+  },
+  "time": {
+    "nowShort": "acum",
+    "justNow": "chiar acum",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_few": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_few": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} z",
+    "daysShort_few": "{{count}} z",
+    "daysShort_other": "{{count}} z",
+    "today": "azi",
+    "daysAgo_one": "acum {{count}} zi",
+    "daysAgo_few": "acum {{count}} zile",
+    "daysAgo_other": "acum {{count}} de zile"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politică",
+    "business": "Afaceri",
+    "entertainment": "Divertisment",
+    "technology": "Tehnologie",
+    "science": "Știință și sănătate"
+  },
+  "sizes": {
+    "s": "Mic",
+    "m": "Implicit",
+    "l": "Mare",
+    "xl": "Foarte mare",
+    "xxl": "Extra mare",
+    "xxxl": "Cel mai mare"
+  },
+  "lineHeights": {
+    "compact": "Compactă",
+    "default": "Implicită",
+    "relaxed": "Relaxată"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Imagine",
+      "hint": "Imaginea articolului, când există, altfel iconița fluxului."
+    },
+    "icon": {
+      "label": "Iconița fluxului",
+      "hint": "Iconița fluxului pe o pătrățică în culoarea lui, pentru fiecare articol."
+    },
+    "none": {
+      "label": "Fără",
+      "hint": "Doar textul: titlurile folosesc toată lățimea."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "În aplicație",
+      "hint": "Textul articolului, în aspectul propriu al Driftpost."
+    },
+    "tab": {
+      "label": "Filă nouă",
+      "hint": "Site-ul articolului, într-o filă nouă a browserului."
+    }
+  },
+  "fonts": {
+    "system": "Sistem",
+    "serif": "Serif",
+    "mono": "Monospațiat"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Știri",
+      "tech": "Tehnologie",
+      "security": "Securitate",
+      "programming": "Programare",
+      "ai": "IA",
+      "science": "Știință",
+      "business": "Afaceri",
+      "sport": "Sport",
+      "gaming": "Jocuri",
+      "design": "Design",
+      "culture": "Cultură",
+      "food": "Gastronomie",
+      "comics": "Benzi desenate"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Cele mai importante știri de la BBC",
+        "bBCNewsWorld": "Știri internaționale de la BBC",
+        "theGuardianWorld": "Știri internaționale de la The Guardian",
+        "aBCTopStories": "Cele mai importante știri de la ABC Australia",
+        "aBCWorld": "Știri internaționale de la ABC",
+        "theConversationAU": "Cercetători australieni explică știrile, cu propriile lor cuvinte",
+        "theConversationUK": "Cercetători britanici explică știrile, cu propriile lor cuvinte",
+        "theConversationUS": "Cercetători americani explică știrile, cu propriile lor cuvinte",
+        "nPRNews": "Știri de la radioul public american",
+        "theNewYorkTimes": "Articolele de pe pagina principală",
+        "nYTWorld": "Știri internaționale de la Times",
+        "washingtonPostWorld": "Știri internaționale de la Post",
+        "axios": "Rezumate scurte ale știrilor zilei",
+        "proPublica": "Jurnalism de investigație",
+        "theAtlantic": "Idei, politică și cultură",
+        "theNewYorker": "Reportaje, eseuri și proză",
+        "vox": "Știri explicate",
+        "deutscheWelle": "Emițătorul internațional al Germaniei",
+        "leMonde": "Știri franceze, în franceză",
+        "timesOfIndia": "Cele mai importante știri din India"
+      },
+      "tech": {
+        "theVerge": "Tehnologie, știință și cultură",
+        "arsTechnica": "Știri tehnice aprofundate",
+        "techCrunch": "Startup-uri și afaceri din tehnologie",
+        "wired": "Cum schimbă tehnologia lumea",
+        "techmeme": "Cele mai importante știri tehnice ale zilei",
+        "404Media": "Jurnalism tehnologic independent",
+        "mITTechnologyReview": "Tehnologii emergente",
+        "daringFireball": "Comentarii despre Apple și tehnologie",
+        "engadget": "Gadgeturi și tehnologie de consum",
+        "9to5Mac": "Știri despre Apple",
+        "9to5Google": "Știri despre Google și Android",
+        "macRumors": "Știri și zvonuri despre Mac și iPhone",
+        "lifehacker": "Sfaturi ca să faci treaba mai ușor",
+        "hackerNews": "Link-uri votate de cititorii Hacker News",
+        "slashdot": "Știri pentru pasionați",
+        "productHunt": "Produse noi, în fiecare zi"
+      },
+      "security": {
+        "krebsOnSecurity": "Investigații despre criminalitatea cibernetică",
+        "schneierOnSecurity": "Eseuri despre securitate și confidențialitate",
+        "theHackerNews": "Știri despre securitatea cibernetică",
+        "darkReading": "Securitate pentru profesioniști"
+      },
+      "programming": {
+        "theGitHubBlog": "Știri de la GitHub",
+        "thePragmaticEngineer": "Inginerie software și cariere în tehnologie",
+        "martinFowler": "Design și arhitectură software",
+        "simonWillison": "Python, date și instrumente AI",
+        "codingHorror": "Programare și oameni",
+        "smashingMagazine": "Design și dezvoltare web",
+        "cSSTricks": "Sfaturi și trucuri pentru front-end",
+        "realPython": "Tutoriale Python",
+        "dEVCommunity": "Articole de la dezvoltatori",
+        "theCloudflareBlog": "Rețele, securitate și web",
+        "kubernetes": "Știri de la proiectul Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Anunțuri de la OpenAI",
+        "googleDeepMind": "Cercetare de la Google DeepMind",
+        "huggingFaceBlog": "Modele și instrumente deschise",
+        "oneUsefulThing": "Ethan Mollick despre folosirea IA",
+        "importAI": "Buletin săptămânal de cercetare în IA"
+      },
+      "science": {
+        "nASA": "Știri de la NASA",
+        "nature": "Cercetare și știri de la Nature",
+        "scientificAmerican": "Știință pentru toată lumea",
+        "scienceDaily": "Cele mai noi știri despre cercetare",
+        "newScientist": "Știri despre știință și tehnologie",
+        "scienceNews": "Jurnalism științific independent",
+        "physOrg": "Fizică, spațiu și multe altele",
+        "nautilus": "Știința, legată de cultură",
+        "pewResearchCenter": "Date despre societate și tendințe"
+      },
+      "business": {
+        "wSJMarkets": "Știri despre piețe, de la Journal",
+        "theEconomistWorldThisWeek": "Știrile săptămânii, pe scurt",
+        "theEconomistFinance": "Finanțe și economie",
+        "financialTimes": "Știri internaționale de afaceri",
+        "cNBC": "Cele mai importante știri și analize",
+        "fastCompany": "Afaceri, design și inovație",
+        "fortune": "Știri din afaceri",
+        "sethSBlog": "Postări zilnice scurte despre marketing și muncă",
+        "aBCBusiness": "Știri de afaceri de la ABC"
+      },
+      "sport": {
+        "bBCSport": "Sport de la BBC",
+        "theGuardianFootball": "Știri și reportaje despre fotbal",
+        "theAthletic": "Jurnalism sportiv",
+        "formula1": "Cele mai noi știri din Formula 1",
+        "yahooSports": "Titlurile sportive",
+        "aBCSport": "Sport de la ABC"
+      },
+      "gaming": {
+        "polygon": "Jocuri și divertisment",
+        "pCGamer": "Știri despre jocurile pe PC",
+        "iGN": "Știri și recenzii despre jocuri",
+        "rockPaperShotgun": "Jocuri pe PC",
+        "eurogamer": "Știri și recenzii despre jocuri"
+      },
+      "design": {
+        "designMilk": "Design modern",
+        "colossal": "Artă și cultură vizuală",
+        "itSNiceThat": "Lucrări creative",
+        "uXCollective": "Articole despre design UX",
+        "dezeen": "Arhitectură, interioare și design",
+        "designboom": "Arhitectură, design și artă",
+        "creativeBloq": "Artă, design și instrumente creative",
+        "creativeBoom": "Design grafic, ilustrație și cariere creative",
+        "nielsenNormanGroup": "Sfaturi UX bazate pe cercetare",
+        "sidebar": "Cinci linkuri de design pe zi",
+        "codrops": "Design web și programare creativă",
+        "core77": "Design industrial",
+        "abduzeedo": "Inspirație în design",
+        "yankoDesign": "Design de produs",
+        "pRINT": "Design grafic și cultură vizuală",
+        "typewolf": "Fonturi și tipografie în uz",
+        "aListApart": "Design web și conținut, de ieri și de azi"
+      },
+      "culture": {
+        "atlasObscura": "Locuri și povești curioase",
+        "openCulture": "Cultură și educație gratuite",
+        "variety": "Industria filmului, a televiziunii și a muzicii",
+        "pitchfork": "Știri despre muzică",
+        "aBCCulture": "Divertisment și cultură de la ABC"
+      },
+      "food": {
+        "bonAppTit": "Rețete și povești culinare",
+        "smittenKitchen": "Gătit acasă",
+        "budgetBytes": "Rețete ieftine și bune",
+        "minimalistBaker": "Rețete simple, vegetale"
+      },
+      "comics": {
+        "xkcd": "Romantism, sarcasm, matematică și limbă",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Benzi desenate absurde",
+        "existentialComics": "Glume filosofice",
+        "pennyArcade": "Benzi desenate despre jocuri",
+        "gunnerkriggCourt": "Poveste fantastică de lungă durată",
+        "orderOfTheStick": "Saga fantasy cu oameni-băț"
+      }
+    }
+  },
+  "views": {
+    "all": "Toate articolele",
+    "today": "Azi",
+    "yesterday": "Ieri"
+  },
+  "calm": {
+    "0": "Inspiră. Expiră.",
+    "1": "Valul poate aștepta.",
+    "2": "E timpul să privești pe fereastră.",
+    "3": "Ridică-te și întinde-ți picioarele.",
+    "4": "Internetul va fi și mai târziu aici.",
+    "5": "Poate faci o ceașcă de ceai.",
+    "6": "Nimic după ce să alergi.",
+    "7": "Odihnește-ți ochii.",
+    "8": "Bea un pahar cu apă.",
+    "9": "Destul pentru acum.",
+    "10": "Ieși afară.",
+    "11": "Calmul e în regulă.",
+    "12": "Pune-ți picioarele sus.",
+    "13": "Liniștea e bună și ea.",
+    "14": "Lasă gândurile să plutească."
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "app": {
+    "markedRead_one": "Označena je {{count}} objava kao pročitana",
+    "markedRead_few": "Označene su {{count}} objave kao pročitane",
+    "markedRead_other": "Označeno je {{count}} objava kao pročitanih",
+    "undo": "Poništi",
+    "newPosts_one": "{{count}} nova objava",
+    "newPosts_few": "{{count}} nove objave",
+    "newPosts_other": "{{count}} novih objava",
+    "allCaughtUp": "Sve je pročitano",
+    "configure": "Podešavanja",
+    "discover": "Otkrij",
+    "allPosts": "Sve objave",
+    "goToAllPosts": "Driftpost, idi na Sve objave",
+    "close": "Zatvori",
+    "followSite": "Prati sajt",
+    "importOpml": "Uvezi OPML",
+    "menu": "Meni",
+    "menuDescription": "Tvoji izvori, Otkrij i Podešavanja",
+    "openMenu": "Otvori meni",
+    "updated": "Ažurirano {{time}}",
+    "markAllRead": "Označi sve kao pročitano",
+    "refreshFeeds": "Osveži izvore",
+    "refresh": "Osveži"
+  },
+  "sidebar": {
+    "feeds": "Izvori",
+    "allPosts": "Sve objave",
+    "yesterday": "Juče",
+    "today": "Danas",
+    "hideReadFeeds": "Sakrij pročitane izvore",
+    "readFeeds_one": "{{count}} pročitan izvor",
+    "readFeeds_few": "{{count}} pročitana izvora",
+    "readFeeds_other": "{{count}} pročitanih izvora",
+    "empty": "Dodaj sajt iznad i počni da čitaš.",
+    "refreshFailed": "Poslednje osvežavanje nije uspelo",
+    "drag": {
+      "start": "Premešta se: {{title}}",
+      "end": "Premešteno: {{title}}",
+      "cancel": "{{title}}: ostaje na istom mestu"
+    }
+  },
+  "feedMenu": {
+    "options": "Opcije: {{title}}",
+    "rename": "Preimenuj…",
+    "moveUp": "Pomeri gore",
+    "moveDown": "Pomeri dole",
+    "unfollowMenu": "Prestani da pratiš…",
+    "cancel": "Otkaži",
+    "unfollow": {
+      "title": "Prestati sa praćenjem: {{title}}?",
+      "description": "Njegove objave se uklanjaju iz Driftposta. Možeš ga ponovo zapratiti kasnije.",
+      "done": "Praćenje prekinuto: {{title}}",
+      "confirm": "Prestani da pratiš"
+    },
+    "renameDialog": {
+      "title": "Preimenuj izvor",
+      "description": "Menja samo naziv u Driftpostu. Osvežavanja zadržavaju tvoj naziv.",
+      "label": "Naziv izvora",
+      "save": "Sačuvaj"
+    }
+  },
+  "addFeed": {
+    "following": "Pratiš: {{title}}",
+    "show": "Prikaži",
+    "error": "Taj sajt nije moguće zapratiti",
+    "placeholder": "Sajt ili adresa izvora",
+    "follow": "Prati"
+  },
+  "welcome": {
+    "heading": "Driftpost te pozdravlja",
+    "tagline": "Mirna čitaonica za blogove i novinske sajtove.",
+    "points": {
+      "noAccount": {
+        "title": "Bez naloga, bez prijavljivanja",
+        "text": "Nema ničega za registraciju. Otvori Driftpost i počni da čitaš."
+      },
+      "noServer": {
+        "title": "Ništa se ne čuva na serveru",
+        "text": "Tvoji izvori, stanje pročitanosti i podešavanja ostaju samo u ovom pregledaču. Niko drugi ih ne vidi."
+      },
+      "noAds": {
+        "title": "Bez reklama, bez praćenja",
+        "text": "Niko ne prati šta čitaš i ništa na stranici ne pokušava da ti nešto proda."
+      },
+      "noAlgorithm": {
+        "title": "Bez algoritma",
+        "text": "Samo objave sa sajtova koje izabereš, od najnovijih. Ništa se ne rangira, ne ističe niti promoviše."
+      },
+      "noAi": {
+        "title": "Bez veštačke inteligencije koja uči od tebe",
+        "text": "Nema AI agenata, ni ičega što uči iz onoga što čitaš ili o tebi pravi profil."
+      },
+      "calm": {
+        "title": "Mirno čitanje",
+        "text": "Celi članci u preglednom čitaču i filteri za teme i reči koje radije preskačeš."
+      }
+    },
+    "discover": "Otkrij izvore za praćenje",
+    "importOpml": "Uvezi OPML",
+    "restoreBackup": "Vrati Driftpost rezervnu kopiju",
+    "openMenu": "Ili <menu>otvori meni</menu> i nalepi adresu bilo kog sajta."
+  },
+  "discover": {
+    "intro": "Popularni izvori za početak. Zaprati nekoliko pa se vrati kad god poželiš.",
+    "search": "Pretraži izvore",
+    "categories": "Kategorije",
+    "all": "Sve",
+    "noMatch": "Nijedan izvor ne odgovara pretrazi „{{query}}“. I dalje možeš da zapratiš bilo koji sajt: pritisni + pored Driftpost loga i nalepi njegovu adresu.",
+    "following": "Pratiš: {{title}}",
+    "show": "Prikaži",
+    "alreadyFollow": "Već pratiš {{title}}",
+    "followError": "Nije moguće zapratiti: {{title}}",
+    "showFeed": "Prikaži: {{title}}",
+    "followFeed": "Prati: {{title}}",
+    "followingBtn": "Pratiš",
+    "follow": "Prati"
+  },
+  "kofi": {
+    "heading": "Sviđa ti se Driftpost?",
+    "body": "Besplatan je, bez reklama i praćenja. Ako želiš da ga podržiš, možeš da mi kupiš ledenu kafu.",
+    "buttonAlt": "Podrži me na Ko-fi"
+  },
+  "endCard": {
+    "heading": "To je bila poslednja objava",
+    "in": "Izvor: {{name}}",
+    "unreadHere_one": "Još {{count}} nepročitana objava je iznad na listi.",
+    "unreadHere_few": "Još {{count}} nepročitane objave su iznad na listi.",
+    "unreadHere_other": "Još {{count}} nepročitanih objava je iznad na listi.",
+    "caughtUpHere": "Ovde je sve pročitano.",
+    "nextTitle": "Sledeće: {{title}} (→)",
+    "next": "Sledeće: {{title}}",
+    "back": "Nazad na listu"
+  },
+  "list": {
+    "empty": {
+      "today": "Danas još nema ničeg novog. Današnje objave stižu kako se izvori ažuriraju.",
+      "yesterday": "Ništa od juče.",
+      "default": "Ovde još nema ničeg. Nove objave stižu kako se izvori ažuriraju."
+    },
+    "previewLabel": "Pregled objave na tvojim listama",
+    "unread": "Nepročitano",
+    "caughtUp": "Sve je pročitano.",
+    "sample": {
+      "title": "Šta je plima ostavila za sobom",
+      "summary": "Bez žurbe i bez ičega što treba stići. Skuvaj kafu, nađi mirno mesto i čitaj u ritmu talasa."
+    }
+  },
+  "reader": {
+    "article": "Članak",
+    "backToList": "Nazad na listu",
+    "previous": "Prethodni članak",
+    "next": "Sledeći članak",
+    "openOriginal": "Otvori original",
+    "close": "Zatvori članak",
+    "closeTooltip": "Zatvori (Esc)",
+    "loadingFull": "Učitava se ceo članak…",
+    "fullFailed": "Ovaj izvor deli samo pregled, a ceo članak nije moguće učitati.",
+    "readOnSite": "Pročitaj na sajtu",
+    "youtube": {
+      "watch": "Gledaj na YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "„{{word}}“ je već u tvojim filterima",
+    "hiding": "Objave sa rečju „{{word}}“ u naslovu se sakrivaju",
+    "undo": "Poništi",
+    "toolbar": "Dodaj filter",
+    "add": "Dodati filter „{{word}}“?"
+  },
+  "postTags": {
+    "tags": "Oznake",
+    "topicDescription": "Tema, određena na osnovu oznaka i linka",
+    "hideOptions": "{{label}}: opcije skrivanja",
+    "topic": "Tema",
+    "feedTag": "Oznaka iz izvora",
+    "hideTopic": "Sakrij sve objave: {{label}}",
+    "hideTag": "Sakrij objave sa oznakom „{{label}}“",
+    "hidingTopic": "Objave se sakrivaju: {{label}}",
+    "changeAnytime": "Ovo možeš da promeniš kad god u Podešavanja → Filteri.",
+    "undo": "Poništi",
+    "alreadyHidden": "Objave sa oznakom „{{tag}}“ su već sakrivene",
+    "hidingTag": "Objave sa oznakom „{{tag}}“ se sakrivaju"
+  },
+  "settings": {
+    "nav": "Podešavanja",
+    "preview": "Pregled",
+    "custom": "Prilagođeno",
+    "appearance": {
+      "title": "Izgled",
+      "theme": "Tema",
+      "light": "Svetla",
+      "dark": "Tamna",
+      "system": "Sistemska",
+      "textSize": {
+        "label": "Veličina teksta",
+        "hint": "Za sav tekst u Driftpostu."
+      }
+    },
+    "articleList": {
+      "title": "Lista članaka",
+      "hideRead": {
+        "label": "Sakrij pročitane objave",
+        "hint": "Objave koje otvoriš ostaju vidljive dok ne pređeš na drugu listu."
+      },
+      "readOnScroll": {
+        "label": "Označi kao pročitano kad se pređe preko njih",
+        "hint": "Nepročitane objave se računaju kao pročitane čim se pomere iz vidokruga."
+      },
+      "colorDots": {
+        "label": "Obojene tačke za nepročitano",
+        "hint": "Tačka pored nepročitanih objava preuzima glavnu boju ikone izvora."
+      },
+      "descriptions": {
+        "label": "Prikaži opise",
+        "hint": "Kratak tekst ispod svakog naslova na tvojim listama."
+      },
+      "thumbnails": "Sličice"
+    },
+    "reading": {
+      "title": "Čitanje",
+      "openInApp": "Otvaraj članke u aplikaciji",
+      "hideSidebar": {
+        "label": "Sakrij bočnu traku tokom čitanja",
+        "hint": "Kad je članak otvoren, lista i članak dobijaju ceo ekran. Tvoji izvori su u meniju."
+      },
+      "loadPictures": {
+        "label": "Učitaj slike",
+        "hint": "Slike u člancima se učitavaju sa sajtova koji ih objavljuju, pa ti sajtovi vide tvoju IP adresu."
+      },
+      "lineHeight": {
+        "label": "Razmak između redova",
+        "hint": "Prostor između redova u tekstu članka.",
+        "custom": "Prilagođen razmak između redova"
+      },
+      "previewLabel": "Pregled teksta članka",
+      "sample": "Plima se kasno popodne polako povlači i ostavlja pesak gladak i taman. Galebovi bez žurbe šetaju ivicom vode, a svetlost iz bele prelazi u zlatnu. Ovde nema ničega što treba stići, samo sledeći talas, i onaj posle njega."
+    },
+    "filters": {
+      "title": "Filteri",
+      "description": "Sakrivene objave se ne prikazuju ni na jednoj listi i ne računaju se kao nepročitane.",
+      "topics": {
+        "label": "Teme",
+        "hint": "Određuju se na osnovu oznaka koje izvori daju svojim objavama i reči u linku, poput /sport/. Objave bez tih tragova još nisu razvrstane.",
+        "group": "Teme za sakrivanje",
+        "hide": "Sakrij temu: {{topic}}"
+      },
+      "tags": {
+        "label": "Oznake",
+        "hint": "Objave sa ovim oznakama iz izvora su sakrivene. Dodaj još klikom na oznaku u članku.",
+        "list": "Sakrivene oznake",
+        "show": "Ponovo prikaži objave sa oznakom {{tag}}"
+      },
+      "words": {
+        "label": "Reči u naslovu",
+        "hint": "Samo cele reči, velika i mala slova nisu bitna.",
+        "placeholder": "Dodaj reč, npr. kripto",
+        "inputLabel": "Ključna reč za filtriranje",
+        "add": "Dodaj",
+        "exists": "„{{word}}“ je već u tvojim filterima.",
+        "list": "Filtrirane reči",
+        "remove": "Ukloni {{word}}",
+        "none": "Još nema filtera."
+      }
+    },
+    "importExport": {
+      "title": "Uvoz i izvoz izvora",
+      "description": "Prenosi svoje pretplate između Driftposta i drugih čitača izvora pomoću OPML datoteke. Prenose se samo izvori, bez objava i podešavanja."
+    },
+    "backup": {
+      "title": "Rezervna kopija i vraćanje",
+      "description": "Sve u jednoj datoteci: tvoji izvori, sve objave sa stanjem pročitanosti, podešavanja i filteri. Driftpost čuva tvoje podatke samo u ovom pregledaču, pa je rezervna kopija način da ih preneseš ili sačuvaš.",
+      "reminder": {
+        "label": "Podseti me na rezervnu kopiju",
+        "hint": "Na svakih 30 dana Driftpost te traži da preuzmeš rezervnu kopiju."
+      }
+    },
+    "privacy": {
+      "title": "Privatnost",
+      "note": "Nema naloga, reklama ni praćenja. Tvoji izvori, objave, stanje pročitanosti i podešavanja čuvaju se samo u ovom pregledaču i niko drugi ih ne vidi.",
+      "link": "Detalji o privatnosti"
+    },
+    "faq": {
+      "title": "Česta pitanja",
+      "description": "Gde se čuvaju tvoji izvori, šta se dešava ako obrišeš podatke pregledača, kako da instaliraš Driftpost kao aplikaciju i još mnogo toga.",
+      "link": "Pročitaj česta pitanja"
+    },
+    "about": {
+      "title": "O aplikaciji",
+      "intro": "Driftpost {{version}}. Besplatan i otvorenog koda pod MIT licencom. <repo>GitHub</repo>",
+      "contact": "Za pitanja ili povratne informacije javi se na <mail>driftpost_app@pm.me</mail> ili <issues>prijavi problem</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Font",
+    "hint": "Google Fonts se učitavaju od Googlea, koji tada vidi tvoju IP adresu. Ugrađeni fontovi nikoga ne kontaktiraju.",
+    "builtIn": "Ugrađeni",
+    "anotherGoogleFont": "Drugi Google font…",
+    "placeholder": "Naziv fonta, npr. Lora",
+    "familyLabel": "Naziv porodice fontova iz Google Fonts",
+    "useFont": "Koristi font",
+    "cancel": "Otkaži",
+    "try": "Probaj:",
+    "browse": "ili pregledaj <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Font postavljen: {{font}}",
+      "notFound": "„{{font}}“ nije pronađen u Google Fonts. Proveri pravopis na fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Preuzmi rezervnu kopiju",
+    "restore": "Vrati iz rezervne kopije",
+    "lastBackup": "Poslednja rezervna kopija: <time>{{when}}</time>",
+    "lastBackupNever": "Poslednja rezervna kopija: nikad",
+    "toast": {
+      "downloaded": "Rezervna kopija preuzeta",
+      "downloadFailed": "Rezervnu kopiju nije moguće napraviti",
+      "readFailed": "Tu datoteku nije moguće pročitati",
+      "restored": "Rezervna kopija vraćena",
+      "restoreFailed": "Rezervnu kopiju nije moguće vratiti. Ništa nije promenjeno."
+    },
+    "confirm": {
+      "title": "Zameniti sve ovom rezervnom kopijom?",
+      "description": "{{summary}}. Tvoji trenutni izvori, objave, stanje pročitanosti i podešavanja u ovom pregledaču zamenjuju se onima iz rezervne kopije. Ako želiš da ih sačuvaš, prvo preuzmi rezervnu kopiju.",
+      "cancel": "Otkaži",
+      "action": "Zameni i vrati"
+    }
+  },
+  "opml": {
+    "import": "Uvezi OPML",
+    "export": "Izvezi OPML",
+    "toast": {
+      "noFeeds": "Još ne pratiš nijedan izvor",
+      "exported_one": "Izvezen je {{count}} izvor",
+      "exported_few": "Izvezena su {{count}} izvora",
+      "exported_other": "Izvezeno je {{count}} izvora",
+      "tooLarge": "Ta datoteka je prevelika da bi bila OPML datoteka",
+      "reading": "Čitaju se pretplate…",
+      "fetching": "Preuzimaju se izvori… {{done}} od {{total}}",
+      "failed": "Uvoz nije uspeo"
+    },
+    "summary": {
+      "allFollowed": "Već pratiš sve izvore iz te datoteke",
+      "nothing": "Nema ničega za uvoz",
+      "imported_one": "Uvezen je {{count}} izvor",
+      "imported_few": "Uvezena su {{count}} izvora",
+      "imported_other": "Uvezeno je {{count}} izvora",
+      "alreadyFollowed": "{{count}} već praćeno",
+      "failed": "{{count}} trenutno nije moguće učitati"
+    },
+    "duplicateNote": "Preskočeno, već pratiš: {{shown}}",
+    "duplicateNoteMore": "Preskočeno, već pratiš: {{shown}} i još {{count}}"
+  },
+  "deleteData": {
+    "button": "Obriši sve podatke",
+    "summary": "Uklanja tvoje izvore, objave, stanje pročitanosti, podešavanja i filtere iz ovog pregledača.",
+    "toast": {
+      "failed": "Nije moguće obrisati sve",
+      "failedHint": "Zatvori ostale kartice sa Driftpostom i pokušaj ponovo."
+    },
+    "confirm": {
+      "title": "Obrisati sve podatke?",
+      "description": "Briše se sve što Driftpost čuva u ovom pregledaču: tvoji izvori, objave, stanje pročitanosti, podešavanja i filteri. Ovo se ne može poništiti, pa prvo preuzmi rezervnu kopiju ako bi ih možda poželeo nazad.",
+      "cancel": "Otkaži",
+      "action": "Obriši sve"
+    }
+  },
+  "backupReminder": {
+    "title": "Vreme je za rezervnu kopiju",
+    "descriptionSince_one": "Poslednja rezervna kopija je napravljena pre {{count}} dan. Preuzmi svoje izvore, stanje pročitanosti i podešavanja u jednoj datoteci, za slučaj da se podaci ovog pregledača obrišu.",
+    "descriptionSince_few": "Poslednja rezervna kopija je napravljena pre {{count}} dana. Preuzmi svoje izvore, stanje pročitanosti i podešavanja u jednoj datoteci, za slučaj da se podaci ovog pregledača obrišu.",
+    "descriptionSince_other": "Poslednja rezervna kopija je napravljena pre {{count}} dana. Preuzmi svoje izvore, stanje pročitanosti i podešavanja u jednoj datoteci, za slučaj da se podaci ovog pregledača obrišu.",
+    "descriptionFirst": "Driftpost sve čuva samo u ovom pregledaču. Preuzmi svoje izvore, stanje pročitanosti i podešavanja u jednoj datoteci, za slučaj da se njegovi podaci obrišu.",
+    "download": "Preuzmi",
+    "later": "Kasnije"
+  },
+  "errors": {
+    "offline": "Izgleda da si van mreže",
+    "requestFailed": "Zahtev nije uspeo ({{status}})",
+    "notFound": "Na toj adresi nema ničega. Proveri da li je ispravna ({{status}})",
+    "noSuchSite": "Na toj adresi nije pronađen sajt. Proveri da li je ispravna",
+    "siteBlocked": "Ovaj sajt blokira čitače izvora poput Driftposta, pa se ovde ne može čitati ({{status}})",
+    "siteBusy": "Sajt odbija previše zahteva. Pokušaj ponovo kasnije ({{status}})",
+    "siteDown": "Sajt trenutno ne radi ispravno. Pokušaj ponovo kasnije ({{status}})",
+    "siteError": "Sajt je odgovorio greškom ({{status}})",
+    "enterAddress": "Unesi sajt ili adresu izvora",
+    "badAddress": "Ovo ne liči na internet adresu",
+    "noFeedFound": "Na tom sajtu nije pronađen izvor",
+    "alreadyFollowing": "Već pratiš {{title}}",
+    "feedNeedsName": "Daj izvoru naziv",
+    "noFeedsInFile": "U toj datoteci nema izvora",
+    "refreshFailed": "Osvežavanje nije uspelo",
+    "loadFailed": "Ovaj izvor nije moguće učitati",
+    "notAFeed": "Ovo ne liči na izvor",
+    "notABackup": "Ta datoteka nije Driftpost rezervna kopija",
+    "backupNewer": "Ova rezervna kopija potiče iz novije verzije Driftposta. Ponovo učitaj stranicu i pokušaj opet.",
+    "backupFeedsDamaged": "Izvori u rezervnoj kopiji su oštećeni",
+    "backupPostsDamaged": "Objave u rezervnoj kopiji su oštećene",
+    "notOpml": "Ta datoteka nije ispravna OPML datoteka",
+    "opmlEmpty": "Ta OPML datoteka nema nijednu pretplatu"
+  },
+  "time": {
+    "nowShort": "sad",
+    "justNow": "upravo sad",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_few": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} č",
+    "hoursShort_few": "{{count}} č",
+    "hoursShort_other": "{{count}} č",
+    "daysShort_one": "{{count}} d",
+    "daysShort_few": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "danas",
+    "daysAgo_one": "pre {{count}} dan",
+    "daysAgo_few": "pre {{count}} dana",
+    "daysAgo_other": "pre {{count}} dana"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politika",
+    "business": "Biznis",
+    "entertainment": "Zabava",
+    "technology": "Tehnologija",
+    "science": "Nauka i zdravlje"
+  },
+  "sizes": {
+    "s": "Mala",
+    "m": "Podrazumevana",
+    "l": "Velika",
+    "xl": "Veoma velika",
+    "xxl": "Ogromna",
+    "xxxl": "Najveća"
+  },
+  "lineHeights": {
+    "compact": "Zbijeno",
+    "default": "Podrazumevano",
+    "relaxed": "Prozračno"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Slika",
+      "hint": "Slika objave ako je ima, inače ikona izvora."
+    },
+    "icon": {
+      "label": "Ikona izvora",
+      "hint": "Ikona izvora na pločici u njegovoj boji, za svaku objavu."
+    },
+    "none": {
+      "label": "Bez sličica",
+      "hint": "Samo tekst: naslovi koriste punu širinu."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "U aplikaciji",
+      "hint": "Tekst članka u Driftpostovom rasporedu."
+    },
+    "tab": {
+      "label": "Nova kartica",
+      "hint": "Sajt članka u novoj kartici pregledača."
+    }
+  },
+  "fonts": {
+    "system": "Sistemski",
+    "serif": "Serifni",
+    "mono": "Monospace"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Vesti",
+      "tech": "Tehnologija",
+      "security": "Bezbednost",
+      "programming": "Programiranje",
+      "ai": "Veštačka inteligencija",
+      "science": "Nauka",
+      "business": "Biznis",
+      "sport": "Sport",
+      "gaming": "Igre",
+      "design": "Dizajn",
+      "culture": "Kultura",
+      "food": "Hrana",
+      "comics": "Stripovi"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Glavne vesti sa BBC-ja",
+        "bBCNewsWorld": "Svetske vesti sa BBC-ja",
+        "theGuardianWorld": "Svetske vesti iz The Guardian",
+        "aBCTopStories": "Glavne vesti australijskog ABC-ja",
+        "aBCWorld": "Svetske vesti sa ABC-ja",
+        "theConversationAU": "Australijski akademici objašnjavaju vesti svojim rečima",
+        "theConversationUK": "Britanski akademici objašnjavaju vesti svojim rečima",
+        "theConversationUS": "Američki akademici objašnjavaju vesti svojim rečima",
+        "nPRNews": "Vesti američkog javnog radija",
+        "theNewYorkTimes": "Tekstovi sa naslovne strane",
+        "nYTWorld": "Svetske vesti iz Timesa",
+        "washingtonPostWorld": "Svetske vesti iz Posta",
+        "axios": "Kratko o vestima dana",
+        "proPublica": "Istraživačko novinarstvo",
+        "theAtlantic": "Ideje, politika i kultura",
+        "theNewYorker": "Reportaže, eseji i proza",
+        "vox": "Vesti uz objašnjenje",
+        "deutscheWelle": "Međunarodni emiter iz Nemačke",
+        "leMonde": "Francuske vesti, na francuskom",
+        "timesOfIndia": "Glavne vesti iz Indije"
+      },
+      "tech": {
+        "theVerge": "Tehnologija, nauka i kultura",
+        "arsTechnica": "Detaljne vesti o tehnologiji",
+        "techCrunch": "Startapi i tehnološki biznis",
+        "wired": "Kako tehnologija menja svet",
+        "techmeme": "Glavne tehnološke vesti dana",
+        "404Media": "Nezavisno tehnološko novinarstvo",
+        "mITTechnologyReview": "Nove tehnologije u razvoju",
+        "daringFireball": "Komentari o Appleu i tehnologiji",
+        "engadget": "Gedžeti i potrošačka tehnologija",
+        "9to5Mac": "Vesti o Appleu",
+        "9to5Google": "Vesti o Googleu i Androidu",
+        "macRumors": "Vesti i glasine o Macu i iPhoneu",
+        "lifehacker": "Saveti kako da obaviš stvari",
+        "hackerNews": "Linkovi koje su čitaoci Hacker News najviše glasali",
+        "slashdot": "Vesti za štrebere",
+        "productHunt": "Novi proizvodi, svaki dan"
+      },
+      "security": {
+        "krebsOnSecurity": "Istrage o sajber kriminalu",
+        "schneierOnSecurity": "Eseji o bezbednosti i privatnosti",
+        "theHackerNews": "Vesti o sajber bezbednosti",
+        "darkReading": "Bezbednost za profesionalce"
+      },
+      "programming": {
+        "theGitHubBlog": "Vesti sa GitHub-a",
+        "thePragmaticEngineer": "Softversko inženjerstvo i karijere u tehnologiji",
+        "martinFowler": "Dizajn i arhitektura softvera",
+        "simonWillison": "Python, podaci i AI alati",
+        "codingHorror": "Programiranje i ljudi",
+        "smashingMagazine": "Veb dizajn i razvoj",
+        "cSSTricks": "Saveti i trikovi za front-end",
+        "realPython": "Python tutorijali",
+        "dEVCommunity": "Objave programera",
+        "theCloudflareBlog": "Mreže, bezbednost i veb",
+        "kubernetes": "Vesti iz projekta Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Objave iz OpenAI",
+        "googleDeepMind": "Istraživanja iz Google DeepMind",
+        "huggingFaceBlog": "Otvoreni modeli i alati",
+        "oneUsefulThing": "Ethan Mollick o korišćenju veštačke inteligencije",
+        "importAI": "Nedeljni bilten o istraživanjima veštačke inteligencije"
+      },
+      "science": {
+        "nASA": "Vesti iz NASA",
+        "nature": "Istraživanja i vesti iz Nature",
+        "scientificAmerican": "Nauka za sve",
+        "scienceDaily": "Najnovije vesti iz istraživanja",
+        "newScientist": "Vesti iz nauke i tehnologije",
+        "scienceNews": "Nezavisno naučno novinarstvo",
+        "physOrg": "Fizika, svemir i još mnogo toga",
+        "nautilus": "Nauka povezana sa kulturom",
+        "pewResearchCenter": "Podaci o društvu i trendovima"
+      },
+      "business": {
+        "wSJMarkets": "Vesti sa tržišta iz Journala",
+        "theEconomistWorldThisWeek": "Vesti nedelje ukratko",
+        "theEconomistFinance": "Finansije i ekonomija",
+        "financialTimes": "Međunarodne poslovne vesti",
+        "cNBC": "Glavne vesti i analize",
+        "fastCompany": "Biznis, dizajn i inovacije",
+        "fortune": "Poslovne vesti",
+        "sethSBlog": "Kratke dnevne objave o marketingu i radu",
+        "aBCBusiness": "Poslovne vesti sa ABC-ja"
+      },
+      "sport": {
+        "bBCSport": "Sport sa BBC-ja",
+        "theGuardianFootball": "Fudbalske vesti i izveštaji",
+        "theAthletic": "Sportsko novinarstvo",
+        "formula1": "Najnovije vesti iz F1",
+        "yahooSports": "Sportski naslovi",
+        "aBCSport": "Sport sa ABC-ja"
+      },
+      "gaming": {
+        "polygon": "Igre i zabava",
+        "pCGamer": "Vesti o PC igrama",
+        "iGN": "Vesti i recenzije igara",
+        "rockPaperShotgun": "PC igre",
+        "eurogamer": "Vesti i recenzije igara"
+      },
+      "design": {
+        "designMilk": "Moderan dizajn",
+        "colossal": "Umetnost i vizuelna kultura",
+        "itSNiceThat": "Kreativni radovi",
+        "uXCollective": "Tekstovi o UX dizajnu",
+        "dezeen": "Arhitektura, enterijeri i dizajn",
+        "designboom": "Arhitektura, dizajn i umetnost",
+        "creativeBloq": "Umetnost, dizajn i kreativni alati",
+        "creativeBoom": "Grafički dizajn, ilustracija i kreativne karijere",
+        "nielsenNormanGroup": "UX saveti zasnovani na istraživanjima",
+        "sidebar": "Pet dizajnerskih linkova dnevno",
+        "codrops": "Veb dizajn i kreativno programiranje",
+        "core77": "Industrijski dizajn",
+        "abduzeedo": "Dizajnerska inspiracija",
+        "yankoDesign": "Dizajn proizvoda",
+        "pRINT": "Grafički dizajn i vizuelna kultura",
+        "typewolf": "Fontovi i tipografija u upotrebi",
+        "aListApart": "Veb dizajn i sadržaj, s vremena na vreme"
+      },
+      "culture": {
+        "atlasObscura": "Neobična mesta i priče",
+        "openCulture": "Slobodna kultura i obrazovanje",
+        "variety": "Filmska, televizijska i muzička industrija",
+        "pitchfork": "Muzičke vesti",
+        "aBCCulture": "Zabava i kultura sa ABC-ja"
+      },
+      "food": {
+        "bonAppTit": "Recepti i priče o hrani",
+        "smittenKitchen": "Domaća kuhinja",
+        "budgetBytes": "Jeftini, dobri recepti",
+        "minimalistBaker": "Jednostavni biljni recepti"
+      },
+      "comics": {
+        "xkcd": "Romansa, sarkazam, matematika i jezik",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Apsurdni mali stripovi",
+        "existentialComics": "Filozofske šale",
+        "pennyArcade": "Stripovi o igrama",
+        "gunnerkriggCourt": "Dugotrajna fantastična priča",
+        "orderOfTheStick": "Fantastična saga o štapićastim likovima"
+      }
+    }
+  },
+  "views": {
+    "all": "Sve objave",
+    "today": "Danas",
+    "yesterday": "Juče"
+  },
+  "calm": {
+    "0": "Udahni. Izdahni.",
+    "1": "Plima može da sačeka.",
+    "2": "Vreme je da pogledaš kroz prozor.",
+    "3": "Razmrdaj noge.",
+    "4": "Internet će biti tu i kasnije.",
+    "5": "Možda skuvaj šolju čaja.",
+    "6": "Nema šta da se juri.",
+    "7": "Odmori oči.",
+    "8": "Popij čašu vode.",
+    "9": "Za sada je dovoljno.",
+    "10": "Izađi napolje.",
+    "11": "Mir je u redu.",
+    "12": "Podigni noge.",
+    "13": "I tišina je dobra.",
+    "14": "Pusti da misli lutaju."
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "Markerade {{count}} inlägg som läst",
+    "markedRead_other": "Markerade {{count}} inlägg som lästa",
+    "undo": "Ångra",
+    "newPosts_one": "{{count}} nytt inlägg",
+    "newPosts_other": "{{count}} nya inlägg",
+    "allCaughtUp": "Du har läst allt",
+    "configure": "Inställningar",
+    "discover": "Upptäck",
+    "allPosts": "Alla inlägg",
+    "goToAllPosts": "Driftpost, gå till Alla inlägg",
+    "close": "Stäng",
+    "followSite": "Följ en webbplats",
+    "importOpml": "Importera OPML",
+    "menu": "Meny",
+    "menuDescription": "Dina flöden, Upptäck och Inställningar",
+    "openMenu": "Öppna menyn",
+    "updated": "Uppdaterad {{time}}",
+    "markAllRead": "Markera alla som lästa",
+    "refreshFeeds": "Uppdatera flöden",
+    "refresh": "Uppdatera"
+  },
+  "sidebar": {
+    "feeds": "Flöden",
+    "allPosts": "Alla inlägg",
+    "yesterday": "Igår",
+    "today": "Idag",
+    "hideReadFeeds": "Dölj lästa flöden",
+    "readFeeds_one": "{{count}} flöde läst",
+    "readFeeds_other": "{{count}} flöden lästa",
+    "empty": "Lägg till en webbplats ovan för att börja läsa.",
+    "refreshFailed": "Senaste uppdateringen misslyckades",
+    "drag": {
+      "start": "Flyttar {{title}}",
+      "end": "Flyttade {{title}}",
+      "cancel": "{{title}} står kvar där den var"
+    }
+  },
+  "feedMenu": {
+    "options": "Alternativ för {{title}}",
+    "rename": "Byt namn…",
+    "moveUp": "Flytta upp",
+    "moveDown": "Flytta ned",
+    "unfollowMenu": "Avfölj…",
+    "cancel": "Avbryt",
+    "unfollow": {
+      "title": "Avfölja {{title}}?",
+      "description": "Dess inlägg tas bort från Driftpost. Du kan följa den igen senare.",
+      "done": "Slutade följa {{title}}",
+      "confirm": "Avfölj"
+    },
+    "renameDialog": {
+      "title": "Byt namn på flöde",
+      "description": "Ändrar bara namnet i Driftpost. Uppdateringar behåller ditt namn.",
+      "label": "Flödesnamn",
+      "save": "Spara"
+    }
+  },
+  "addFeed": {
+    "following": "Följer {{title}}",
+    "show": "Visa",
+    "error": "Det gick inte att följa den webbplatsen",
+    "placeholder": "Webbplats eller flöde",
+    "follow": "Följ"
+  },
+  "welcome": {
+    "heading": "Välkommen till Driftpost",
+    "tagline": "En lugn läsare för bloggar och nyhetssajter.",
+    "points": {
+      "noAccount": {
+        "title": "Inget konto, ingen inloggning",
+        "text": "Det finns inget att registrera sig för. Öppna Driftpost och börja läsa."
+      },
+      "noServer": {
+        "title": "Inget sparas på en server",
+        "text": "Dina flöden, lässtatus och inställningar stannar bara i den här webbläsaren. Ingen annan kan se dem."
+      },
+      "noAds": {
+        "title": "Inga annonser, ingen spårning",
+        "text": "Ingen följer vad du läser, och inget på sidan försöker sälja något till dig."
+      },
+      "noAlgorithm": {
+        "title": "Ingen algoritm",
+        "text": "Bara inläggen från de webbplatser du väljer, nyast först. Inget rankas, lyfts fram eller marknadsförs."
+      },
+      "noAi": {
+        "title": "Ingen AI som lär sig av dig",
+        "text": "Inga AI-agenter, och inget som lär sig av vad du läser eller bygger en profil av dig."
+      },
+      "calm": {
+        "title": "Lugn läsning",
+        "text": "Hela artiklar i en ren läsare, och filter för ämnen och ord du hellre slipper."
+      }
+    },
+    "discover": "Upptäck flöden att följa",
+    "importOpml": "Importera OPML",
+    "restoreBackup": "Återställ Driftpost-säkerhetskopia",
+    "openMenu": "Eller <menu>öppna menyn</menu> och klistra in adressen till en valfri webbplats."
+  },
+  "discover": {
+    "intro": "Populära flöden för att komma igång. Följ några och kom tillbaka när du vill.",
+    "search": "Sök flöden",
+    "categories": "Kategorier",
+    "all": "Alla",
+    "noMatch": "Inga flöden matchar ”{{query}}”. Du kan ändå följa vilken webbplats som helst: tryck på + bredvid Driftpost-logotypen och klistra in adressen.",
+    "following": "Följer {{title}}",
+    "show": "Visa",
+    "alreadyFollow": "Du följer redan {{title}}",
+    "followError": "Det gick inte att följa {{title}}",
+    "showFeed": "Visa {{title}}",
+    "followFeed": "Följ {{title}}",
+    "followingBtn": "Följer",
+    "follow": "Följ"
+  },
+  "kofi": {
+    "heading": "Gillar du Driftpost?",
+    "body": "Den är gratis, utan annonser och spårning. Om du vill stötta den kan du bjuda mig på en iskaffe.",
+    "buttonAlt": "Stötta mig på Ko-fi"
+  },
+  "endCard": {
+    "heading": "Det var sista inlägget",
+    "in": "i {{name}}",
+    "unreadHere_one": "{{count}} oläst inlägg finns fortfarande längre upp i listan.",
+    "unreadHere_other": "{{count}} olästa inlägg finns fortfarande längre upp i listan.",
+    "caughtUpHere": "Du har läst allt här.",
+    "nextTitle": "Nästa: {{title}} (→)",
+    "next": "Nästa: {{title}}",
+    "back": "Tillbaka till listan"
+  },
+  "list": {
+    "empty": {
+      "today": "Inget nytt idag än. Inlägg från idag dyker upp när dina flöden uppdateras.",
+      "yesterday": "Inget från igår.",
+      "default": "Inget här än. Nya inlägg dyker upp när dina flöden uppdateras."
+    },
+    "previewLabel": "Förhandsvisning av ett inlägg i dina listor",
+    "unread": "Olästa",
+    "caughtUp": "Du har läst allt.",
+    "sample": {
+      "title": "Det tidvattnet lämnade efter sig",
+      "summary": "Ingen brådska och inget att hinna med. Ta en kopp kaffe, hitta en lugn plats och läs i vågornas takt."
+    }
+  },
+  "reader": {
+    "article": "Artikel",
+    "backToList": "Tillbaka till listan",
+    "previous": "Föregående artikel",
+    "next": "Nästa artikel",
+    "openOriginal": "Öppna original",
+    "close": "Stäng artikeln",
+    "closeTooltip": "Stäng (Esc)",
+    "loadingFull": "Läser in hela artikeln…",
+    "fullFailed": "Det här flödet visar bara en förhandsvisning, och hela artikeln gick inte att läsa in.",
+    "readOnSite": "Läs den på webbplatsen",
+    "youtube": {
+      "watch": "Titta på YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "”{{word}}” finns redan i dina filter",
+    "hiding": "Döljer inlägg med ”{{word}}” i rubriken",
+    "undo": "Ångra",
+    "toolbar": "Lägg till filter",
+    "add": "Lägg till filter ”{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Taggar",
+    "topicDescription": "Ämne, avgjort utifrån taggarna och länken",
+    "hideOptions": "{{label}}: dölj alternativ",
+    "topic": "Ämne",
+    "feedTag": "Tagg från flödet",
+    "hideTopic": "Dölj alla {{label}}-inlägg",
+    "hideTag": "Dölj inlägg med taggen ”{{label}}”",
+    "hidingTopic": "Döljer {{label}}-inlägg",
+    "changeAnytime": "Ändra detta när du vill under Inställningar → Filter.",
+    "undo": "Ångra",
+    "alreadyHidden": "Inlägg med taggen ”{{tag}}” är redan dolda",
+    "hidingTag": "Döljer inlägg med taggen ”{{tag}}”"
+  },
+  "settings": {
+    "nav": "Inställningar",
+    "preview": "Förhandsvisning",
+    "custom": "Anpassad",
+    "appearance": {
+      "title": "Utseende",
+      "theme": "Tema",
+      "light": "Ljust",
+      "dark": "Mörkt",
+      "system": "System",
+      "textSize": {
+        "label": "Textstorlek",
+        "hint": "För all text i Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Artikellista",
+      "hideRead": {
+        "label": "Dölj lästa inlägg",
+        "hint": "Inlägg du öppnar syns tills du byter till en annan lista."
+      },
+      "readOnScroll": {
+        "label": "Markera som läst när du scrollat förbi",
+        "hint": "Olästa inlägg räknas som lästa när de scrollas upp och ur sikte."
+      },
+      "colorDots": {
+        "label": "Färglägg olästa prickar",
+        "hint": "Pricken bredvid olästa inlägg får flödesikonens huvudfärg."
+      },
+      "descriptions": {
+        "label": "Visa beskrivningar",
+        "hint": "Den korta texten under varje rubrik i dina listor."
+      },
+      "thumbnails": "Miniatyrer"
+    },
+    "reading": {
+      "title": "Läsning",
+      "openInApp": "Öppna artiklar i appen",
+      "hideSidebar": {
+        "label": "Dölj sidofältet vid läsning",
+        "hint": "När en artikel är öppen får listan och artikeln hela skärmen. Dina flöden finns i menyn."
+      },
+      "loadPictures": {
+        "label": "Läs in bilder",
+        "hint": "Bilder i artiklar hämtas från webbplatserna som publicerar dem, så de ser din IP-adress."
+      },
+      "lineHeight": {
+        "label": "Radavstånd",
+        "hint": "Avståndet mellan raderna i artikelns text.",
+        "custom": "Anpassat radavstånd"
+      },
+      "previewLabel": "Förhandsvisning av artikelns text",
+      "sample": "Tidvattnet dras sakta tillbaka under sen eftermiddag och lämnar sanden slät och mörk. Måsar går längs vattenbrynet utan någon brådska, och ljuset går från vitt till guld. Här finns inget att hinna med, bara nästa våg och den efter den."
+    },
+    "filters": {
+      "title": "Filter",
+      "description": "Dolda inlägg visas inte i någon lista och räknas inte som olästa.",
+      "topics": {
+        "label": "Ämnen",
+        "hint": "Avgörs utifrån taggarna som flöden ger sina inlägg och ord i länken, som /sport/. Inlägg utan de ledtrådarna är inte sorterade än.",
+        "group": "Ämnen att dölja",
+        "hide": "Dölj {{topic}}"
+      },
+      "tags": {
+        "label": "Taggar",
+        "hint": "Inlägg med dessa taggar från sitt flöde döljs. Lägg till fler genom att klicka på en tagg i en artikel.",
+        "list": "Dolda taggar",
+        "show": "Visa inlägg med taggen {{tag}} igen"
+      },
+      "words": {
+        "label": "Ord i rubriken",
+        "hint": "Endast hela ord. Versaler och gemener spelar ingen roll.",
+        "placeholder": "Lägg till ett ord, t.ex. krypto",
+        "inputLabel": "Nyckelord att filtrera bort",
+        "add": "Lägg till",
+        "exists": "”{{word}}” finns redan i dina filter.",
+        "list": "Filtrerade ord",
+        "remove": "Ta bort {{word}}",
+        "none": "Inga filter än."
+      }
+    },
+    "importExport": {
+      "title": "Importera och exportera flöden",
+      "description": "Flytta dina prenumerationer mellan Driftpost och andra flödesläsare med en OPML-fil. Bara flödena följer med, inte inlägg eller inställningar."
+    },
+    "backup": {
+      "title": "Säkerhetskopiering och återställning",
+      "description": "Allt i en fil: dina flöden, varje inlägg med sin lässtatus, dina inställningar och filter. Driftpost sparar bara dina data i den här webbläsaren, så en säkerhetskopia är hur du flyttar dem eller skyddar dem.",
+      "reminder": {
+        "label": "Påminn mig om att göra en säkerhetskopia",
+        "hint": "Var trettionde dag frågar Driftpost om du vill ladda ner en säkerhetskopia."
+      }
+    },
+    "privacy": {
+      "title": "Integritet",
+      "note": "Det finns inga konton, annonser eller spårning. Dina flöden, inlägg, lässtatus och inställningar sparas bara i den här webbläsaren, och ingen annan kan se dem.",
+      "link": "Information om integritet"
+    },
+    "faq": {
+      "title": "Vanliga frågor",
+      "description": "Var dina flöden sparas, vad som händer om du rensar webbläsarens data, hur du installerar Driftpost som app och mer.",
+      "link": "Läs vanliga frågor"
+    },
+    "about": {
+      "title": "Om",
+      "intro": "Driftpost {{version}}. Gratis och öppen källkod under MIT-licensen. <repo>GitHub</repo>",
+      "contact": "För frågor eller synpunkter, hör av dig till <mail>driftpost_app@pm.me</mail> eller <issues>skicka en felrapport</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Typsnitt",
+    "hint": "Google Fonts laddas från Google, som då ser din IP-adress. Inbyggda typsnitt kontaktar ingen.",
+    "builtIn": "Inbyggda",
+    "anotherGoogleFont": "Ett annat Google-typsnitt…",
+    "placeholder": "Typsnittets namn, t.ex. Lora",
+    "familyLabel": "Typsnittsfamiljens namn i Google Fonts",
+    "useFont": "Använd typsnitt",
+    "cancel": "Avbryt",
+    "try": "Prova:",
+    "browse": "eller bläddra på <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Typsnittet är satt till {{font}}",
+      "notFound": "Kunde inte hitta ”{{font}}” på Google Fonts. Kontrollera stavningen på fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Ladda ner säkerhetskopia",
+    "restore": "Återställ från säkerhetskopia",
+    "lastBackup": "Senaste säkerhetskopia: <time>{{when}}</time>",
+    "lastBackupNever": "Senaste säkerhetskopia: aldrig",
+    "toast": {
+      "downloaded": "Säkerhetskopian har laddats ner",
+      "downloadFailed": "Det gick inte att skapa säkerhetskopian",
+      "readFailed": "Det gick inte att läsa filen",
+      "restored": "Säkerhetskopian har återställts",
+      "restoreFailed": "Det gick inte att återställa säkerhetskopian. Inget ändrades."
+    },
+    "confirm": {
+      "title": "Ersätta allt med den här säkerhetskopian?",
+      "description": "{{summary}}. Dina nuvarande flöden, inlägg, lässtatus och inställningar i den här webbläsaren ersätts av säkerhetskopians. Ladda ner en säkerhetskopia först om du vill behålla dem.",
+      "cancel": "Avbryt",
+      "action": "Ersätt och återställ"
+    }
+  },
+  "opml": {
+    "import": "Importera OPML",
+    "export": "Exportera OPML",
+    "toast": {
+      "noFeeds": "Du följer inga flöden än",
+      "exported_one": "Exporterade {{count}} flöde",
+      "exported_other": "Exporterade {{count}} flöden",
+      "tooLarge": "Filen är för stor för att vara en OPML-fil",
+      "reading": "Läser prenumerationer…",
+      "fetching": "Hämtar flöden… {{done}} av {{total}}",
+      "failed": "Importen misslyckades"
+    },
+    "summary": {
+      "allFollowed": "Du följer redan alla flöden i den filen",
+      "nothing": "Inget att importera",
+      "imported_one": "Importerade {{count}} flöde",
+      "imported_other": "Importerade {{count}} flöden",
+      "alreadyFollowed": "{{count}} följs redan",
+      "failed": "{{count}} kunde inte läsas in just nu"
+    },
+    "duplicateNote": "Hoppade över, följs redan: {{shown}}",
+    "duplicateNoteMore": "Hoppade över, följs redan: {{shown}} och {{count}} till"
+  },
+  "deleteData": {
+    "button": "Radera all data",
+    "summary": "Tar bort dina flöden, inlägg, lässtatus, inställningar och filter från den här webbläsaren.",
+    "toast": {
+      "failed": "Det gick inte att radera allt",
+      "failedHint": "Stäng andra Driftpost-flikar och försök igen."
+    },
+    "confirm": {
+      "title": "Radera all data?",
+      "description": "Allt Driftpost sparar i den här webbläsaren raderas: dina flöden, inlägg, lässtatus, inställningar och filter. Det går inte att ångra, så ladda ner en säkerhetskopia först om du kanske vill ha tillbaka dem.",
+      "cancel": "Avbryt",
+      "action": "Radera allt"
+    }
+  },
+  "backupReminder": {
+    "title": "Dags för en säkerhetskopia",
+    "descriptionSince_one": "Din senaste säkerhetskopia var för {{count}} dag sedan. Ladda ner dina flöden, lässtatus och inställningar i en fil, ifall webbläsarens data rensas.",
+    "descriptionSince_other": "Din senaste säkerhetskopia var för {{count}} dagar sedan. Ladda ner dina flöden, lässtatus och inställningar i en fil, ifall webbläsarens data rensas.",
+    "descriptionFirst": "Driftpost sparar allt bara i den här webbläsaren. Ladda ner dina flöden, lässtatus och inställningar i en fil, ifall webbläsarens data rensas.",
+    "download": "Ladda ner",
+    "later": "Senare"
+  },
+  "errors": {
+    "offline": "Du verkar vara offline",
+    "requestFailed": "Förfrågan misslyckades ({{status}})",
+    "notFound": "Ingenting hittades på den adressen. Kontrollera att den stämmer ({{status}})",
+    "noSuchSite": "Hittade ingen webbplats på den adressen. Kontrollera att den stämmer",
+    "siteBlocked": "Den här webbplatsen blockerar flödesläsare som Driftpost, så den kan inte läsas här ({{status}})",
+    "siteBusy": "Webbplatsen tar emot för många förfrågningar. Försök igen senare ({{status}})",
+    "siteDown": "Webbplatsen fungerar inte ordentligt just nu. Försök igen senare ({{status}})",
+    "siteError": "Webbplatsen svarade med ett fel ({{status}})",
+    "enterAddress": "Ange en webbplats- eller flödesadress",
+    "badAddress": "Det ser inte ut som en webbadress",
+    "noFeedFound": "Hittade inget flöde på den webbplatsen",
+    "alreadyFollowing": "Du följer redan {{title}}",
+    "feedNeedsName": "Ge flödet ett namn",
+    "noFeedsInFile": "Inga flöden hittades i filen",
+    "refreshFailed": "Uppdateringen misslyckades",
+    "loadFailed": "Det gick inte att läsa in det här flödet",
+    "notAFeed": "Det här ser inte ut som ett flöde",
+    "notABackup": "Filen är inte en Driftpost-säkerhetskopia",
+    "backupNewer": "Den här säkerhetskopian är från en nyare version av Driftpost. Ladda om sidan och försök igen.",
+    "backupFeedsDamaged": "Säkerhetskopians flöden är skadade",
+    "backupPostsDamaged": "Säkerhetskopians inlägg är skadade",
+    "notOpml": "Filen är inte en giltig OPML-fil",
+    "opmlEmpty": "OPML-filen har inga prenumerationer"
+  },
+  "time": {
+    "nowShort": "nu",
+    "justNow": "just nu",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} t",
+    "hoursShort_other": "{{count}} t",
+    "daysShort_one": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "idag",
+    "daysAgo_one": "{{count}} dag sedan",
+    "daysAgo_other": "{{count}} dagar sedan"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politik",
+    "business": "Ekonomi",
+    "entertainment": "Nöje",
+    "technology": "Teknik",
+    "science": "Vetenskap och hälsa"
+  },
+  "sizes": {
+    "s": "Liten",
+    "m": "Standard",
+    "l": "Stor",
+    "xl": "Extra stor",
+    "xxl": "Extra extra stor",
+    "xxxl": "Störst"
+  },
+  "lineHeights": {
+    "compact": "Kompakt",
+    "default": "Standard",
+    "relaxed": "Luftig"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Bild",
+      "hint": "Inläggets bild när det finns en, annars flödets ikon."
+    },
+    "icon": {
+      "label": "Flödesikon",
+      "hint": "Flödets ikon på en ruta i dess färg, för varje inlägg."
+    },
+    "none": {
+      "label": "Ingen",
+      "hint": "Bara texten: rubrikerna använder hela bredden."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "I appen",
+      "hint": "Artikelns text, i Driftposts egna layout."
+    },
+    "tab": {
+      "label": "Ny flik",
+      "hint": "Artikelns webbplats i en ny webbläsarflik."
+    }
+  },
+  "fonts": {
+    "system": "System",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Nyheter",
+      "tech": "Teknik",
+      "security": "Säkerhet",
+      "programming": "Programmering",
+      "ai": "AI",
+      "science": "Vetenskap",
+      "business": "Ekonomi",
+      "sport": "Sport",
+      "gaming": "Spel",
+      "design": "Design",
+      "culture": "Kultur",
+      "food": "Mat",
+      "comics": "Serier"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Toppnyheterna från BBC",
+        "bBCNewsWorld": "Världsnyheter från BBC",
+        "theGuardianWorld": "Världsnyheter från The Guardian",
+        "aBCTopStories": "Toppnyheterna från Australiens ABC",
+        "aBCWorld": "Världsnyheter från ABC",
+        "theConversationAU": "Australiska akademiker förklarar nyheterna, med egna ord",
+        "theConversationUK": "Brittiska akademiker förklarar nyheterna, med egna ord",
+        "theConversationUS": "Amerikanska akademiker förklarar nyheterna, med egna ord",
+        "nPRNews": "Amerikanska public radio-nyheter",
+        "theNewYorkTimes": "Artiklar från startsidan",
+        "nYTWorld": "Världsnyheter från Times",
+        "washingtonPostWorld": "Världsnyheter från Post",
+        "axios": "Korta notiser om dagens nyheter",
+        "proPublica": "Undersökande journalistik",
+        "theAtlantic": "Idéer, politik och kultur",
+        "theNewYorker": "Reportage, essäer och fiktion",
+        "vox": "Nyheter förklarade",
+        "deutscheWelle": "Tysklands internationella sändare",
+        "leMonde": "Franska nyheter, på franska",
+        "timesOfIndia": "Toppnyheterna från Indien"
+      },
+      "tech": {
+        "theVerge": "Teknik, vetenskap och kultur",
+        "arsTechnica": "Fördjupade tekniknyheter",
+        "techCrunch": "Startups och teknikföretag",
+        "wired": "Hur tekniken förändrar världen",
+        "techmeme": "Dagens viktigaste tekniknyheter",
+        "404Media": "Oberoende teknikjournalistik",
+        "mITTechnologyReview": "Ny teknik",
+        "daringFireball": "Kommentarer om Apple och teknik",
+        "engadget": "Prylar och konsumentteknik",
+        "9to5Mac": "Apple-nyheter",
+        "9to5Google": "Nyheter om Google och Android",
+        "macRumors": "Nyheter och rykten om Mac och iPhone",
+        "lifehacker": "Tips för att få saker gjorda",
+        "hackerNews": "Länkar uppröstade av läsare på Hacker News",
+        "slashdot": "Nyheter för nördar",
+        "productHunt": "Nya produkter, varje dag"
+      },
+      "security": {
+        "krebsOnSecurity": "Undersökningar av cyberbrottslighet",
+        "schneierOnSecurity": "Essäer om säkerhet och integritet",
+        "theHackerNews": "Nyheter om cybersäkerhet",
+        "darkReading": "Säkerhet för proffs"
+      },
+      "programming": {
+        "theGitHubBlog": "Nyheter från GitHub",
+        "thePragmaticEngineer": "Mjukvaruutveckling och tech-karriärer",
+        "martinFowler": "Mjukvarudesign och arkitektur",
+        "simonWillison": "Python, data och AI-verktyg",
+        "codingHorror": "Programmering och människor",
+        "smashingMagazine": "Webbdesign och webbutveckling",
+        "cSSTricks": "Tips och knep för frontend",
+        "realPython": "Python-handledningar",
+        "dEVCommunity": "Inlägg från utvecklare",
+        "theCloudflareBlog": "Nätverk, säkerhet och webben",
+        "kubernetes": "Nyheter från Kubernetes-projektet"
+      },
+      "ai": {
+        "openAINews": "Tillkännagivanden från OpenAI",
+        "googleDeepMind": "Forskning från Google DeepMind",
+        "huggingFaceBlog": "Öppna modeller och verktyg",
+        "oneUsefulThing": "Ethan Mollick om att använda AI",
+        "importAI": "Veckobrev om AI-forskning"
+      },
+      "science": {
+        "nASA": "Nyheter från NASA",
+        "nature": "Forskning och nyheter från Nature",
+        "scientificAmerican": "Vetenskap för alla",
+        "scienceDaily": "Senaste forskningsnyheterna",
+        "newScientist": "Nyheter om vetenskap och teknik",
+        "scienceNews": "Oberoende vetenskapsjournalistik",
+        "physOrg": "Fysik, rymden och mer",
+        "nautilus": "Vetenskap kopplad till kultur",
+        "pewResearchCenter": "Data om samhället och trender"
+      },
+      "business": {
+        "wSJMarkets": "Marknadsnyheter från Journal",
+        "theEconomistWorldThisWeek": "Veckans nyheter i korthet",
+        "theEconomistFinance": "Finans och nationalekonomi",
+        "financialTimes": "Internationella affärsnyheter",
+        "cNBC": "Toppnyheter och analyser",
+        "fastCompany": "Affärer, design och innovation",
+        "fortune": "Affärsnyheter",
+        "sethSBlog": "Korta dagliga inlägg om marknadsföring och arbete",
+        "aBCBusiness": "Affärsnyheter från ABC"
+      },
+      "sport": {
+        "bBCSport": "Sport från BBC",
+        "theGuardianFootball": "Fotbollsnyheter och reportage",
+        "theAthletic": "Sportjournalistik",
+        "formula1": "Senaste nytt från F1",
+        "yahooSports": "Sportrubriker",
+        "aBCSport": "Sport från ABC"
+      },
+      "gaming": {
+        "polygon": "Spel och underhållning",
+        "pCGamer": "Nyheter om PC-spel",
+        "iGN": "Spelnyheter och recensioner",
+        "rockPaperShotgun": "PC-spel",
+        "eurogamer": "Spelnyheter och recensioner"
+      },
+      "design": {
+        "designMilk": "Modern design",
+        "colossal": "Konst och visuell kultur",
+        "itSNiceThat": "Kreativt arbete",
+        "uXCollective": "Texter om UX-design",
+        "dezeen": "Arkitektur, inredning och design",
+        "designboom": "Arkitektur, design och konst",
+        "creativeBloq": "Konst, design och kreativa verktyg",
+        "creativeBoom": "Grafisk design, illustration och kreativa karriärer",
+        "nielsenNormanGroup": "Forskningsbaserade UX-råd",
+        "sidebar": "Fem designlänkar om dagen",
+        "codrops": "Webbdesign och kreativ kodning",
+        "core77": "Industridesign",
+        "abduzeedo": "Designinspiration",
+        "yankoDesign": "Produktdesign",
+        "pRINT": "Grafisk design och visuell kultur",
+        "typewolf": "Typsnitt och typografi i praktiken",
+        "aListApart": "Webbdesign och innehåll, nu och då"
+      },
+      "culture": {
+        "atlasObscura": "Märkliga platser och berättelser",
+        "openCulture": "Fri kultur och utbildning",
+        "variety": "Film-, tv- och musikbranschen",
+        "pitchfork": "Musiknyheter",
+        "aBCCulture": "Underhållning och kultur från ABC"
+      },
+      "food": {
+        "bonAppTit": "Recept och matberättelser",
+        "smittenKitchen": "Hemlagad mat",
+        "budgetBytes": "Billiga, goda recept",
+        "minimalistBaker": "Enkla växtbaserade recept"
+      },
+      "comics": {
+        "xkcd": "Romantik, sarkasm, matematik och språk",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurda små serier",
+        "existentialComics": "Filosofiska skämt",
+        "pennyArcade": "Spelserier",
+        "gunnerkriggCourt": "Långlivad fantasyberättelse",
+        "orderOfTheStick": "Fantasysaga med streckgubbar"
+      }
+    }
+  },
+  "views": {
+    "all": "Alla inlägg",
+    "today": "Idag",
+    "yesterday": "Igår"
+  },
+  "calm": {
+    "0": "Andas in. Andas ut.",
+    "1": "Tidvattnet kan vänta.",
+    "2": "Dags att titta ut genom fönstret.",
+    "3": "Gå och sträck på benen.",
+    "4": "Internet finns kvar senare också.",
+    "5": "Kanske gör du en kopp te.",
+    "6": "Inget att jaga.",
+    "7": "Vila ögonen.",
+    "8": "Ta ett glas vatten.",
+    "9": "Nog för nu.",
+    "10": "Gå ut en stund.",
+    "11": "Lugn är bra.",
+    "12": "Lägg upp fötterna.",
+    "13": "Tystnad är också bra.",
+    "14": "Låt tankarna driva."
+  }
+}

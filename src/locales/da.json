@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} indlæg markeret som læst",
+    "markedRead_other": "{{count}} indlæg markeret som læst",
+    "undo": "Fortryd",
+    "newPosts_one": "{{count}} nyt indlæg",
+    "newPosts_other": "{{count}} nye indlæg",
+    "allCaughtUp": "Du er helt med",
+    "configure": "Indstillinger",
+    "discover": "Opdag",
+    "allPosts": "Alle indlæg",
+    "goToAllPosts": "Driftpost, gå til Alle indlæg",
+    "close": "Luk",
+    "followSite": "Følg et websted",
+    "importOpml": "Importér OPML",
+    "menu": "Menu",
+    "menuDescription": "Dine feeds, Opdag og Indstillinger",
+    "openMenu": "Åbn menu",
+    "updated": "Opdateret {{time}}",
+    "markAllRead": "Markér alle som læst",
+    "refreshFeeds": "Opdatér feeds",
+    "refresh": "Opdatér"
+  },
+  "sidebar": {
+    "feeds": "Feeds",
+    "allPosts": "Alle indlæg",
+    "yesterday": "I går",
+    "today": "I dag",
+    "hideReadFeeds": "Skjul læste feeds",
+    "readFeeds_one": "{{count}} feed læst",
+    "readFeeds_other": "{{count}} feeds læst",
+    "empty": "Tilføj et websted ovenfor for at begynde at læse.",
+    "refreshFailed": "Seneste opdatering mislykkedes",
+    "drag": {
+      "start": "{{title}} flyttes",
+      "end": "{{title}} er flyttet",
+      "cancel": "{{title}} bliver, hvor det var"
+    }
+  },
+  "feedMenu": {
+    "options": "Indstillinger for {{title}}",
+    "rename": "Omdøb…",
+    "moveUp": "Flyt op",
+    "moveDown": "Flyt ned",
+    "unfollowMenu": "Følg ikke længere…",
+    "cancel": "Annuller",
+    "unfollow": {
+      "title": "Følg ikke længere {{title}}?",
+      "description": "Indlæggene fjernes fra Driftpost. Du kan følge feedet igen senere.",
+      "done": "Du følger ikke længere {{title}}",
+      "confirm": "Følg ikke længere"
+    },
+    "renameDialog": {
+      "title": "Omdøb feed",
+      "description": "Ændrer kun navnet i Driftpost. Når feedet opdateres, beholder det dit navn.",
+      "label": "Feednavn",
+      "save": "Gem"
+    }
+  },
+  "addFeed": {
+    "following": "Du følger nu {{title}}",
+    "show": "Vis",
+    "error": "Kunne ikke følge det websted",
+    "placeholder": "Websted eller feedadresse",
+    "follow": "Følg"
+  },
+  "welcome": {
+    "heading": "Velkommen til Driftpost",
+    "tagline": "En rolig læser til blogs og nyhedssider.",
+    "points": {
+      "noAccount": {
+        "title": "Ingen konto, intet login",
+        "text": "Du skal ikke tilmelde dig noget. Åbn Driftpost og begynd at læse."
+      },
+      "noServer": {
+        "title": "Intet gemt på en server",
+        "text": "Dine feeds, læsestatus og indstillinger bliver kun i denne browser. Ingen andre kan se dem."
+      },
+      "noAds": {
+        "title": "Ingen reklamer, ingen sporing",
+        "text": "Ingen holder øje med, hvad du læser, og intet på siden forsøger at sælge dig noget."
+      },
+      "noAlgorithm": {
+        "title": "Ingen algoritme",
+        "text": "Kun indlæg fra de websteder, du vælger, nyeste først. Intet bliver rangeret, fremhævet eller promoveret."
+      },
+      "noAi": {
+        "title": "Ingen AI, der lærer af dig",
+        "text": "Ingen AI-agenter og intet, der lærer af, hvad du læser, eller opbygger en profil af dig."
+      },
+      "calm": {
+        "title": "Rolig læsning",
+        "text": "Hele artikler i en overskuelig læser og filtre til emner og ord, du hellere vil springe over."
+      }
+    },
+    "discover": "Find feeds at følge",
+    "importOpml": "Importér OPML",
+    "restoreBackup": "Gendan Driftpost-backup",
+    "openMenu": "Eller <menu>åbn menuen</menu> og indsæt adressen på et websted."
+  },
+  "discover": {
+    "intro": "Populære feeds at starte med. Følg et par stykker, og kom tilbage når som helst.",
+    "search": "Søg i feeds",
+    "categories": "Kategorier",
+    "all": "Alle",
+    "noMatch": "Ingen feeds matcher “{{query}}”. Du kan stadig følge ethvert websted: tryk på + ved siden af Driftpost-logoet og indsæt adressen.",
+    "following": "Du følger nu {{title}}",
+    "show": "Vis",
+    "alreadyFollow": "Du følger allerede {{title}}",
+    "followError": "Kunne ikke følge {{title}}",
+    "showFeed": "Vis {{title}}",
+    "followFeed": "Følg {{title}}",
+    "followingBtn": "Følger",
+    "follow": "Følg"
+  },
+  "kofi": {
+    "heading": "Kan du lide Driftpost?",
+    "body": "Det er gratis, uden reklamer eller sporing. Hvis du vil støtte det, kan du give mig en iskaffe.",
+    "buttonAlt": "Støt mig på Ko-fi"
+  },
+  "endCard": {
+    "heading": "Det var det sidste indlæg",
+    "in": "i {{name}}",
+    "unreadHere_one": "{{count}} ulæst indlæg ligger stadig længere oppe på listen.",
+    "unreadHere_other": "{{count}} ulæste indlæg ligger stadig længere oppe på listen.",
+    "caughtUpHere": "Du er helt med herinde.",
+    "nextTitle": "Næste: {{title}} (→)",
+    "next": "Næste: {{title}}",
+    "back": "Tilbage til listen"
+  },
+  "list": {
+    "empty": {
+      "today": "Intet nyt i dag endnu. Dagens indlæg driver ind, når dine feeds opdateres.",
+      "yesterday": "Intet fra i går.",
+      "default": "Intet her endnu. Nye indlæg driver ind, når dine feeds opdateres."
+    },
+    "previewLabel": "Eksempel på et indlæg i dine lister",
+    "unread": "Ulæst",
+    "caughtUp": "Du er helt med.",
+    "sample": {
+      "title": "Det tidevandet efterlod",
+      "summary": "Ingen hast og intet at følge med i. Lav en kop kaffe, find et roligt sted og læs i bølgernes tempo."
+    }
+  },
+  "reader": {
+    "article": "Artikel",
+    "backToList": "Tilbage til listen",
+    "previous": "Forrige artikel",
+    "next": "Næste artikel",
+    "openOriginal": "Åbn originalen",
+    "close": "Luk artikel",
+    "closeTooltip": "Luk (Esc)",
+    "loadingFull": "Indlæser hele artiklen…",
+    "fullFailed": "Dette feed deler kun et eksempel, og hele artiklen kunne ikke indlæses.",
+    "readOnSite": "Læs den på webstedet",
+    "youtube": {
+      "watch": "Se på YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "“{{word}}” er allerede i dine filtre",
+    "hiding": "Indlæg med “{{word}}” i titlen skjules",
+    "undo": "Fortryd",
+    "toolbar": "Tilføj filter",
+    "add": "Tilføj filter “{{word}}”?"
+  },
+  "postTags": {
+    "tags": "Tags",
+    "topicDescription": "Emne, udledt af tags og link",
+    "hideOptions": "{{label}}: skjul-muligheder",
+    "topic": "Emne",
+    "feedTag": "Tag fra feedet",
+    "hideTopic": "Skjul alle indlæg om {{label}}",
+    "hideTag": "Skjul indlæg med tagget “{{label}}”",
+    "hidingTopic": "Indlæg om {{label}} skjules",
+    "changeAnytime": "Du kan til enhver tid ændre det under Indstillinger → Filtre.",
+    "undo": "Fortryd",
+    "alreadyHidden": "Indlæg med tagget “{{tag}}” er allerede skjult",
+    "hidingTag": "Indlæg med tagget “{{tag}}” skjules"
+  },
+  "settings": {
+    "nav": "Indstillinger",
+    "preview": "Eksempel",
+    "custom": "Tilpasset",
+    "appearance": {
+      "title": "Udseende",
+      "theme": "Tema",
+      "light": "Lyst",
+      "dark": "Mørkt",
+      "system": "System",
+      "textSize": {
+        "label": "Tekststørrelse",
+        "hint": "Til al tekst i Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Artikelliste",
+      "hideRead": {
+        "label": "Skjul læste indlæg",
+        "hint": "Indlæg, du åbner, forbliver synlige, indtil du skifter til en anden liste."
+      },
+      "readOnScroll": {
+        "label": "Markér som læst, når du scroller forbi",
+        "hint": "Ulæste indlæg tæller som læst, når de scroller op og ud af syne."
+      },
+      "colorDots": {
+        "label": "Farvelæg ulæste prikker",
+        "hint": "Prikken ved siden af ulæste indlæg får hovedfarven fra feedets ikon."
+      },
+      "descriptions": {
+        "label": "Vis beskrivelser",
+        "hint": "Den korte tekst under hver titel i dine lister."
+      },
+      "thumbnails": "Miniaturebilleder"
+    },
+    "reading": {
+      "title": "Læsning",
+      "openInApp": "Åbn artikler i appen",
+      "hideSidebar": {
+        "label": "Skjul sidepanelet under læsning",
+        "hint": "Når en artikel er åben, får listen og artiklen hele skærmen. Dine feeds finder du i menuen."
+      },
+      "loadPictures": {
+        "label": "Indlæs billeder",
+        "hint": "Billeder i artikler indlæses fra de websteder, der udgiver dem, så de websteder kan se din IP-adresse."
+      },
+      "lineHeight": {
+        "label": "Linjeafstand",
+        "hint": "Afstanden mellem linjerne i en artikels tekst.",
+        "custom": "Tilpasset linjeafstand"
+      },
+      "previewLabel": "Eksempel på en artikels tekst",
+      "sample": "Tidevandet trækker sig langsomt tilbage sidst på eftermiddagen og efterlader sandet glat og mørkt. Mågerne går langs vandkanten uden nogen særlig hast, og lyset skifter fra hvidt til guld. Her er intet at nå ind i, kun den næste bølge og den efter den."
+    },
+    "filters": {
+      "title": "Filtre",
+      "description": "Skjulte indlæg vises ikke på nogen liste og tæller ikke som ulæste.",
+      "topics": {
+        "label": "Emner",
+        "hint": "Udledt af de tags, feeds giver deres indlæg, og af ord i linket, som /sport/. Indlæg uden den slags spor er ikke sorteret endnu.",
+        "group": "Emner, der skal skjules",
+        "hide": "Skjul {{topic}}"
+      },
+      "tags": {
+        "label": "Tags",
+        "hint": "Indlæg med disse tags fra deres feed skjules. Tilføj flere ved at klikke på et tag i en artikel.",
+        "list": "Skjulte tags",
+        "show": "Vis indlæg med tagget {{tag}} igen"
+      },
+      "words": {
+        "label": "Ord i titlen",
+        "hint": "Kun hele ord, store og små bogstaver er ligegyldige.",
+        "placeholder": "Tilføj et ord, f.eks. krypto",
+        "inputLabel": "Nøgleord, der skal filtreres fra",
+        "add": "Tilføj",
+        "exists": "“{{word}}” er allerede i dine filtre.",
+        "list": "Filtrerede ord",
+        "remove": "Fjern {{word}}",
+        "none": "Ingen filtre endnu."
+      }
+    },
+    "importExport": {
+      "title": "Importér og eksportér feeds",
+      "description": "Flyt dine abonnementer mellem Driftpost og andre feedlæsere med en OPML-fil. Kun feedsene følger med, ikke indlæg eller indstillinger."
+    },
+    "backup": {
+      "title": "Backup og gendannelse",
+      "description": "Alt i én fil: dine feeds, hvert indlæg med læsestatus, dine indstillinger og filtre. Driftpost gemmer kun dine data i denne browser, så en backup er måden at flytte dem på eller holde dem i sikkerhed.",
+      "reminder": {
+        "label": "Mind mig om at tage backup",
+        "hint": "Hver 30. dag beder Driftpost dig downloade en backup."
+      }
+    },
+    "privacy": {
+      "title": "Privatliv",
+      "note": "Der er ingen konti, reklamer eller sporing. Dine feeds, indlæg, læsestatus og indstillinger gemmes kun i denne browser, og ingen andre kan se dem.",
+      "link": "Detaljer om privatliv"
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Hvor dine feeds opbevares, hvad der sker, hvis du rydder dine browserdata, hvordan du installerer Driftpost som app og meget mere.",
+      "link": "Læs de ofte stillede spørgsmål"
+    },
+    "about": {
+      "title": "Om",
+      "intro": "Driftpost {{version}}. Gratis og open source under MIT-licensen. <repo>GitHub</repo>",
+      "contact": "Har du spørgsmål eller feedback, så skriv til <mail>driftpost_app@pm.me</mail> eller <issues>opret et issue</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Skrifttype",
+    "hint": "Google Fonts indlæses fra Google, som så kan se din IP-adresse. Indbyggede skrifttyper kontakter ingen.",
+    "builtIn": "Indbygget",
+    "anotherGoogleFont": "En anden Google-skrifttype…",
+    "placeholder": "Skrifttypenavn, f.eks. Lora",
+    "familyLabel": "Navn på Google Fonts-familie",
+    "useFont": "Brug skrifttype",
+    "cancel": "Annuller",
+    "try": "Prøv:",
+    "browse": "eller gennemse <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Skrifttype sat til {{font}}",
+      "notFound": "Kunne ikke finde “{{font}}” på Google Fonts. Tjek stavningen på fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Download backup",
+    "restore": "Gendan fra backup",
+    "lastBackup": "Seneste backup: <time>{{when}}</time>",
+    "lastBackupNever": "Seneste backup: aldrig",
+    "toast": {
+      "downloaded": "Backup downloadet",
+      "downloadFailed": "Kunne ikke lave backuppen",
+      "readFailed": "Kunne ikke læse den fil",
+      "restored": "Backup gendannet",
+      "restoreFailed": "Kunne ikke gendanne backuppen. Intet blev ændret."
+    },
+    "confirm": {
+      "title": "Erstat alt med denne backup?",
+      "description": "{{summary}}. Dine nuværende feeds, indlæg, læsestatus og indstillinger i denne browser erstattes af backuppens. Download først en backup, hvis du vil beholde dem.",
+      "cancel": "Annuller",
+      "action": "Erstat og gendan"
+    }
+  },
+  "opml": {
+    "import": "Importér OPML",
+    "export": "Eksportér OPML",
+    "toast": {
+      "noFeeds": "Du følger ingen feeds endnu",
+      "exported_one": "{{count}} feed eksporteret",
+      "exported_other": "{{count}} feeds eksporteret",
+      "tooLarge": "Den fil er for stor til at være en OPML-fil",
+      "reading": "Læser abonnementer…",
+      "fetching": "Henter feeds… {{done}} af {{total}}",
+      "failed": "Importen mislykkedes"
+    },
+    "summary": {
+      "allFollowed": "Du følger allerede alle feeds i den fil",
+      "nothing": "Intet at importere",
+      "imported_one": "{{count}} feed importeret",
+      "imported_other": "{{count}} feeds importeret",
+      "alreadyFollowed": "{{count}} følges allerede",
+      "failed": "{{count}} kunne ikke indlæses lige nu"
+    },
+    "duplicateNote": "Sprunget over, følges allerede: {{shown}}",
+    "duplicateNoteMore": "Sprunget over, følges allerede: {{shown}} og {{count}} mere"
+  },
+  "deleteData": {
+    "button": "Slet alle data",
+    "summary": "Fjerner dine feeds, indlæg, læsestatus, indstillinger og filtre fra denne browser.",
+    "toast": {
+      "failed": "Kunne ikke slette det hele",
+      "failedHint": "Luk andre Driftpost-faner og prøv igen."
+    },
+    "confirm": {
+      "title": "Slet alle data?",
+      "description": "Alt, hvad Driftpost gemmer i denne browser, slettes: dine feeds, indlæg, læsestatus, indstillinger og filtre. Det kan ikke fortrydes, så download først en backup, hvis du måske vil have dem tilbage.",
+      "cancel": "Annuller",
+      "action": "Slet det hele"
+    }
+  },
+  "backupReminder": {
+    "title": "Tid til en backup",
+    "descriptionSince_one": "Din seneste backup var for {{count}} dag siden. Download dine feeds, læsestatus og indstillinger i én fil, hvis denne browsers data skulle blive ryddet.",
+    "descriptionSince_other": "Din seneste backup var for {{count}} dage siden. Download dine feeds, læsestatus og indstillinger i én fil, hvis denne browsers data skulle blive ryddet.",
+    "descriptionFirst": "Driftpost gemmer alt i denne browser alene. Download dine feeds, læsestatus og indstillinger i én fil, hvis dens data skulle blive ryddet.",
+    "download": "Download",
+    "later": "Senere"
+  },
+  "errors": {
+    "offline": "Du ser ud til at være offline",
+    "requestFailed": "Anmodningen mislykkedes ({{status}})",
+    "notFound": "Intet fundet på den adresse. Tjek, at den er rigtig ({{status}})",
+    "noSuchSite": "Kunne ikke finde et websted på den adresse. Tjek, at den er rigtig",
+    "siteBlocked": "Dette websted blokerer feedlæsere som Driftpost, så det kan ikke læses her ({{status}})",
+    "siteBusy": "Webstedet afviser for mange anmodninger. Prøv igen senere ({{status}})",
+    "siteDown": "Webstedet fungerer ikke ordentligt lige nu. Prøv igen senere ({{status}})",
+    "siteError": "Webstedet svarede med en fejl ({{status}})",
+    "enterAddress": "Indtast adressen på et websted eller feed",
+    "badAddress": "Det ligner ikke en webadresse",
+    "noFeedFound": "Kunne ikke finde et feed på det websted",
+    "alreadyFollowing": "Du følger allerede {{title}}",
+    "feedNeedsName": "Giv feedet et navn",
+    "noFeedsInFile": "Ingen feeds fundet i den fil",
+    "refreshFailed": "Opdateringen mislykkedes",
+    "loadFailed": "Kunne ikke indlæse dette feed",
+    "notAFeed": "Det ligner ikke et feed",
+    "notABackup": "Den fil er ikke en Driftpost-backup",
+    "backupNewer": "Denne backup stammer fra en nyere version af Driftpost. Genindlæs siden og prøv igen.",
+    "backupFeedsDamaged": "Backuppens feeds er beskadigede",
+    "backupPostsDamaged": "Backuppens indlæg er beskadigede",
+    "notOpml": "Den fil er ikke en gyldig OPML-fil",
+    "opmlEmpty": "Den OPML-fil indeholder ingen abonnementer"
+  },
+  "time": {
+    "nowShort": "nu",
+    "justNow": "lige nu",
+    "minutesShort_one": "{{count}} min.",
+    "minutesShort_other": "{{count}} min.",
+    "hoursShort_one": "{{count}} t.",
+    "hoursShort_other": "{{count}} t.",
+    "daysShort_one": "{{count}} d.",
+    "daysShort_other": "{{count}} d.",
+    "today": "i dag",
+    "daysAgo_one": "for {{count}} dag siden",
+    "daysAgo_other": "for {{count}} dage siden"
+  },
+  "topics": {
+    "sport": "Sport",
+    "politics": "Politik",
+    "business": "Erhverv",
+    "entertainment": "Underholdning",
+    "technology": "Teknologi",
+    "science": "Videnskab og sundhed"
+  },
+  "sizes": {
+    "s": "Lille",
+    "m": "Standard",
+    "l": "Stor",
+    "xl": "Ekstra stor",
+    "xxl": "Ekstra ekstra stor",
+    "xxxl": "Størst"
+  },
+  "lineHeights": {
+    "compact": "Kompakt",
+    "default": "Standard",
+    "relaxed": "Luftig"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Billede",
+      "hint": "Indlæggets billede, hvis det har et, ellers feedets ikon."
+    },
+    "icon": {
+      "label": "Feedikon",
+      "hint": "Feedets ikon på en flise i dets farve, ved hvert indlæg."
+    },
+    "none": {
+      "label": "Ingen",
+      "hint": "Kun tekst: titler bruger hele bredden."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "I appen",
+      "hint": "Artiklens tekst i Driftposts eget layout."
+    },
+    "tab": {
+      "label": "Ny fane",
+      "hint": "Artiklens websted i en ny browserfane."
+    }
+  },
+  "fonts": {
+    "system": "System",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Nyheder",
+      "tech": "Teknologi",
+      "security": "Sikkerhed",
+      "programming": "Programmering",
+      "ai": "AI",
+      "science": "Videnskab",
+      "business": "Erhverv",
+      "sport": "Sport",
+      "gaming": "Gaming",
+      "design": "Design",
+      "culture": "Kultur",
+      "food": "Mad",
+      "comics": "Tegneserier"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Dagens hovedhistorier fra BBC",
+        "bBCNewsWorld": "Verdensnyheder fra BBC",
+        "theGuardianWorld": "Verdensnyheder fra The Guardian",
+        "aBCTopStories": "Hovedhistorier fra Australiens ABC",
+        "aBCWorld": "Verdensnyheder fra ABC",
+        "theConversationAU": "Australske akademikere forklarer nyhederne med egne ord",
+        "theConversationUK": "Britiske akademikere forklarer nyhederne med egne ord",
+        "theConversationUS": "Amerikanske akademikere forklarer nyhederne med egne ord",
+        "nPRNews": "Nyheder fra den amerikanske public service-radio",
+        "theNewYorkTimes": "Forsidens historier",
+        "nYTWorld": "Verdensnyheder fra Times",
+        "washingtonPostWorld": "Verdensnyheder fra Post",
+        "axios": "Korte take på dagens nyheder",
+        "proPublica": "Undersøgende journalistik",
+        "theAtlantic": "Idéer, politik og kultur",
+        "theNewYorker": "Reportager, essays og fiktion",
+        "vox": "Nyheder forklaret",
+        "deutscheWelle": "Tysklands internationale radio- og tv-station",
+        "leMonde": "Franske nyheder, på fransk",
+        "timesOfIndia": "Hovedhistorier fra Indien"
+      },
+      "tech": {
+        "theVerge": "Tech, videnskab og kultur",
+        "arsTechnica": "Dybdegående technyheder",
+        "techCrunch": "Startups og techbranchen",
+        "wired": "Hvordan teknologi ændrer verden",
+        "techmeme": "Dagens vigtigste techhistorier",
+        "404Media": "Uafhængig techjournalistik",
+        "mITTechnologyReview": "Ny teknologi",
+        "daringFireball": "Kommentarer om Apple og tech",
+        "engadget": "Gadgets og forbrugerteknologi",
+        "9to5Mac": "Apple-nyheder",
+        "9to5Google": "Nyheder om Google og Android",
+        "macRumors": "Nyheder og rygter om Mac og iPhone",
+        "lifehacker": "Tips til at få tingene gjort",
+        "hackerNews": "Links, som læsere af Hacker News har stemt op",
+        "slashdot": "Nyheder for nørder",
+        "productHunt": "Nye produkter hver dag"
+      },
+      "security": {
+        "krebsOnSecurity": "Undersøgelser af cyberkriminalitet",
+        "schneierOnSecurity": "Essays om sikkerhed og privatliv",
+        "theHackerNews": "Nyheder om cybersikkerhed",
+        "darkReading": "Sikkerhed for professionelle"
+      },
+      "programming": {
+        "theGitHubBlog": "Nyt fra GitHub",
+        "thePragmaticEngineer": "Softwareudvikling og techkarrierer",
+        "martinFowler": "Softwaredesign og arkitektur",
+        "simonWillison": "Python, data og AI-værktøjer",
+        "codingHorror": "Programmering og mennesker",
+        "smashingMagazine": "Webdesign og webudvikling",
+        "cSSTricks": "Tips og tricks til frontend",
+        "realPython": "Python-tutorials",
+        "dEVCommunity": "Indlæg fra udviklere",
+        "theCloudflareBlog": "Netværk, sikkerhed og nettet",
+        "kubernetes": "Nyt fra Kubernetes-projektet"
+      },
+      "ai": {
+        "openAINews": "Meddelelser fra OpenAI",
+        "googleDeepMind": "Forskning fra Google DeepMind",
+        "huggingFaceBlog": "Åbne modeller og værktøjer",
+        "oneUsefulThing": "Ethan Mollick om at bruge AI",
+        "importAI": "Ugentligt nyhedsbrev om AI-forskning"
+      },
+      "science": {
+        "nASA": "Nyt fra NASA",
+        "nature": "Forskning og nyheder fra Nature",
+        "scientificAmerican": "Videnskab for alle",
+        "scienceDaily": "Seneste forskningsnyheder",
+        "newScientist": "Nyheder om videnskab og teknologi",
+        "scienceNews": "Uafhængig videnskabsjournalistik",
+        "physOrg": "Fysik, rummet og meget mere",
+        "nautilus": "Videnskab i forbindelse med kultur",
+        "pewResearchCenter": "Data om samfund og tendenser"
+      },
+      "business": {
+        "wSJMarkets": "Markedsnyheder fra Journal",
+        "theEconomistWorldThisWeek": "Ugens nyheder kort fortalt",
+        "theEconomistFinance": "Finans og økonomi",
+        "financialTimes": "Internationale erhvervsnyheder",
+        "cNBC": "Hovedhistorier og analyse",
+        "fastCompany": "Erhverv, design og innovation",
+        "fortune": "Erhvervsnyheder",
+        "sethSBlog": "Korte daglige indlæg om marketing og arbejde",
+        "aBCBusiness": "Erhvervsnyheder fra ABC"
+      },
+      "sport": {
+        "bBCSport": "Sport fra BBC",
+        "theGuardianFootball": "Fodboldnyheder og referater",
+        "theAthletic": "Sportsjournalistik",
+        "formula1": "Seneste F1-nyheder",
+        "yahooSports": "Sportsoverskrifter",
+        "aBCSport": "Sport fra ABC"
+      },
+      "gaming": {
+        "polygon": "Spil og underholdning",
+        "pCGamer": "Nyheder om pc-spil",
+        "iGN": "Spilnyheder og anmeldelser",
+        "rockPaperShotgun": "Pc-spil",
+        "eurogamer": "Spilnyheder og anmeldelser"
+      },
+      "design": {
+        "designMilk": "Moderne design",
+        "colossal": "Kunst og visuel kultur",
+        "itSNiceThat": "Kreativt arbejde",
+        "uXCollective": "Tekster om UX-design",
+        "dezeen": "Arkitektur, indretning og design",
+        "designboom": "Arkitektur, design og kunst",
+        "creativeBloq": "Kunst, design og kreative værktøjer",
+        "creativeBoom": "Grafisk design, illustration og kreative karrierer",
+        "nielsenNormanGroup": "Forskningsbaserede UX-råd",
+        "sidebar": "Fem designlinks om dagen",
+        "codrops": "Webdesign og kreativ kodning",
+        "core77": "Industrielt design",
+        "abduzeedo": "Designinspiration",
+        "yankoDesign": "Produktdesign",
+        "pRINT": "Grafisk design og visuel kultur",
+        "typewolf": "Skrifttyper og typografi i brug",
+        "aListApart": "Webdesign og indhold, en gang imellem"
+      },
+      "culture": {
+        "atlasObscura": "Mærkelige steder og historier",
+        "openCulture": "Gratis kultur og uddannelse",
+        "variety": "Film-, tv- og musikbranchen",
+        "pitchfork": "Musiknyheder",
+        "aBCCulture": "Underholdning og kultur fra ABC"
+      },
+      "food": {
+        "bonAppTit": "Opskrifter og madhistorier",
+        "smittenKitchen": "Hjemmelavet mad",
+        "budgetBytes": "Billige, gode opskrifter",
+        "minimalistBaker": "Enkle plantebaserede opskrifter"
+      },
+      "comics": {
+        "xkcd": "Romantik, sarkasme, matematik og sprog",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Absurde små tegneserier",
+        "existentialComics": "Filosofivittigheder",
+        "pennyArcade": "Tegneserier om spil",
+        "gunnerkriggCourt": "Langvarig fantasyhistorie",
+        "orderOfTheStick": "Fantasysaga med stregmænd"
+      }
+    }
+  },
+  "views": {
+    "all": "Alle indlæg",
+    "today": "I dag",
+    "yesterday": "I går"
+  },
+  "calm": {
+    "0": "Træk vejret ind. Pust ud.",
+    "1": "Tidevandet kan vente.",
+    "2": "Tid til at kigge ud ad vinduet.",
+    "3": "Gå og stræk benene.",
+    "4": "Internettet er der stadig senere.",
+    "5": "Lav måske en kop te.",
+    "6": "Intet at jagte.",
+    "7": "Hvil øjnene.",
+    "8": "Tag et glas vand.",
+    "9": "Nok for nu.",
+    "10": "Gå udenfor.",
+    "11": "Ro er fint.",
+    "12": "Læg fødderne op.",
+    "13": "Stilhed er også godt.",
+    "14": "Lad tankerne drive."
+  }
+}
