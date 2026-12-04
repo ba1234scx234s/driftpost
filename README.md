@@ -1,5 +1,7 @@
 # Driftpost
 
+[![License: MIT](https://img.shields.io/github/license/ba1234scx234s/driftpost)](LICENSE) [![Translation status](https://hosted.weblate.org/widget/driftpost/svg-badge.svg)](https://hosted.weblate.org/engage/driftpost/)
+
 A calm feed reader for blogs and news sites, all in one list.
 
 **No account, no login, nothing saved on a server.** Your feeds, read status and settings live only in your own browser.

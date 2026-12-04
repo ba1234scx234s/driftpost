@@ -1,0 +1,643 @@
+{
+  "app": {
+    "markedRead_one": "{{count}} publicación marcada como leída",
+    "markedRead_other": "{{count}} publicaciones marcadas como leídas",
+    "undo": "Deshacer",
+    "newPosts_one": "{{count}} publicación nueva",
+    "newPosts_other": "{{count}} publicaciones nuevas",
+    "allCaughtUp": "Estás al día",
+    "configure": "Ajustes",
+    "discover": "Descubrir",
+    "allPosts": "Todas las publicaciones",
+    "goToAllPosts": "Driftpost, ir a Todas las publicaciones",
+    "close": "Cerrar",
+    "followSite": "Seguir un sitio",
+    "importOpml": "Importar OPML",
+    "menu": "Menú",
+    "menuDescription": "Tus feeds, Descubrir y Ajustes",
+    "openMenu": "Abrir menú",
+    "updated": "Actualizado {{time}}",
+    "markAllRead": "Marcar todo como leído",
+    "refreshFeeds": "Actualizar feeds",
+    "refresh": "Actualizar"
+  },
+  "sidebar": {
+    "feeds": "Feeds",
+    "allPosts": "Todas las publicaciones",
+    "yesterday": "Ayer",
+    "today": "Hoy",
+    "hideReadFeeds": "Ocultar feeds leídos",
+    "readFeeds_one": "{{count}} feed leído",
+    "readFeeds_other": "{{count}} feeds leídos",
+    "empty": "Añade un sitio arriba para empezar a leer.",
+    "refreshFailed": "La última actualización falló",
+    "drag": {
+      "start": "Moviendo {{title}}",
+      "end": "{{title}} movido",
+      "cancel": "{{title}} se queda donde estaba"
+    }
+  },
+  "feedMenu": {
+    "options": "Opciones de {{title}}",
+    "rename": "Cambiar nombre…",
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "unfollowMenu": "Dejar de seguir…",
+    "cancel": "Cancelar",
+    "unfollow": {
+      "title": "¿Dejar de seguir {{title}}?",
+      "description": "Sus publicaciones se eliminan de Driftpost. Puedes volver a seguirlo más adelante.",
+      "done": "Has dejado de seguir {{title}}",
+      "confirm": "Dejar de seguir"
+    },
+    "renameDialog": {
+      "title": "Cambiar nombre del feed",
+      "description": "Solo cambia el nombre en Driftpost. Tu nombre se mantiene al actualizar.",
+      "label": "Nombre del feed",
+      "save": "Guardar"
+    }
+  },
+  "addFeed": {
+    "following": "Sigues {{title}}",
+    "show": "Mostrar",
+    "error": "No se pudo seguir ese sitio",
+    "placeholder": "Dirección del sitio o feed",
+    "follow": "Seguir"
+  },
+  "welcome": {
+    "heading": "Te damos la bienvenida a Driftpost",
+    "tagline": "Un lector tranquilo para blogs y sitios de noticias.",
+    "points": {
+      "noAccount": {
+        "title": "Sin cuenta, sin inicio de sesión",
+        "text": "No hay que registrarse. Abre Driftpost y empieza a leer."
+      },
+      "noServer": {
+        "title": "Nada guardado en un servidor",
+        "text": "Tus feeds, el estado de lectura y los ajustes se quedan solo en este navegador. Nadie más puede verlos."
+      },
+      "noAds": {
+        "title": "Sin anuncios, sin rastreo",
+        "text": "Nadie vigila lo que lees, y nada en la página intenta venderte algo."
+      },
+      "noAlgorithm": {
+        "title": "Sin algoritmo",
+        "text": "Solo las publicaciones de los sitios que eliges, las más nuevas primero. Nada se clasifica, se impulsa ni se promociona."
+      },
+      "noAi": {
+        "title": "Sin IA que aprenda de ti",
+        "text": "Sin agentes de IA, y nada que aprenda de lo que lees ni cree un perfil tuyo."
+      },
+      "calm": {
+        "title": "Lectura tranquila",
+        "text": "Artículos completos en un lector limpio, y filtros para los temas y las palabras que prefieres evitar."
+      }
+    },
+    "discover": "Descubrir feeds para seguir",
+    "importOpml": "Importar OPML",
+    "restoreBackup": "Restaurar copia de seguridad de Driftpost",
+    "openMenu": "O <menu>abre el menú</menu> y pega la dirección de cualquier sitio web."
+  },
+  "discover": {
+    "intro": "Feeds populares para empezar. Sigue algunos y vuelve cuando quieras.",
+    "search": "Buscar feeds",
+    "categories": "Categorías",
+    "all": "Todos",
+    "noMatch": "Ningún feed coincide con «{{query}}». Aun así puedes seguir cualquier sitio: pulsa + junto al logo de Driftpost y pega su dirección.",
+    "following": "Sigues {{title}}",
+    "show": "Mostrar",
+    "alreadyFollow": "Ya sigues {{title}}",
+    "followError": "No se pudo seguir {{title}}",
+    "showFeed": "Mostrar {{title}}",
+    "followFeed": "Seguir {{title}}",
+    "followingBtn": "Siguiendo",
+    "follow": "Seguir"
+  },
+  "kofi": {
+    "heading": "¿Te gusta Driftpost?",
+    "body": "Es gratis, sin anuncios ni rastreo. Si quieres apoyarlo, puedes invitarme a un café con hielo.",
+    "buttonAlt": "Apóyame en Ko-fi"
+  },
+  "endCard": {
+    "heading": "Esa era la última publicación",
+    "in": "en {{name}}",
+    "unreadHere_one": "Queda {{count}} publicación sin leer más arriba en la lista.",
+    "unreadHere_other": "Quedan {{count}} publicaciones sin leer más arriba en la lista.",
+    "caughtUpHere": "Aquí estás al día.",
+    "nextTitle": "Siguiente: {{title}} (→)",
+    "next": "Siguiente: {{title}}",
+    "back": "Volver a la lista"
+  },
+  "list": {
+    "empty": {
+      "today": "Nada nuevo hoy todavía. Las publicaciones de hoy llegan a medida que se actualizan tus feeds.",
+      "yesterday": "Nada de ayer.",
+      "default": "Aquí no hay nada todavía. Las publicaciones nuevas llegan a medida que se actualizan tus feeds."
+    },
+    "previewLabel": "Vista previa de una publicación en tus listas",
+    "unread": "Sin leer",
+    "caughtUp": "Estás al día.",
+    "sample": {
+      "title": "Lo que dejó la marea",
+      "summary": "Sin prisas y nada que alcanzar. Prepárate un café, busca un rincón tranquilo y lee al ritmo de las olas."
+    }
+  },
+  "reader": {
+    "article": "Artículo",
+    "backToList": "Volver a la lista",
+    "previous": "Artículo anterior",
+    "next": "Artículo siguiente",
+    "openOriginal": "Abrir original",
+    "close": "Cerrar artículo",
+    "closeTooltip": "Cerrar (Esc)",
+    "loadingFull": "Cargando el artículo completo…",
+    "fullFailed": "Este feed solo comparte un avance, y no se pudo cargar el artículo completo.",
+    "readOnSite": "Leerlo en el sitio",
+    "youtube": {
+      "watch": "Ver en YouTube"
+    }
+  },
+  "selectionFilter": {
+    "alreadyFiltered": "«{{word}}» ya está en tus filtros",
+    "hiding": "Ocultando publicaciones con «{{word}}» en el título",
+    "undo": "Deshacer",
+    "toolbar": "Añadir filtro",
+    "add": "¿Añadir el filtro «{{word}}»?"
+  },
+  "postTags": {
+    "tags": "Etiquetas",
+    "topicDescription": "Tema, deducido de las etiquetas y el enlace",
+    "hideOptions": "{{label}}: opciones para ocultar",
+    "topic": "Tema",
+    "feedTag": "Etiqueta del feed",
+    "hideTopic": "Ocultar todas las publicaciones de {{label}}",
+    "hideTag": "Ocultar publicaciones con la etiqueta «{{label}}»",
+    "hidingTopic": "Ocultando publicaciones de {{label}}",
+    "changeAnytime": "Puedes cambiarlo cuando quieras en Ajustes → Filtros.",
+    "undo": "Deshacer",
+    "alreadyHidden": "Las publicaciones con la etiqueta «{{tag}}» ya están ocultas",
+    "hidingTag": "Ocultando publicaciones con la etiqueta «{{tag}}»"
+  },
+  "settings": {
+    "nav": "Ajustes",
+    "preview": "Vista previa",
+    "custom": "Personalizado",
+    "appearance": {
+      "title": "Apariencia",
+      "theme": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema",
+      "textSize": {
+        "label": "Tamaño del texto",
+        "hint": "Para todo el texto de Driftpost."
+      }
+    },
+    "articleList": {
+      "title": "Lista de artículos",
+      "hideRead": {
+        "label": "Ocultar publicaciones leídas",
+        "hint": "Las publicaciones que abres siguen visibles hasta que cambias a otra lista."
+      },
+      "readOnScroll": {
+        "label": "Marcar como leído al desplazarse",
+        "hint": "Las publicaciones sin leer cuentan como leídas cuando salen de la vista por arriba."
+      },
+      "colorDots": {
+        "label": "Puntos de no leído en color",
+        "hint": "El punto junto a las publicaciones sin leer toma el color principal del icono del feed."
+      },
+      "descriptions": {
+        "label": "Mostrar descripciones",
+        "hint": "El texto corto bajo cada título en tus listas."
+      },
+      "thumbnails": "Miniaturas"
+    },
+    "reading": {
+      "title": "Lectura",
+      "openInApp": "Abrir artículos en la app",
+      "hideSidebar": {
+        "label": "Ocultar la barra lateral al leer",
+        "hint": "Con un artículo abierto, la lista y el artículo ocupan toda la pantalla. Tus feeds están en el menú."
+      },
+      "loadPictures": {
+        "label": "Cargar imágenes",
+        "hint": "Las imágenes de los artículos se cargan desde los sitios que las publican, así que esos sitios ven tu dirección IP."
+      },
+      "lineHeight": {
+        "label": "Interlineado",
+        "hint": "Espacio entre las líneas del texto de un artículo.",
+        "custom": "Interlineado personalizado"
+      },
+      "previewLabel": "Vista previa del texto de un artículo",
+      "sample": "La marea baja despacio a última hora de la tarde y deja la arena lisa y oscura. Las gaviotas caminan por la orilla sin ninguna prisa, y la luz pasa del blanco al dorado. Aquí no hay nada que alcanzar, solo la próxima ola, y la siguiente."
+    },
+    "filters": {
+      "title": "Filtros",
+      "description": "Las publicaciones ocultas no aparecen en ninguna lista y no cuentan como sin leer.",
+      "topics": {
+        "label": "Temas",
+        "hint": "Deducidos de las etiquetas que los feeds ponen a sus publicaciones y de palabras del enlace, como /sport/. Las publicaciones sin esas pistas aún no se clasifican.",
+        "group": "Temas que ocultar",
+        "hide": "Ocultar {{topic}}"
+      },
+      "tags": {
+        "label": "Etiquetas",
+        "hint": "Se ocultan las publicaciones con estas etiquetas de su feed. Añade más haciendo clic en una etiqueta de un artículo.",
+        "list": "Etiquetas ocultas",
+        "show": "Volver a mostrar publicaciones con la etiqueta {{tag}}"
+      },
+      "words": {
+        "label": "Palabras en el título",
+        "hint": "Solo palabras completas; da igual si son mayúsculas o minúsculas.",
+        "placeholder": "Añade una palabra, p. ej. cripto",
+        "inputLabel": "Palabra clave que filtrar",
+        "add": "Añadir",
+        "exists": "«{{word}}» ya está en tus filtros.",
+        "list": "Palabras filtradas",
+        "remove": "Quitar {{word}}",
+        "none": "Todavía no hay filtros."
+      }
+    },
+    "importExport": {
+      "title": "Importar y exportar feeds",
+      "description": "Lleva tus suscripciones entre Driftpost y otros lectores de feeds con un archivo OPML. Solo se trasladan los feeds, no las publicaciones ni los ajustes."
+    },
+    "backup": {
+      "title": "Copia de seguridad y restauración",
+      "description": "Todo en un archivo: tus feeds, cada publicación con su estado de lectura, tus ajustes y filtros. Driftpost solo guarda tus datos en este navegador, así que una copia de seguridad es la forma de trasladarlos o protegerlos.",
+      "reminder": {
+        "label": "Recordarme hacer una copia",
+        "hint": "Cada 30 días, Driftpost te pide que descargues una copia de seguridad."
+      }
+    },
+    "privacy": {
+      "title": "Privacidad",
+      "note": "No hay cuentas, anuncios ni rastreo. Tus feeds, publicaciones, estado de lectura y ajustes se guardan solo en este navegador, y nadie más puede verlos.",
+      "link": "Detalles de privacidad"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Dónde se guardan tus feeds, qué pasa si borras los datos de navegación, cómo instalar Driftpost como app, y más.",
+      "link": "Leer las preguntas frecuentes"
+    },
+    "about": {
+      "title": "Acerca de",
+      "intro": "Driftpost {{version}}. Gratis y de código abierto con licencia MIT. <repo>GitHub</repo>",
+      "contact": "Para preguntas o comentarios, escribe a <mail>driftpost_app@pm.me</mail> o <issues>informa de un problema</issues>."
+    }
+  },
+  "fontPicker": {
+    "label": "Fuente",
+    "hint": "Las Google Fonts se cargan desde Google, que entonces ve tu dirección IP. Las fuentes integradas no contactan con nadie.",
+    "builtIn": "Integradas",
+    "anotherGoogleFont": "Otra fuente de Google…",
+    "placeholder": "Nombre de la fuente, p. ej. Lora",
+    "familyLabel": "Nombre de la familia de Google Fonts",
+    "useFont": "Usar fuente",
+    "cancel": "Cancelar",
+    "try": "Prueba:",
+    "browse": "o explora <site>fonts.google.com</site>",
+    "toast": {
+      "set": "Fuente cambiada a {{font}}",
+      "notFound": "No se encontró «{{font}}» en Google Fonts. Revisa cómo se escribe en fonts.google.com."
+    }
+  },
+  "backup": {
+    "download": "Descargar copia de seguridad",
+    "restore": "Restaurar desde una copia",
+    "lastBackup": "Última copia: <time>{{when}}</time>",
+    "lastBackupNever": "Última copia: nunca",
+    "toast": {
+      "downloaded": "Copia de seguridad descargada",
+      "downloadFailed": "No se pudo crear la copia de seguridad",
+      "readFailed": "No se pudo leer ese archivo",
+      "restored": "Copia de seguridad restaurada",
+      "restoreFailed": "No se pudo restaurar la copia de seguridad. No se ha cambiado nada."
+    },
+    "confirm": {
+      "title": "¿Reemplazar todo con esta copia de seguridad?",
+      "description": "{{summary}}. Tus feeds, publicaciones, estado de lectura y ajustes actuales en este navegador se reemplazan por los de la copia. Descarga antes una copia de seguridad si quieres conservarlos.",
+      "cancel": "Cancelar",
+      "action": "Reemplazar y restaurar"
+    }
+  },
+  "opml": {
+    "import": "Importar OPML",
+    "export": "Exportar OPML",
+    "toast": {
+      "noFeeds": "Todavía no sigues ningún feed",
+      "exported_one": "{{count}} feed exportado",
+      "exported_other": "{{count}} feeds exportados",
+      "tooLarge": "Ese archivo es demasiado grande para ser un archivo OPML",
+      "reading": "Leyendo suscripciones…",
+      "fetching": "Obteniendo feeds… {{done}} de {{total}}",
+      "failed": "La importación falló"
+    },
+    "summary": {
+      "allFollowed": "Ya sigues todos los feeds de ese archivo",
+      "nothing": "Nada que importar",
+      "imported_one": "{{count}} feed importado",
+      "imported_other": "{{count}} feeds importados",
+      "alreadyFollowed": "{{count}} ya seguidos",
+      "failed": "{{count}} no se pudieron cargar ahora"
+    },
+    "duplicateNote": "Omitidos, ya los sigues: {{shown}}",
+    "duplicateNoteMore": "Omitidos, ya los sigues: {{shown}} y {{count}} más"
+  },
+  "deleteData": {
+    "button": "Eliminar todos los datos",
+    "summary": "Elimina tus feeds, publicaciones, estado de lectura, ajustes y filtros de este navegador.",
+    "toast": {
+      "failed": "No se pudo eliminar todo",
+      "failedHint": "Cierra las demás pestañas de Driftpost y vuelve a intentarlo."
+    },
+    "confirm": {
+      "title": "¿Eliminar todos los datos?",
+      "description": "Se elimina todo lo que Driftpost guarda en este navegador: tus feeds, publicaciones, estado de lectura, ajustes y filtros. No se puede deshacer, así que descarga antes una copia de seguridad si es posible que los quieras recuperar.",
+      "cancel": "Cancelar",
+      "action": "Eliminar todo"
+    }
+  },
+  "backupReminder": {
+    "title": "Hora de una copia de seguridad",
+    "descriptionSince_one": "Tu última copia de seguridad fue hace {{count}} día. Descarga tus feeds, estado de lectura y ajustes en un archivo, por si se borran los datos de este navegador.",
+    "descriptionSince_other": "Tu última copia de seguridad fue hace {{count}} días. Descarga tus feeds, estado de lectura y ajustes en un archivo, por si se borran los datos de este navegador.",
+    "descriptionFirst": "Driftpost guarda todo solo en este navegador. Descarga tus feeds, estado de lectura y ajustes en un archivo, por si se borran sus datos.",
+    "download": "Descargar",
+    "later": "Más tarde"
+  },
+  "errors": {
+    "offline": "Parece que no tienes conexión",
+    "requestFailed": "La solicitud falló ({{status}})",
+    "notFound": "No se encontró nada en esa dirección. Comprueba que sea correcta ({{status}})",
+    "noSuchSite": "No se encontró ningún sitio en esa dirección. Comprueba que sea correcta",
+    "siteBlocked": "Este sitio bloquea lectores de feeds como Driftpost, así que no se puede leer aquí ({{status}})",
+    "siteBusy": "El sitio está rechazando demasiadas solicitudes. Inténtalo más tarde ({{status}})",
+    "siteDown": "El sitio no funciona bien ahora mismo. Inténtalo más tarde ({{status}})",
+    "siteError": "El sitio respondió con un error ({{status}})",
+    "enterAddress": "Escribe la dirección de un sitio web o feed",
+    "badAddress": "Eso no parece una dirección web",
+    "noFeedFound": "No se encontró ningún feed en ese sitio",
+    "alreadyFollowing": "Ya sigues {{title}}",
+    "feedNeedsName": "Ponle un nombre al feed",
+    "noFeedsInFile": "No se encontraron feeds en ese archivo",
+    "refreshFailed": "La actualización falló",
+    "loadFailed": "No se pudo cargar este feed",
+    "notAFeed": "Esto no parece un feed",
+    "notABackup": "Ese archivo no es una copia de seguridad de Driftpost",
+    "backupNewer": "Esta copia es de una versión más reciente de Driftpost. Recarga la página y vuelve a intentarlo.",
+    "backupFeedsDamaged": "Los feeds de la copia están dañados",
+    "backupPostsDamaged": "Las publicaciones de la copia están dañadas",
+    "notOpml": "Ese archivo no es un archivo OPML válido",
+    "opmlEmpty": "Ese archivo OPML no tiene suscripciones"
+  },
+  "time": {
+    "nowShort": "ahora",
+    "justNow": "justo ahora",
+    "minutesShort_one": "{{count}} min",
+    "minutesShort_other": "{{count}} min",
+    "hoursShort_one": "{{count}} h",
+    "hoursShort_other": "{{count}} h",
+    "daysShort_one": "{{count}} d",
+    "daysShort_other": "{{count}} d",
+    "today": "hoy",
+    "daysAgo_one": "hace {{count}} día",
+    "daysAgo_other": "hace {{count}} días"
+  },
+  "topics": {
+    "sport": "Deportes",
+    "politics": "Política",
+    "business": "Economía",
+    "entertainment": "Entretenimiento",
+    "technology": "Tecnología",
+    "science": "Ciencia y salud"
+  },
+  "sizes": {
+    "s": "Pequeño",
+    "m": "Predeterminado",
+    "l": "Grande",
+    "xl": "Muy grande",
+    "xxl": "Enorme",
+    "xxxl": "El más grande"
+  },
+  "lineHeights": {
+    "compact": "Compacto",
+    "default": "Predeterminado",
+    "relaxed": "Amplio"
+  },
+  "thumbnails": {
+    "image": {
+      "label": "Imagen",
+      "hint": "La imagen de la publicación si la tiene; si no, el icono del feed."
+    },
+    "icon": {
+      "label": "Icono del feed",
+      "hint": "El icono del feed sobre un recuadro de su color, en cada publicación."
+    },
+    "none": {
+      "label": "Ninguna",
+      "hint": "Solo el texto: los títulos usan todo el ancho."
+    }
+  },
+  "openIn": {
+    "reader": {
+      "label": "En la app",
+      "hint": "El texto del artículo, con el diseño propio de Driftpost."
+    },
+    "tab": {
+      "label": "Pestaña nueva",
+      "hint": "El sitio web del artículo en una pestaña nueva del navegador."
+    }
+  },
+  "fonts": {
+    "system": "Sistema",
+    "serif": "Serif",
+    "mono": "Mono"
+  },
+  "catalog": {
+    "categories": {
+      "news": "Noticias",
+      "tech": "Tecnología",
+      "security": "Seguridad",
+      "programming": "Programación",
+      "ai": "IA",
+      "science": "Ciencia",
+      "business": "Economía",
+      "sport": "Deportes",
+      "gaming": "Videojuegos",
+      "design": "Diseño",
+      "culture": "Cultura",
+      "food": "Comida",
+      "comics": "Cómics"
+    },
+    "feeds": {
+      "news": {
+        "bBCNews": "Noticias destacadas de la BBC",
+        "bBCNewsWorld": "Noticias internacionales de la BBC",
+        "theGuardianWorld": "Noticias internacionales de The Guardian",
+        "aBCTopStories": "Noticias destacadas de la ABC australiana",
+        "aBCWorld": "Noticias internacionales de la ABC",
+        "theConversationAU": "Académicos australianos explican las noticias con sus propias palabras",
+        "theConversationUK": "Académicos británicos explican las noticias con sus propias palabras",
+        "theConversationUS": "Académicos estadounidenses explican las noticias con sus propias palabras",
+        "nPRNews": "Noticias de la radio pública de EE. UU.",
+        "theNewYorkTimes": "Artículos de portada",
+        "nYTWorld": "Noticias internacionales del Times",
+        "washingtonPostWorld": "Noticias internacionales del Post",
+        "axios": "Las noticias del día, en breve",
+        "proPublica": "Periodismo de investigación",
+        "theAtlantic": "Ideas, política y cultura",
+        "theNewYorker": "Reportajes, ensayos y ficción",
+        "vox": "Noticias explicadas",
+        "deutscheWelle": "La emisora internacional de Alemania",
+        "leMonde": "Noticias de Francia, en francés",
+        "timesOfIndia": "Noticias destacadas de la India"
+      },
+      "tech": {
+        "theVerge": "Tecnología, ciencia y cultura",
+        "arsTechnica": "Noticias de tecnología en profundidad",
+        "techCrunch": "Startups y negocio tecnológico",
+        "wired": "Cómo la tecnología cambia el mundo",
+        "techmeme": "Las noticias de tecnología más importantes del día",
+        "404Media": "Periodismo tecnológico independiente",
+        "mITTechnologyReview": "Tecnologías emergentes",
+        "daringFireball": "Comentarios sobre Apple y tecnología",
+        "engadget": "Gadgets y tecnología de consumo",
+        "9to5Mac": "Noticias de Apple",
+        "9to5Google": "Noticias de Google y Android",
+        "macRumors": "Noticias y rumores sobre Mac y iPhone",
+        "lifehacker": "Consejos para hacer las cosas",
+        "hackerNews": "Enlaces votados por los lectores de Hacker News",
+        "slashdot": "Noticias para nerds",
+        "productHunt": "Productos nuevos, cada día"
+      },
+      "security": {
+        "krebsOnSecurity": "Investigaciones sobre ciberdelincuencia",
+        "schneierOnSecurity": "Ensayos sobre seguridad y privacidad",
+        "theHackerNews": "Noticias de ciberseguridad",
+        "darkReading": "Seguridad para profesionales"
+      },
+      "programming": {
+        "theGitHubBlog": "Novedades de GitHub",
+        "thePragmaticEngineer": "Ingeniería de software y carreras tecnológicas",
+        "martinFowler": "Diseño y arquitectura de software",
+        "simonWillison": "Python, datos y herramientas de IA",
+        "codingHorror": "Programación y personas",
+        "smashingMagazine": "Diseño y desarrollo web",
+        "cSSTricks": "Trucos y consejos de front-end",
+        "realPython": "Tutoriales de Python",
+        "dEVCommunity": "Publicaciones de desarrolladores",
+        "theCloudflareBlog": "Redes, seguridad y la web",
+        "kubernetes": "Novedades del proyecto Kubernetes"
+      },
+      "ai": {
+        "openAINews": "Anuncios de OpenAI",
+        "googleDeepMind": "Investigación de Google DeepMind",
+        "huggingFaceBlog": "Modelos y herramientas abiertos",
+        "oneUsefulThing": "Ethan Mollick sobre cómo usar la IA",
+        "importAI": "Boletín semanal sobre investigación en IA"
+      },
+      "science": {
+        "nASA": "Novedades de la NASA",
+        "nature": "Investigación y noticias de Nature",
+        "scientificAmerican": "Ciencia para todos",
+        "scienceDaily": "Últimas noticias de investigación",
+        "newScientist": "Noticias de ciencia y tecnología",
+        "scienceNews": "Periodismo científico independiente",
+        "physOrg": "Física, espacio y más",
+        "nautilus": "Ciencia conectada con la cultura",
+        "pewResearchCenter": "Datos sobre la sociedad y las tendencias"
+      },
+      "business": {
+        "wSJMarkets": "Noticias de mercados del Journal",
+        "theEconomistWorldThisWeek": "Las noticias de la semana, en breve",
+        "theEconomistFinance": "Finanzas y economía",
+        "financialTimes": "Noticias económicas internacionales",
+        "cNBC": "Noticias y análisis destacados",
+        "fastCompany": "Negocios, diseño e innovación",
+        "fortune": "Noticias de negocios",
+        "sethSBlog": "Entradas breves diarias sobre marketing y trabajo",
+        "aBCBusiness": "Noticias económicas de la ABC"
+      },
+      "sport": {
+        "bBCSport": "Deportes de la BBC",
+        "theGuardianFootball": "Noticias y crónicas de fútbol",
+        "theAthletic": "Periodismo deportivo",
+        "formula1": "Últimas noticias de la F1",
+        "yahooSports": "Titulares deportivos",
+        "aBCSport": "Deportes de la ABC"
+      },
+      "gaming": {
+        "polygon": "Juegos y entretenimiento",
+        "pCGamer": "Noticias de juegos de PC",
+        "iGN": "Noticias y análisis de juegos",
+        "rockPaperShotgun": "Juegos de PC",
+        "eurogamer": "Noticias y análisis de juegos"
+      },
+      "design": {
+        "designMilk": "Diseño moderno",
+        "colossal": "Arte y cultura visual",
+        "itSNiceThat": "Trabajo creativo",
+        "uXCollective": "Textos sobre diseño UX",
+        "dezeen": "Arquitectura, interiores y diseño",
+        "designboom": "Arquitectura, diseño y arte",
+        "creativeBloq": "Arte, diseño y herramientas creativas",
+        "creativeBoom": "Diseño gráfico, ilustración y carreras creativas",
+        "nielsenNormanGroup": "Consejos de UX basados en investigación",
+        "sidebar": "Cinco enlaces de diseño al día",
+        "codrops": "Diseño web y programación creativa",
+        "core77": "Diseño industrial",
+        "abduzeedo": "Inspiración de diseño",
+        "yankoDesign": "Diseño de producto",
+        "pRINT": "Diseño gráfico y cultura visual",
+        "typewolf": "Tipografías en uso",
+        "aListApart": "Diseño y contenido web, antes y ahora"
+      },
+      "culture": {
+        "atlasObscura": "Lugares e historias curiosos",
+        "openCulture": "Cultura y educación gratuitas",
+        "variety": "Industria del cine, la televisión y la música",
+        "pitchfork": "Noticias de música",
+        "aBCCulture": "Entretenimiento y cultura de la ABC"
+      },
+      "food": {
+        "bonAppTit": "Recetas e historias de comida",
+        "smittenKitchen": "Cocina casera",
+        "budgetBytes": "Recetas buenas y baratas",
+        "minimalistBaker": "Recetas vegetales sencillas"
+      },
+      "comics": {
+        "xkcd": "Romance, sarcasmo, matemáticas y lenguaje",
+        "sMBC": "Saturday Morning Breakfast Cereal",
+        "poorlyDrawnLines": "Pequeños cómics absurdos",
+        "existentialComics": "Chistes filosóficos",
+        "pennyArcade": "Cómics sobre videojuegos",
+        "gunnerkriggCourt": "Una larga historia de fantasía",
+        "orderOfTheStick": "Saga de fantasía con monigotes"
+      }
+    }
+  },
+  "views": {
+    "all": "Todas las publicaciones",
+    "today": "Hoy",
+    "yesterday": "Ayer"
+  },
+  "calm": {
+    "0": "Inspira. Espira.",
+    "1": "La marea puede esperar.",
+    "2": "Momento de mirar por la ventana.",
+    "3": "Ve a estirar las piernas.",
+    "4": "Internet seguirá aquí más tarde.",
+    "5": "¿Quizás una taza de té?",
+    "6": "Nada que perseguir.",
+    "7": "Descansa la vista.",
+    "8": "Bebe un vaso de agua.",
+    "9": "Suficiente por ahora.",
+    "10": "Sal a dar una vuelta.",
+    "11": "La calma está bien.",
+    "12": "Pon los pies en alto.",
+    "13": "El silencio también es bueno.",
+    "14": "Deja que tus pensamientos vayan a la deriva."
+  }
+}
