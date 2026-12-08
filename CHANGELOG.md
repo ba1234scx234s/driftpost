@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.22.0 (9 December 2026)
+
+### Changed
+
+- A long list of filter words now shows only the 12 newest, with a link to show them all. Newest words come first.
+
 ## 1.21.0 (4 December 2026)
 
 ### Added

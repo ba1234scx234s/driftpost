@@ -257,7 +257,9 @@
         "list": "Filtrerte ord",
         "remove": "Fjern {{word}}",
         "none": "Ingen filtre ennå."
-      }
+      },
+      "showAll": "Vis alle ({{count}})",
+      "showFewer": "Vis færre"
     },
     "importExport": {
       "title": "Importer og eksporter feeder",

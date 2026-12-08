@@ -257,7 +257,9 @@
         "list": "Gefilterde woorden",
         "remove": "{{word}} verwijderen",
         "none": "Nog geen filters."
-      }
+      },
+      "showAll": "Alles tonen ({{count}})",
+      "showFewer": "Minder tonen"
     },
     "importExport": {
       "title": "Feeds importeren en exporteren",

@@ -257,7 +257,9 @@
         "list": "Suodatetut sanat",
         "remove": "Poista: {{word}}",
         "none": "Ei vielä suodattimia."
-      }
+      },
+      "showAll": "Näytä kaikki ({{count}})",
+      "showFewer": "Näytä vähemmän"
     },
     "importExport": {
       "title": "Syötteiden tuonti ja vienti",

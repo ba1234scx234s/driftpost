@@ -257,7 +257,9 @@
         "list": "Mots filtrés",
         "remove": "Retirer {{word}}",
         "none": "Aucun filtre pour l'instant."
-      }
+      },
+      "showAll": "Tout afficher ({{count}})",
+      "showFewer": "Afficher moins"
     },
     "importExport": {
       "title": "Importer et exporter des flux",

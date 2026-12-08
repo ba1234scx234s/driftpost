@@ -261,7 +261,9 @@
         "list": "Filtrovaná slova",
         "remove": "Odebrat {{word}}",
         "none": "Zatím žádné filtry."
-      }
+      },
+      "showAll": "Zobrazit vše ({{count}})",
+      "showFewer": "Zobrazit méně"
     },
     "importExport": {
       "title": "Import a export kanálů",

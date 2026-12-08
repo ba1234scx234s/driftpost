@@ -257,7 +257,9 @@
         "list": "Palabras filtradas",
         "remove": "Quitar {{word}}",
         "none": "Aínda non hai filtros."
-      }
+      },
+      "showAll": "Amosar todo ({{count}})",
+      "showFewer": "Amosar menos"
     },
     "importExport": {
       "title": "Importar e exportar feeds",

@@ -490,11 +490,17 @@ function HiddenTags({ tags }: { tags: string[] }) {
   );
 }
 
+/** How many filter words show before "Show all". */
+const CHIP_LIMIT = 12;
+
 function KeywordFilters({ keywords }: { keywords: string[] }) {
   const { t } = useTranslation();
   const [draft, setDraft] = useState("");
   const word = normaliseKeyword(draft);
   const exists = keywords.some((k) => k.toLowerCase() === word.toLowerCase());
+  const [expanded, setExpanded] = useState(false);
+  const newestFirst = [...keywords].reverse();
+  const shown = expanded ? newestFirst : newestFirst.slice(0, CHIP_LIMIT);
 
   function add(e: FormEvent) {
     e.preventDefault();
@@ -522,7 +528,7 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
       {exists && <p className="text-muted-foreground text-xs">{t("settings.filters.words.exists", { word })}</p>}
       {keywords.length > 0 ? (
         <ul className="flex flex-wrap gap-2" aria-label={t("settings.filters.words.list")}>
-          {keywords.map((k) => (
+          {shown.map((k) => (
             <li
               key={k}
               className="bg-secondary text-secondary-foreground flex items-center gap-1 rounded-full py-0.5 pr-1 pl-3 text-sm"
@@ -539,6 +545,19 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
               </Button>
             </li>
           ))}
+          {keywords.length > CHIP_LIMIT && (
+            <li>
+              <Button
+                variant="link"
+                size="sm"
+                className="h-7 px-2"
+                aria-expanded={expanded}
+                onClick={() => setExpanded((v) => !v)}
+              >
+                {expanded ? t("settings.filters.showFewer") : t("settings.filters.showAll", { count: keywords.length })}
+              </Button>
+            </li>
+          )}
         </ul>
       ) : (
         <p className="text-muted-foreground text-sm">{t("settings.filters.words.none")}</p>

@@ -257,7 +257,9 @@
         "list": "Filtreeritud sõnad",
         "remove": "Eemalda: {{word}}",
         "none": "Filtreid veel pole."
-      }
+      },
+      "showAll": "Näita kõiki ({{count}})",
+      "showFewer": "Näita vähem"
     },
     "importExport": {
       "title": "Voogude import ja eksport",

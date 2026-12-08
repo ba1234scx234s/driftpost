@@ -257,7 +257,9 @@
         "list": "Filtrerade ord",
         "remove": "Ta bort {{word}}",
         "none": "Inga filter än."
-      }
+      },
+      "showAll": "Visa alla ({{count}})",
+      "showFewer": "Visa färre"
     },
     "importExport": {
       "title": "Importera och exportera flöden",

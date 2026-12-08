@@ -253,7 +253,9 @@
         "list": "已过滤的词语",
         "remove": "移除 {{word}}",
         "none": "还没有过滤词。"
-      }
+      },
+      "showAll": "显示全部（{{count}}）",
+      "showFewer": "收起"
     },
     "importExport": {
       "title": "导入和导出订阅源",

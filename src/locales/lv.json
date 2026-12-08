@@ -261,7 +261,9 @@
         "list": "Filtrētie vārdi",
         "remove": "Noņemt {{word}}",
         "none": "Filtru vēl nav."
-      }
+      },
+      "showAll": "Rādīt visus ({{count}})",
+      "showFewer": "Rādīt mazāk"
     },
     "importExport": {
       "title": "Plūsmu imports un eksports",

@@ -253,7 +253,9 @@
         "list": "필터된 단어",
         "remove": "{{word}} 삭제",
         "none": "아직 필터가 없어요."
-      }
+      },
+      "showAll": "모두 보기 ({{count}})",
+      "showFewer": "간단히 보기"
     },
     "importExport": {
       "title": "피드 가져오기 및 내보내기",

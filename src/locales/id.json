@@ -253,7 +253,9 @@
         "list": "Kata yang difilter",
         "remove": "Hapus {{word}}",
         "none": "Belum ada filter."
-      }
+      },
+      "showAll": "Tampilkan semua ({{count}})",
+      "showFewer": "Tampilkan lebih sedikit"
     },
     "importExport": {
       "title": "Impor & ekspor feed",

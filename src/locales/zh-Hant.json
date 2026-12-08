@@ -253,7 +253,9 @@
         "list": "已篩選的字詞",
         "remove": "移除 {{word}}",
         "none": "還沒有篩選。"
-      }
+      },
+      "showAll": "顯示全部（{{count}}）",
+      "showFewer": "收合"
     },
     "importExport": {
       "title": "匯入與匯出訂閱來源",

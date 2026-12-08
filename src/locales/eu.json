@@ -257,7 +257,9 @@
         "list": "Iragazitako hitzak",
         "remove": "Kendu {{word}}",
         "none": "Oraindik ez dago iragazkirik."
-      }
+      },
+      "showAll": "Erakutsi denak ({{count}})",
+      "showFewer": "Erakutsi gutxiago"
     },
     "importExport": {
       "title": "Inportatu eta esportatu jarioak",

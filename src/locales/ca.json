@@ -257,7 +257,9 @@
         "list": "Paraules filtrades",
         "remove": "Elimina {{word}}",
         "none": "Encara no hi ha filtres."
-      }
+      },
+      "showAll": "Mostra-ho tot ({{count}})",
+      "showFewer": "Mostra'n menys"
     },
     "importExport": {
       "title": "Importa i exporta canals",

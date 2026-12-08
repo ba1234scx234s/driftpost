@@ -257,7 +257,9 @@
         "list": "Gefilterte Wörter",
         "remove": "{{word}} entfernen",
         "none": "Noch keine Filter."
-      }
+      },
+      "showAll": "Alle anzeigen ({{count}})",
+      "showFewer": "Weniger anzeigen"
     },
     "importExport": {
       "title": "Feeds importieren und exportieren",

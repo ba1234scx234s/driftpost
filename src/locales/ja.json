@@ -253,7 +253,9 @@
         "list": "フィルターの言葉",
         "remove": "{{word}} を削除",
         "none": "フィルターはまだありません。"
-      }
+      },
+      "showAll": "すべて表示 ({{count}})",
+      "showFewer": "表示を減らす"
     },
     "importExport": {
       "title": "フィードのインポートとエクスポート",

@@ -273,7 +273,9 @@
         "list": "Geiriau wedi'u hidlo",
         "remove": "Tynnu {{word}}",
         "none": "Dim hidlyddion eto."
-      }
+      },
+      "showAll": "Dangos y cyfan ({{count}})",
+      "showFewer": "Dangos llai"
     },
     "importExport": {
       "title": "Mewnforio ac allforio porthiannau",

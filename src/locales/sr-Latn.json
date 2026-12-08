@@ -261,7 +261,9 @@
         "list": "Filtrirane reči",
         "remove": "Ukloni {{word}}",
         "none": "Još nema filtera."
-      }
+      },
+      "showAll": "Prikaži sve ({{count}})",
+      "showFewer": "Prikaži manje"
     },
     "importExport": {
       "title": "Uvoz i izvoz izvora",

@@ -257,7 +257,9 @@
         "list": "Filtrelenen kelimeler",
         "remove": "{{word}} kaldır",
         "none": "Henüz filtre yok."
-      }
+      },
+      "showAll": "Tümünü göster ({{count}})",
+      "showFewer": "Daha az göster"
     },
     "importExport": {
       "title": "Akışları içe ve dışa aktar",

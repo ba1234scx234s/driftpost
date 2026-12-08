@@ -261,7 +261,9 @@
         "list": "Filtrowane słowa",
         "remove": "Usuń {{word}}",
         "none": "Brak filtrów."
-      }
+      },
+      "showAll": "Pokaż wszystkie ({{count}})",
+      "showFewer": "Pokaż mniej"
     },
     "importExport": {
       "title": "Import i eksport kanałów",

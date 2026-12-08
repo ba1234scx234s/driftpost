@@ -257,7 +257,9 @@
         "list": "Szűrt szavak",
         "remove": "Eltávolítás: {{word}}",
         "none": "Még nincsenek szűrők."
-      }
+      },
+      "showAll": "Az összes mutatása ({{count}})",
+      "showFewer": "Kevesebb mutatása"
     },
     "importExport": {
       "title": "Hírcsatornák importálása és exportálása",

@@ -261,7 +261,9 @@
         "list": "Cuvinte filtrate",
         "remove": "Elimină {{word}}",
         "none": "Niciun filtru încă."
-      }
+      },
+      "showAll": "Arată tot ({{count}})",
+      "showFewer": "Arată mai puțin"
     },
     "importExport": {
       "title": "Importă și exportă fluxurile",
