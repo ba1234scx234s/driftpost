@@ -2,6 +2,17 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.21.0 (4 December 2026)
+
+### Added
+
+- Driftpost in Chinese (Simplified and Traditional), Japanese, Korean and Hindi. Browsers set to one of these languages get it automatically.
+
+### Changed
+
+- Browsers set to Chinese pick Simplified or Traditional Chinese by region, for example Traditional for Taiwan and Hong Kong.
+- Japanese text wraps between phrases instead of in the middle of words.
+
 ## 1.20.1 (4 December 2026)
 
 ### Added
