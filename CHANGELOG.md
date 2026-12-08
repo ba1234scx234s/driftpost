@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.22.1 (9 December 2026)
+
+### Changed
+
+- A long list of hidden tags now shows only the 12 newest too, with a link to show them all.
+
 ## 1.22.0 (9 December 2026)
 
 ### Changed

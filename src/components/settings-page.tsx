@@ -459,8 +459,26 @@ function TopicFilters({ hidden }: { hidden: TopicId[] }) {
   );
 }
 
+/** How many filter words or tags show before "Show all". */
+const CHIP_LIMIT = 12;
+
+/** The "Show all (N)" / "Show fewer" link at the end of a collapsed chip list. */
+function ShowAllChip({ expanded, total, onToggle }: { expanded: boolean; total: number; onToggle: () => void }) {
+  const { t } = useTranslation();
+  return (
+    <li>
+      <Button variant="link" size="sm" className="h-7 px-2" aria-expanded={expanded} onClick={onToggle}>
+        {expanded ? t("settings.filters.showFewer") : t("settings.filters.showAll", { count: total })}
+      </Button>
+    </li>
+  );
+}
+
 function HiddenTags({ tags }: { tags: string[] }) {
   const { t } = useTranslation();
+  const [expanded, setExpanded] = useState(false);
+  const newestFirst = [...tags].reverse();
+  const shown = expanded ? newestFirst : newestFirst.slice(0, CHIP_LIMIT);
   return (
     <div className="flex flex-col gap-2">
       <Label>{t("settings.filters.tags.label")}</Label>
@@ -468,7 +486,7 @@ function HiddenTags({ tags }: { tags: string[] }) {
         {t("settings.filters.tags.hint")}
       </p>
       <ul className="flex flex-wrap gap-2" aria-label={t("settings.filters.tags.list")}>
-        {tags.map((tag) => (
+        {shown.map((tag) => (
           <li
             key={tag}
             className="bg-secondary text-secondary-foreground flex items-center gap-1 rounded-full py-0.5 pr-1 pl-3 text-sm"
@@ -485,13 +503,13 @@ function HiddenTags({ tags }: { tags: string[] }) {
             </Button>
           </li>
         ))}
+        {tags.length > CHIP_LIMIT && (
+          <ShowAllChip expanded={expanded} total={tags.length} onToggle={() => setExpanded((v) => !v)} />
+        )}
       </ul>
     </div>
   );
 }
-
-/** How many filter words show before "Show all". */
-const CHIP_LIMIT = 12;
 
 function KeywordFilters({ keywords }: { keywords: string[] }) {
   const { t } = useTranslation();
@@ -546,17 +564,7 @@ function KeywordFilters({ keywords }: { keywords: string[] }) {
             </li>
           ))}
           {keywords.length > CHIP_LIMIT && (
-            <li>
-              <Button
-                variant="link"
-                size="sm"
-                className="h-7 px-2"
-                aria-expanded={expanded}
-                onClick={() => setExpanded((v) => !v)}
-              >
-                {expanded ? t("settings.filters.showFewer") : t("settings.filters.showAll", { count: keywords.length })}
-              </Button>
-            </li>
+            <ShowAllChip expanded={expanded} total={keywords.length} onToggle={() => setExpanded((v) => !v)} />
           )}
         </ul>
       ) : (
