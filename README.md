@@ -75,3 +75,5 @@ You can host Driftpost yourself on a free Cloudflare account. [Self-hosting guid
 ## Licence
 
 [MIT](LICENSE): free to use, change and share, including commercially, as long as the copyright notice stays in.
+
+The bundled fonts are under the SIL Open Font License 1.1. See [FONT-LICENSES.md](FONT-LICENSES.md).
