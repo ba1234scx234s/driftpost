@@ -93,6 +93,7 @@
     "discover": "Temukan feed untuk diikuti",
     "importOpml": "Impor OPML",
     "restoreBackup": "Pulihkan cadangan Driftpost",
+    "moving": "Pindah dari pembaca feed lain? <guide>Begini cara membawa feed Anda</guide>.",
     "openMenu": "Atau <menu>buka menu</menu> dan tempel alamat situs mana pun."
   },
   "discover": {

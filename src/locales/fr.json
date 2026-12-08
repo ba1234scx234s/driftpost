@@ -96,6 +96,7 @@
     "discover": "Découvrir des flux à suivre",
     "importOpml": "Importer un OPML",
     "restoreBackup": "Restaurer une sauvegarde Driftpost",
+    "moving": "Vous venez d’un autre lecteur de flux ? <guide>Voici comment apporter vos flux</guide>.",
     "openMenu": "Ou <menu>ouvrez le menu</menu> et collez l'adresse de n'importe quel site."
   },
   "discover": {

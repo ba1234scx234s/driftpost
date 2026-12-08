@@ -99,6 +99,7 @@
     "discover": "Odkryj kanały do obserwowania",
     "importOpml": "Importuj OPML",
     "restoreBackup": "Przywróć kopię zapasową Driftpost",
+    "moving": "Przechodzisz z innego czytnika kanałów? <guide>Tak przeniesiesz swoje kanały</guide>.",
     "openMenu": "Albo <menu>otwórz menu</menu> i wklej adres dowolnej strony."
   },
   "discover": {

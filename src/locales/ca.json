@@ -96,6 +96,7 @@
     "discover": "Descobreix canals per seguir",
     "importOpml": "Importa OPML",
     "restoreBackup": "Restaura una còpia de seguretat de Driftpost",
+    "moving": "Véns d’un altre lector de canals? <guide>Així pots portar els teus canals</guide>.",
     "openMenu": "O bé <menu>obre el menú</menu> i enganxa l'adreça de qualsevol lloc web."
   },
   "discover": {

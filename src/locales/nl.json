@@ -96,6 +96,7 @@
     "discover": "Ontdek feeds om te volgen",
     "importOpml": "OPML importeren",
     "restoreBackup": "Driftpost-back-up herstellen",
+    "moving": "Kom je van een andere feedlezer? <guide>Zo neem je je feeds mee</guide>.",
     "openMenu": "Of <menu>open het menu</menu> en plak het adres van een website."
   },
   "discover": {

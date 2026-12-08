@@ -96,6 +96,7 @@
     "discover": "Oppdag feeder å følge",
     "importOpml": "Importer OPML",
     "restoreBackup": "Gjenopprett Driftpost-sikkerhetskopi",
+    "moving": "Kommer du fra en annen feedleser? <guide>Slik tar du med deg feedene dine</guide>.",
     "openMenu": "Eller <menu>åpne menyen</menu> og lim inn adressen til et hvilket som helst nettsted."
   },
   "discover": {

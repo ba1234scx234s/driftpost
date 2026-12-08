@@ -99,6 +99,7 @@
     "discover": "Otkrij izvore za praćenje",
     "importOpml": "Uvezi OPML",
     "restoreBackup": "Vrati Driftpost rezervnu kopiju",
+    "moving": "Dolazite iz drugog čitača fidova? <guide>Evo kako da prenesete svoje fidove</guide>.",
     "openMenu": "Ili <menu>otvori meni</menu> i nalepi adresu bilo kog sajta."
   },
   "discover": {

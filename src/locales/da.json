@@ -96,6 +96,7 @@
     "discover": "Find feeds at følge",
     "importOpml": "Importér OPML",
     "restoreBackup": "Gendan Driftpost-backup",
+    "moving": "Kommer du fra en anden feedlæser? <guide>Sådan tager du dine feeds med</guide>.",
     "openMenu": "Eller <menu>åbn menuen</menu> og indsæt adressen på et websted."
   },
   "discover": {

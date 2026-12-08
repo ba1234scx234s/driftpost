@@ -96,6 +96,7 @@
     "discover": "Takip edilecek akışları keşfet",
     "importOpml": "OPML içe aktar",
     "restoreBackup": "Driftpost yedeğini geri yükle",
+    "moving": "Başka bir akış okuyucusundan mı geliyorsunuz? <guide>Akışlarınızı nasıl taşıyacağınızı buradan öğrenin</guide>.",
     "openMenu": "Ya da <menu>menüyü aç</menu> ve herhangi bir sitenin adresini yapıştır."
   },
   "discover": {

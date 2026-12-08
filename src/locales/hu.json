@@ -96,6 +96,7 @@
     "discover": "Hírcsatornák felfedezése",
     "importOpml": "OPML importálása",
     "restoreBackup": "Driftpost-mentés visszaállítása",
+    "moving": "Másik hírolvasóból érkezel? <guide>Így hozhatod át a hírcsatornáidat</guide>.",
     "openMenu": "Vagy <menu>nyisd meg a menüt</menu>, és illeszd be bármelyik weboldal címét."
   },
   "discover": {

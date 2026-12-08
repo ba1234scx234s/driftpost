@@ -16,6 +16,9 @@ import { ImportOpmlButton } from "@/components/opml-section";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
+/** Step-by-step help for bringing feeds over from other readers. */
+const MOVING_GUIDE = "https://github.com/ba1234scx234s/driftpost/blob/main/docs/MOVING.md";
+
 /** Each point's title and text are under welcome.points.<id> in the language files. */
 const POINTS = [
   { icon: UserRoundXIcon, id: "noAccount" },
@@ -68,6 +71,21 @@ export function Welcome({
               <ImportOpmlButton label={t("welcome.importOpml")} />
               <RestoreBackupButton label={t("welcome.restoreBackup")} />
             </div>
+            <p className="text-muted-foreground text-sm">
+              <Trans
+                i18nKey="welcome.moving"
+                components={{
+                  guide: (
+                    <a
+                      href={MOVING_GUIDE}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-foreground underline underline-offset-4"
+                    />
+                  ),
+                }}
+              />
+            </p>
             {/* On phones the address box is tucked into the menu. */}
             {onOpenMenu && (
               <p className="text-muted-foreground text-sm">

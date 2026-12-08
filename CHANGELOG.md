@@ -2,6 +2,12 @@
 
 What's new in each version of Driftpost. Each version is also a [release on GitHub](https://github.com/ba1234scx234s/driftpost/releases).
 
+## 1.23.0 (9 December 2026)
+
+### Added
+
+- A guide to moving from another feed reader, with steps for Feedly, Inoreader, NetNewsWire, Reeder and more. The welcome screen links to it.
+
 ## 1.22.1 (9 December 2026)
 
 ### Changed

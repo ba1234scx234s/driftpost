@@ -99,6 +99,7 @@
     "discover": "Descoperă fluxuri de urmărit",
     "importOpml": "Importă OPML",
     "restoreBackup": "Restaurează copia de rezervă Driftpost",
+    "moving": "Vii de la alt cititor de fluxuri? <guide>Iată cum îți aduci fluxurile</guide>.",
     "openMenu": "Sau <menu>deschide meniul</menu> și lipește adresa oricărui site."
   },
   "discover": {

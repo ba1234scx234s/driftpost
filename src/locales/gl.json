@@ -96,6 +96,7 @@
     "discover": "Descubrir feeds para seguir",
     "importOpml": "Importar OPML",
     "restoreBackup": "Restaurar unha copia de Driftpost",
+    "moving": "Vés doutro lector de fontes? <guide>Así podes traer as túas fontes</guide>.",
     "openMenu": "Ou <menu>abre o menú</menu> e pega o enderezo de calquera sitio web."
   },
   "discover": {

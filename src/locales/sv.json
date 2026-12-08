@@ -96,6 +96,7 @@
     "discover": "Upptäck flöden att följa",
     "importOpml": "Importera OPML",
     "restoreBackup": "Återställ Driftpost-säkerhetskopia",
+    "moving": "Kommer du från en annan flödesläsare? <guide>Så tar du med dig dina flöden</guide>.",
     "openMenu": "Eller <menu>öppna menyn</menu> och klistra in adressen till en valfri webbplats."
   },
   "discover": {

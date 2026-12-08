@@ -93,6 +93,7 @@
     "discover": "구독할 피드 찾아보기",
     "importOpml": "OPML 가져오기",
     "restoreBackup": "Driftpost 백업 복원",
+    "moving": "다른 피드 리더를 쓰고 계셨나요? <guide>피드를 옮기는 방법은 여기에 있어요</guide>.",
     "openMenu": "또는 <menu>메뉴 열기</menu>를 눌러 웹사이트 주소를 붙여넣으세요."
   },
   "discover": {

@@ -99,6 +99,7 @@
     "discover": "Atklāt plūsmas, kurām sekot",
     "importOpml": "Importēt OPML",
     "restoreBackup": "Atjaunot Driftpost rezerves kopiju",
+    "moving": "Nāc no cita plūsmu lasītāja? <guide>Lūk, kā paņemt līdzi savas plūsmas</guide>.",
     "openMenu": "Vai <menu>atver izvēlni</menu> un ielīmē jebkuras vietnes adresi."
   },
   "discover": {

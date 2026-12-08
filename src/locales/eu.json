@@ -96,6 +96,7 @@
     "discover": "Aurkitu jarraitzeko jarioak",
     "importOpml": "Inportatu OPML",
     "restoreBackup": "Leheneratu Driftposten babeskopia",
+    "moving": "Beste jario-irakurgailu batetik zatoz? <guide>Hona hemen zure jarioak ekartzeko modua</guide>.",
     "openMenu": "Edo <menu>ireki menua</menu> eta itsatsi edozein webgunetako helbidea."
   },
   "discover": {

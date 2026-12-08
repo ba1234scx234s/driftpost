@@ -93,6 +93,7 @@
     "discover": "フォローするフィードを見つける",
     "importOpml": "OPMLをインポート",
     "restoreBackup": "Driftpost のバックアップを復元",
+    "moving": "ほかのフィードリーダーから移行しますか？<guide>フィードを移す方法はこちら</guide>。",
     "openMenu": "または<menu>メニューを開いて</menu>、好きなサイトのアドレスを貼り付けてください。"
   },
   "discover": {

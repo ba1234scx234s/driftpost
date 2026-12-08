@@ -96,6 +96,7 @@
     "discover": "Feeds zum Folgen entdecken",
     "importOpml": "OPML importieren",
     "restoreBackup": "Driftpost-Backup wiederherstellen",
+    "moving": "Du kommst von einem anderen Feedreader? <guide>So nimmst du deine Feeds mit</guide>.",
     "openMenu": "Oder <menu>öffne das Menü</menu> und füge die Adresse einer beliebigen Website ein."
   },
   "discover": {

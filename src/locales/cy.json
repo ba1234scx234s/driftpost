@@ -108,6 +108,7 @@
     "discover": "Darganfod porthiannau i'w dilyn",
     "importOpml": "Mewnforio OPML",
     "restoreBackup": "Adfer copi wrth gefn Driftpost",
+    "moving": "Yn dod o ddarllenydd ffrydiau arall? <guide>Dyma sut i ddod â’ch ffrydiau gyda chi</guide>.",
     "openMenu": "Neu <menu>agor y ddewislen</menu> a gludo cyfeiriad unrhyw wefan."
   },
   "discover": {

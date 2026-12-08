@@ -96,6 +96,7 @@
     "discover": "Avasta jälgitavaid voogusid",
     "importOpml": "Impordi OPML",
     "restoreBackup": "Taasta Driftposti varukoopia",
+    "moving": "Tuled teisest uudistelugejast? <guide>Nii tood oma vood kaasa</guide>.",
     "openMenu": "Või <menu>ava menüü</menu> ja kleebi mis tahes veebisaidi aadress."
   },
   "discover": {

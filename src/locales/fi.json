@@ -96,6 +96,7 @@
     "discover": "Löydä seurattavia syötteitä",
     "importOpml": "Tuo OPML",
     "restoreBackup": "Palauta Driftpost-varmuuskopio",
+    "moving": "Tuletko toisesta syötteenlukijasta? <guide>Näin tuot syötteesi mukanasi</guide>.",
     "openMenu": "Tai <menu>avaa valikko</menu> ja liitä mikä tahansa sivuston osoite."
   },
   "discover": {

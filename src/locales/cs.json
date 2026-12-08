@@ -99,6 +99,7 @@
     "discover": "Objevit kanály ke sledování",
     "importOpml": "Importovat OPML",
     "restoreBackup": "Obnovit zálohu Driftpostu",
+    "moving": "Přecházíte z jiné čtečky kanálů? <guide>Takhle si přenesete své kanály</guide>.",
     "openMenu": "Nebo <menu>otevři nabídku</menu> a vlož adresu libovolného webu."
   },
   "discover": {

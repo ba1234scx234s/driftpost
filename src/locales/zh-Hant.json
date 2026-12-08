@@ -93,6 +93,7 @@
     "discover": "探索可追蹤的訂閱來源",
     "importOpml": "匯入 OPML",
     "restoreBackup": "還原 Driftpost 備份",
+    "moving": "從其他閱讀器轉過來？<guide>看看如何搬移你的訂閱源</guide>。",
     "openMenu": "或<menu>開啟選單</menu>，貼上任何網站的網址。"
   },
   "discover": {
